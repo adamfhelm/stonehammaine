@@ -5,13 +5,13 @@
   "author": "Frankie James",
   "private": true,
   "scripts": {
-    "dev": "cross-env NODE_ENV=development nodemon server/index.js --watch server",
-    "site": "nuxt dev",
-    "build": "nuxt build",
-    "build:staging": "cross-env NODE_ENV=staging nuxt build",
-    "start": "cross-env NODE_ENV=production node server/index.js",
-    "start:staging": "cross-env NODE_ENV=staging node server/index.js",
-    "generate": "nuxt generate"
+    "dev": "cross-env NODE_ENV=development NODE_OPTIONS=--openssl-legacy-provider nodemon server/index.js --watch server",
+    "site": "cross-env NODE_OPTIONS=--openssl-legacy-provider nuxt dev",
+    "build": "cross-env NODE_OPTIONS=--openssl-legacy-provider nuxt build",
+    "build:staging": "cross-env NODE_ENV=staging NODE_OPTIONS=--openssl-legacy-provider nuxt build",
+    "start": "cross-env NODE_ENV=production NODE_OPTIONS=--openssl-legacy-provider node server/index.js",
+    "start:staging": "cross-env NODE_ENV=staging NODE_OPTIONS=--openssl-legacy-provider node server/index.js",
+    "generate": "cross-env NODE_OPTIONS=--openssl-legacy-provider nuxt generate"
   },
   "dependencies": {
     "@fullstackjs/mail": "^1.0.7",
