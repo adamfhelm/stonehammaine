@@ -1,0 +1,32 @@
+// assets/main.scss
+
+// Import Vuetify overrides
+@import 'variables.scss';
+
+// Apply global styles
+body {
+  background-color: $background-color;
+}
+.v-application {
+    background-color: $background-color !important;
+  }
+  .v-app-bar {
+    background-color: $background-color !important;
+  }
+  .v-navigation-drawer {
+    background-color: $background-color !important;
+  }
+  // Style for Vuetify dialog border-radius (modals)
+#app > div.v-dialog__content.v-dialog__content--active > div {
+  border-radius: 12px !important;
+}
+
+// Global style for adding a border
+.global-border {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.appbar-higher {
+  z-index: 2000; /* A high value to ensure it's above other elements */
+  position: relative; /* z-index only works on positioned elements */
+}

@@ -1,0 +1,24 @@
+{
+    "compilerOptions": {
+      "baseUrl": ".",
+      "paths": {
+        "~/*": ["./*"],
+        "@/*": ["./*"]
+      },
+      "target": "esnext",
+      "module": "esnext",
+      "moduleResolution": "node",
+      "lib": [
+        "esnext",
+        "dom"
+      ]
+    },
+    "exclude": [
+      "node_modules",
+      ".nuxt",
+      "dist",
+      "/Users/adamhelm/u01/app/scraper/Scraper/components/creators/Temp.vue",
+      "/Users/adamhelm/u01/app/scraper/Scraper/pages/search/onlyfans/asians.vue"
+    ]
+  }
+  

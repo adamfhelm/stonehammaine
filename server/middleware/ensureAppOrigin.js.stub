@@ -1,0 +1,35 @@
+// server/middleware/ensureAppOrigin.js
+
+module.exports = function ensureAppOrigin(req, res, next) {
+  console.log("Request Origin Header:", req.headers.origin);
+  let allowedOrigin;
+
+  // Determine the allowed origin based on the NODE_ENV environment variable
+  switch (process.env.NODE_ENV) {
+    case "development":
+      allowedOrigin = process.env.DEV_APP_ORIGIN;
+      break;
+    case "staging":
+      allowedOrigin = process.env.STAGE_APP_ORIGIN;
+      break;
+    case "production":
+      allowedOrigin = process.env.PROD_APP_ORIGIN;
+      break;
+    default:
+      // Default to development if NODE_ENV is unset
+      allowedOrigin = process.env.DEV_APP_ORIGIN;
+  }
+
+  // Get the origin of the request
+  const requestOrigin = req.headers.origin;
+
+  // Allow requests if:
+  // - No Origin header is present (indicative of same-origin requests or non-web clients)
+  // - The Origin header matches the allowed origin
+  if (typeof requestOrigin === "undefined" || requestOrigin === allowedOrigin) {
+    next();
+  } else {
+    // If the request origin does not match the allowed origin, deny access
+    res.status(403).json({ message: "Access denied" });
+  }
+};
