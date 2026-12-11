@@ -7,11 +7,16 @@ module.exports = {
   telemetry: false,
 
   head: {
-    title: pkg.name,
+    title: "Stoneham, Maine",
     meta: [
       { charset: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { hid: "description", name: "description", content: pkg.description },
+      {
+        hid: "description",
+        name: "description",
+        content:
+          "Visitor guide to Stoneham, Maine: lakes, mountains and wilderness next to the White Mountain National Forest.",
+      },
     ],
     link: [{ rel: "icon", type: "image/x-icon", href: "/favicon.ico" }],
   },
@@ -37,7 +42,11 @@ module.exports = {
   googleFonts: {
     families: {
       Roboto: [400, 700],
+      // Visitor site: serif headings, sans-serif UI
+      Merriweather: { wght: [400, 700, 900], ital: [400] },
+      "Source+Sans+3": [400, 500, 600, 700],
     },
+    display: "swap",
   },
 
   axios: {

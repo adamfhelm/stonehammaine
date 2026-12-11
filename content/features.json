@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Explore Landmarks",
+    "lines": ["Explore", "Landmarks"],
+    "href": "/explore/landmarks",
+    "image": "/images/placeholders/summit-view.svg",
+    "imageAlt": "View from a rocky mountain summit over forested ridges"
+  },
+  {
+    "title": "Things to Do",
+    "lines": ["Things", "to Do"],
+    "href": "/things-to-do",
+    "image": "/images/placeholders/kayak-lake.svg",
+    "imageAlt": "Person in a red life vest kayaking on a calm lake below a forested hill"
+  },
+  {
+    "title": "Local Businesses",
+    "lines": ["Local", "Businesses"],
+    "href": "/local-businesses",
+    "image": "/images/placeholders/general-store.svg",
+    "imageAlt": "Rustic general store front with warmly lit windows and flower boxes"
+  },
+  {
+    "title": "Where to Stay",
+    "lines": ["Where", "to Stay"],
+    "href": "/eat-stay/lodging",
+    "image": "/images/placeholders/lakeside-cabin.svg",
+    "imageAlt": "Log cabin with a stone chimney beside a lake at dusk"
+  }
+]

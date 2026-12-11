@@ -1,0 +1,41 @@
+[
+  {
+    "label": "Explore",
+    "href": "/explore",
+    "children": [
+      { "label": "Explore Stoneham", "href": "/explore" },
+      { "label": "Landmarks", "href": "/explore/landmarks" },
+      { "label": "Scenic Spots", "href": "/explore/scenic-spots" },
+      { "label": "Getting Here", "href": "/explore/getting-here" }
+    ]
+  },
+  {
+    "label": "Things to Do",
+    "href": "/things-to-do",
+    "children": [
+      { "label": "All Activities", "href": "/things-to-do" },
+      { "label": "Hiking & Trails", "href": "/things-to-do/hiking-trails" },
+      { "label": "Lakes & Paddling", "href": "/things-to-do/lakes-paddling" },
+      { "label": "Winter Activities", "href": "/things-to-do/winter" },
+      { "label": "Events", "href": "/events" }
+    ]
+  },
+  {
+    "label": "Eat & Stay",
+    "href": "/eat-stay",
+    "children": [
+      { "label": "Dining", "href": "/eat-stay/dining" },
+      { "label": "Lodging", "href": "/eat-stay/lodging" }
+    ]
+  },
+  { "label": "Local Businesses", "href": "/local-businesses" },
+  { "label": "Community", "href": "/community" },
+  {
+    "label": "About",
+    "href": "/about",
+    "children": [
+      { "label": "About Stoneham", "href": "/about" },
+      { "label": "Contact", "href": "/about/contact" }
+    ]
+  }
+]

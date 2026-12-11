@@ -1,0 +1,57 @@
+[
+  {
+    "id": "holiday-craft-fair",
+    "placeholder": true,
+    "title": "Holiday Craft Fair",
+    "date": "2026-12-05",
+    "time": "10:00 AM – 2:00 PM",
+    "location": "Community Center",
+    "summary": "",
+    "category": "community",
+    "description": "Sample event in the past. Past events are hidden automatically and stay here only as an example."
+  },
+  {
+    "id": "holiday-bazaar",
+    "placeholder": true,
+    "title": "Stoneham Holiday Bazaar",
+    "date": "2026-12-19",
+    "time": "9:00 AM – 3:00 PM",
+    "location": "Community Center",
+    "summary": "",
+    "category": "community",
+    "description": "Sample event. Replace with real details: local crafts, baked goods and gifts."
+  },
+  {
+    "id": "winter-trail-day",
+    "placeholder": true,
+    "title": "Winter Trail Day",
+    "date": "2027-01-09",
+    "time": "10:00 AM",
+    "location": "Trailhead parking area",
+    "summary": "Guided snowshoe hike",
+    "category": "winter",
+    "description": "Sample event. Replace with real details: a guided snowshoe outing for all ability levels."
+  },
+  {
+    "id": "ice-fishing-derby",
+    "placeholder": true,
+    "title": "Ice Fishing Derby",
+    "date": "2027-02-06",
+    "time": "6:00 AM – 3:00 PM",
+    "location": "Stoneham Lake",
+    "summary": "",
+    "category": "winter",
+    "description": "Sample event. Replace with real details, location and rules."
+  },
+  {
+    "id": "spring-trail-cleanup",
+    "placeholder": true,
+    "title": "Spring Trail Clean-Up",
+    "date": "2027-04-24",
+    "time": "9:00 AM",
+    "location": "Town Office",
+    "summary": "",
+    "category": "community",
+    "description": "Sample event. Replace with real details."
+  }
+]

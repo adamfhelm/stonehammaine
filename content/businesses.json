@@ -1,0 +1,93 @@
+[
+  {
+    "id": "example-general-store",
+    "placeholder": true,
+    "name": "Example General Store",
+    "category": "shop",
+    "description": "Sample listing. Groceries, coffee, bait and local goods, the kind of store most visitors stop at first.",
+    "photo": "/images/placeholders/general-store.svg",
+    "photoAlt": "Rustic general store front",
+    "address": "1 Example Road, Stoneham, ME 04231",
+    "website": "https://example.com",
+    "phone": "(207) 555-0101",
+    "coordinates": { "lat": 44.235, "lng": -70.83 }
+  },
+  {
+    "id": "example-craft-gallery",
+    "placeholder": true,
+    "name": "Example Craft Gallery",
+    "category": "shop",
+    "description": "Sample listing. Handmade pottery, woodwork and art from western Maine makers.",
+    "photo": "/images/placeholders/general-store.svg",
+    "photoAlt": "Rustic shop front",
+    "address": "2 Example Road, Stoneham, ME 04231",
+    "website": "https://example.com",
+    "phone": "(207) 555-0102",
+    "coordinates": { "lat": 44.236, "lng": -70.828 }
+  },
+  {
+    "id": "example-lakeside-cafe",
+    "placeholder": true,
+    "name": "Example Lakeside Café",
+    "category": "dining",
+    "description": "Sample listing. Breakfast and lunch with a view of the water.",
+    "photo": "/images/placeholders/lakeside-cabin.svg",
+    "photoAlt": "Lakeside building at dusk",
+    "address": "3 Example Road, Stoneham, ME 04231",
+    "website": "https://example.com",
+    "phone": "(207) 555-0103",
+    "coordinates": { "lat": 44.24, "lng": -70.835 }
+  },
+  {
+    "id": "example-tavern",
+    "placeholder": true,
+    "name": "Example Mountain Tavern",
+    "category": "dining",
+    "description": "Sample listing. Hearty dinners after a day on the trails.",
+    "photo": "/images/placeholders/general-store.svg",
+    "photoAlt": "Wooden building with lit windows",
+    "address": "4 Example Road, Stoneham, ME 04231",
+    "website": "https://example.com",
+    "phone": "(207) 555-0104",
+    "coordinates": { "lat": 44.233, "lng": -70.84 }
+  },
+  {
+    "id": "example-lake-cabins",
+    "placeholder": true,
+    "name": "Example Lake Cabins",
+    "category": "lodging",
+    "description": "Sample listing. Rustic waterfront cabins with docks and canoes.",
+    "photo": "/images/placeholders/lakeside-cabin.svg",
+    "photoAlt": "Log cabin beside a lake",
+    "address": "5 Example Road, Stoneham, ME 04231",
+    "website": "https://example.com",
+    "phone": "(207) 555-0105",
+    "coordinates": { "lat": 44.245, "lng": -70.82 }
+  },
+  {
+    "id": "example-inn",
+    "placeholder": true,
+    "name": "Example Mountain Inn",
+    "category": "lodging",
+    "description": "Sample listing. A small inn near the national forest trailheads.",
+    "photo": "/images/placeholders/lakeside-cabin.svg",
+    "photoAlt": "Cabin-style inn among pines",
+    "address": "6 Example Road, Stoneham, ME 04231",
+    "website": "https://example.com",
+    "phone": "(207) 555-0106",
+    "coordinates": { "lat": 44.23, "lng": -70.845 }
+  },
+  {
+    "id": "example-outfitters",
+    "placeholder": true,
+    "name": "Example Outfitters",
+    "category": "outfitter",
+    "description": "Sample listing. Canoe and kayak rentals in summer, snowshoes in winter.",
+    "photo": "/images/placeholders/kayak-lake.svg",
+    "photoAlt": "Kayaker on a lake",
+    "address": "7 Example Road, Stoneham, ME 04231",
+    "website": "https://example.com",
+    "phone": "(207) 555-0107",
+    "coordinates": { "lat": 44.238, "lng": -70.825 }
+  }
+]

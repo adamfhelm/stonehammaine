@@ -1,0 +1,10 @@
+[
+  { "label": "Hiking & Trails", "icon": "mountain", "href": "/things-to-do/hiking-trails" },
+  { "label": "Lakes & Paddling", "icon": "waves", "href": "/things-to-do/lakes-paddling" },
+  { "label": "Winter Activities", "icon": "snowflake", "href": "/things-to-do/winter" },
+  { "label": "Dining", "icon": "utensils", "href": "/eat-stay/dining" },
+  { "label": "Lodging", "icon": "bed", "href": "/eat-stay/lodging" },
+  { "label": "Local Shops", "icon": "shopping-bag", "href": "/local-businesses/shops" },
+  { "label": "Events", "icon": "calendar", "href": "/events" },
+  { "label": "Scenic Spots", "icon": "camera", "href": "/explore/scenic-spots" }
+]

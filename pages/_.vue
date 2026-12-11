@@ -1,0 +1,278 @@
+<template>
+  <div class="section-page">
+    <template v-if="page">
+      <header class="section-page__head">
+        <div class="section-page__wrap">
+          <nav aria-label="Breadcrumb" class="breadcrumb">
+            <ol>
+              <li><NuxtLink to="/">Home</NuxtLink></li>
+              <li v-for="crumb in breadcrumbs" :key="crumb.path">
+                <SiteIcon name="chevron-right" :size="14" />
+                <NuxtLink v-if="crumb.path !== path" :to="crumb.path">{{ crumb.title }}</NuxtLink>
+                <span v-else aria-current="page">{{ crumb.title }}</span>
+              </li>
+            </ol>
+          </nav>
+          <h1 class="section-page__title">{{ page.title }}</h1>
+          <p class="section-page__intro">{{ page.intro }}</p>
+        </div>
+      </header>
+
+      <div class="section-page__wrap section-page__content">
+        <p class="stub-note">
+          <SiteIcon name="info" :size="20" />
+          <span>This page is a placeholder. Content and listings marked “Sample” will be replaced with real information.</span>
+        </p>
+
+        <section v-if="children.length" class="section-block" aria-labelledby="explore-more">
+          <h2 id="explore-more" class="section-block__title">In this section</h2>
+          <ul class="child-links">
+            <li v-for="child in children" :key="child.path">
+              <NuxtLink :to="child.path" class="child-link">
+                <span>
+                  <strong>{{ child.title }}</strong>
+                  <span>{{ child.intro }}</span>
+                </span>
+                <SiteIcon name="arrow-right" :size="20" :stroke-width="2" />
+              </NuxtLink>
+            </li>
+          </ul>
+        </section>
+
+        <section v-if="page.events" class="section-block" aria-labelledby="events-heading">
+          <h2 id="events-heading" class="section-block__title">Upcoming events</h2>
+          <ul v-if="eventList.length" class="event-list">
+            <li v-for="event in eventList" :key="event.id"><EventCard :event="event" /></li>
+          </ul>
+          <p v-else class="empty">No upcoming events are listed yet.</p>
+        </section>
+
+        <section
+          v-for="(group, gi) in listingGroups"
+          :key="gi"
+          class="section-block"
+          :aria-labelledby="'listings-' + gi"
+        >
+          <h2 :id="'listings-' + gi" class="section-block__title">{{ group.heading }}</h2>
+          <ul v-if="group.items.length" class="listing-grid">
+            <li v-for="item in group.items" :key="item.id"><ListingCard :item="item" /></li>
+          </ul>
+          <p v-else class="empty">Nothing listed here yet.</p>
+        </section>
+      </div>
+    </template>
+
+    <div v-else class="section-page__wrap not-found">
+      <h1 class="section-page__title">Page not found</h1>
+      <p class="section-page__intro">We couldn't find that page. Try one of these instead:</p>
+      <ul class="child-links">
+        <li v-for="item in topLevel" :key="item.href">
+          <NuxtLink :to="item.href" class="child-link">
+            <strong>{{ item.label }}</strong>
+            <SiteIcon name="arrow-right" :size="20" :stroke-width="2" />
+          </NuxtLink>
+        </li>
+      </ul>
+    </div>
+  </div>
+</template>
+
+<script>
+import SiteIcon from "~/components/site/SiteIcon.vue";
+import ListingCard from "~/components/site/ListingCard.vue";
+import EventCard from "~/components/site/EventCard.vue";
+import { site, pages, navigation, events, getPage, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
+import { upcomingEvents, eventJsonLd } from "~/utils/events";
+
+const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
+
+export default {
+  name: "SectionPage",
+  components: { SiteIcon, ListingCard, EventCard },
+  layout: "site",
+  asyncData({ route, res }) {
+    if (process.server && res && !getPage(route.path)) res.statusCode = 404;
+    return {};
+  },
+  computed: {
+    path() {
+      return normalizePath(this.$route.path);
+    },
+    page() {
+      return getPage(this.path);
+    },
+    breadcrumbs() {
+      const crumbs = [];
+      let p = this.path;
+      while (p && pages[p]) {
+        crumbs.unshift({ path: p, title: pages[p].title });
+        p = pages[p].parent;
+      }
+      return crumbs;
+    },
+    children() {
+      return (this.page.children || []).map((p) => ({ path: p, title: pages[p].title, intro: pages[p].intro }));
+    },
+    eventList() {
+      return upcomingEvents(events, this.page.events || {});
+    },
+    listingGroups() {
+      return (this.page.listings || []).map((l) => ({
+        heading: l.heading || SOURCE_HEADINGS[l.source] || "Listings",
+        items: listingsFor(l),
+      }));
+    },
+    topLevel() {
+      return navigation;
+    },
+  },
+  head() {
+    if (!this.page) return { title: `Page not found | ${site.name}`, meta: [{ hid: "robots", name: "robots", content: "noindex" }] };
+    const head = seoHead({ title: this.page.title, description: this.page.intro, path: this.path });
+    const ld = [
+      ...this.listingGroups
+        .flatMap((g) => g.items)
+        .filter((i) => !i.placeholder && ["shop", "dining", "lodging", "outfitter"].includes(i.category))
+        .map((i) => localBusinessJsonLd(i, site.url)),
+      ...(this.page.events ? this.eventList.filter((e) => !e.placeholder).map((e) => eventJsonLd(e, site.url)) : []),
+    ];
+    if (ld.length) head.script = [{ hid: "ld-page", type: "application/ld+json", json: ld }];
+    return head;
+  },
+};
+</script>
+
+<style>
+.section-page__wrap {
+  max-width: var(--max-wide);
+  margin: 0 auto;
+  padding: 0 28px;
+}
+.section-page__head {
+  padding: 36px 0 32px;
+  background: var(--band);
+  border-bottom: 1px solid var(--line);
+}
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  font: 500 15px/1.3 var(--font-sans);
+  color: var(--ink-soft);
+}
+.breadcrumb li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.breadcrumb a {
+  color: var(--green);
+}
+.section-page__title {
+  margin: 0 0 10px;
+  font: 900 clamp(2rem, 4vw, 3rem) / 1.1 var(--font-serif);
+  color: var(--ink);
+}
+.section-page__intro {
+  max-width: 62ch;
+  margin: 0;
+  font: italic 400 clamp(1.05rem, 1.5vw, 1.25rem) / 1.55 var(--font-serif);
+  color: var(--ink-soft);
+}
+.section-page__content {
+  padding-top: 28px;
+}
+.stub-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0 0 32px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  background: #fbefd5;
+  color: #5c3d00;
+  font: 400 16px/1.5 var(--font-sans);
+}
+.stub-note .site-icon {
+  margin-top: 2px;
+}
+.section-block {
+  margin-bottom: 44px;
+}
+.section-block__title {
+  margin: 0 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line-strong);
+  font: 700 clamp(1.35rem, 2vw, 1.65rem) / 1.2 var(--font-serif);
+}
+.child-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.child-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 100%;
+  padding: 18px 20px;
+  border-radius: var(--radius-lg);
+  background: #fff;
+  border: 1px solid var(--line);
+  color: var(--ink) !important;
+  text-decoration: none;
+}
+.child-link strong {
+  display: block;
+  font: 700 18px/1.3 var(--font-serif);
+}
+.child-link span span {
+  display: block;
+  margin-top: 4px;
+  font: 400 15px/1.45 var(--font-sans);
+  color: var(--ink-soft);
+}
+.child-link .site-icon {
+  color: var(--green);
+}
+.child-link:hover {
+  border-color: var(--green);
+}
+.listing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.event-list {
+  display: grid;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.empty {
+  color: var(--ink-soft);
+}
+.not-found {
+  padding-top: 56px;
+}
+.not-found .section-page__intro {
+  margin-bottom: 28px;
+}
+@media (max-width: 600px) {
+  .section-page__wrap {
+    padding: 0 16px;
+  }
+}
+</style>

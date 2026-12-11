@@ -1,0 +1,100 @@
+{
+  "/explore": {
+    "title": "Explore Stoneham",
+    "intro": "Mountains, lakes and quiet back roads at the edge of the White Mountain National Forest. Start with the landmarks and scenic spots below.",
+    "children": ["/explore/landmarks", "/explore/scenic-spots", "/explore/getting-here"]
+  },
+  "/explore/landmarks": {
+    "title": "Landmarks",
+    "parent": "/explore",
+    "intro": "Summits, trails, lakes and viewpoints in and around Stoneham.",
+    "listings": [{ "source": "landmarks" }]
+  },
+  "/explore/scenic-spots": {
+    "title": "Scenic Spots",
+    "parent": "/explore",
+    "intro": "Places to stop, look and take a photo.",
+    "listings": [{ "source": "landmarks", "categories": ["scenic", "summit"] }]
+  },
+  "/explore/getting-here": {
+    "title": "Getting Here",
+    "parent": "/explore",
+    "intro": "Directions, road conditions and seasonal travel tips will go here."
+  },
+  "/things-to-do": {
+    "title": "Things to Do",
+    "intro": "Hike, paddle, fish, snowshoe, and explore the nearby White Mountain National Forest in every season.",
+    "children": ["/things-to-do/hiking-trails", "/things-to-do/lakes-paddling", "/things-to-do/winter", "/events"]
+  },
+  "/things-to-do/hiking-trails": {
+    "title": "Hiking & Trails",
+    "parent": "/things-to-do",
+    "intro": "Trails from easy lakeside walks to full-day summit hikes.",
+    "listings": [{ "source": "landmarks", "categories": ["trail", "summit"] }]
+  },
+  "/things-to-do/lakes-paddling": {
+    "title": "Lakes & Paddling",
+    "parent": "/things-to-do",
+    "intro": "Quiet lakes for canoeing, kayaking, swimming and fishing.",
+    "listings": [
+      { "source": "landmarks", "categories": ["lake"] },
+      { "source": "businesses", "categories": ["outfitter"], "heading": "Rentals & outfitters" }
+    ]
+  },
+  "/things-to-do/winter": {
+    "title": "Winter Activities",
+    "parent": "/things-to-do",
+    "intro": "Snowshoeing, cross-country skiing, ice fishing and snowmobiling.",
+    "events": { "categories": ["winter"] },
+    "listings": [{ "source": "businesses", "categories": ["outfitter"], "heading": "Gear & rentals" }]
+  },
+  "/events": {
+    "title": "Events",
+    "parent": "/things-to-do",
+    "intro": "What's coming up in Stoneham. Past events are hidden automatically.",
+    "events": {}
+  },
+  "/eat-stay": {
+    "title": "Eat & Stay",
+    "intro": "Places to eat and places to rest after a day outdoors.",
+    "children": ["/eat-stay/dining", "/eat-stay/lodging"]
+  },
+  "/eat-stay/dining": {
+    "title": "Dining",
+    "parent": "/eat-stay",
+    "intro": "Cafés, taverns and places to pick up supplies.",
+    "listings": [{ "source": "businesses", "categories": ["dining"] }]
+  },
+  "/eat-stay/lodging": {
+    "title": "Lodging",
+    "parent": "/eat-stay",
+    "intro": "Cabins, inns and campgrounds.",
+    "listings": [{ "source": "businesses", "categories": ["lodging"] }]
+  },
+  "/local-businesses": {
+    "title": "Local Businesses",
+    "intro": "Shops, restaurants, lodging and services run by local people.",
+    "children": ["/local-businesses/shops", "/eat-stay/dining", "/eat-stay/lodging"],
+    "listings": [{ "source": "businesses" }]
+  },
+  "/local-businesses/shops": {
+    "title": "Local Shops",
+    "parent": "/local-businesses",
+    "intro": "General stores, galleries and makers.",
+    "listings": [{ "source": "businesses", "categories": ["shop"] }]
+  },
+  "/community": {
+    "title": "Community",
+    "intro": "Town news, meetings, volunteer opportunities and community groups will go here."
+  },
+  "/about": {
+    "title": "About Stoneham",
+    "intro": "Stoneham is a small town in Oxford County, western Maine, bordering the White Mountain National Forest. History, town facts and visitor information will go here.",
+    "children": ["/about/contact"]
+  },
+  "/about/contact": {
+    "title": "Contact",
+    "parent": "/about",
+    "intro": "Questions, corrections or a business to add? Contact details and a form will go here."
+  }
+}

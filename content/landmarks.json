@@ -1,0 +1,67 @@
+[
+  {
+    "id": "example-summit",
+    "placeholder": true,
+    "name": "Example Summit",
+    "category": "summit",
+    "description": "Sample landmark. A rocky summit with long views over the western Maine mountains.",
+    "photo": "/images/placeholders/summit-view.svg",
+    "photoAlt": "Rocky mountain summit view",
+    "address": "Trailhead on Example Road, Stoneham, ME",
+    "website": "",
+    "phone": "",
+    "coordinates": { "lat": 44.27, "lng": -70.9 }
+  },
+  {
+    "id": "example-loop-trail",
+    "placeholder": true,
+    "name": "Example Loop Trail",
+    "category": "trail",
+    "description": "Sample landmark. A moderate loop through hardwood forest past a waterfall.",
+    "photo": "/images/placeholders/summit-view.svg",
+    "photoAlt": "Forested ridges seen from a trail",
+    "address": "Example Road, Stoneham, ME",
+    "website": "",
+    "phone": "",
+    "coordinates": { "lat": 44.26, "lng": -70.88 }
+  },
+  {
+    "id": "example-lake",
+    "placeholder": true,
+    "name": "Example Lake",
+    "category": "lake",
+    "description": "Sample landmark. A quiet lake for paddling, swimming and fishing, with a small public launch.",
+    "photo": "/images/placeholders/kayak-lake.svg",
+    "photoAlt": "Calm lake with forested shore",
+    "address": "Example Road, Stoneham, ME",
+    "website": "",
+    "phone": "",
+    "coordinates": { "lat": 44.22, "lng": -70.82 }
+  },
+  {
+    "id": "example-overlook",
+    "placeholder": true,
+    "name": "Example Scenic Overlook",
+    "category": "scenic",
+    "description": "Sample landmark. A roadside pull-off with sunrise views over the lake and mountains.",
+    "photo": "/images/placeholders/hero-lake.svg",
+    "photoAlt": "Misty lake and mountain at sunrise",
+    "address": "Example Road, Stoneham, ME",
+    "website": "",
+    "phone": "",
+    "coordinates": { "lat": 44.25, "lng": -70.86 }
+  },
+  {
+    "id": "example-winter-view",
+    "placeholder": true,
+    "name": "Example Winter Viewpoint",
+    "category": "scenic",
+    "description": "Sample landmark. Snowy pines and a view of snow-capped peaks.",
+    "photo": "/images/placeholders/winter-pines.svg",
+    "photoAlt": "Snowy pines and a snow-capped mountain",
+    "address": "Example Road, Stoneham, ME",
+    "website": "",
+    "phone": "",
+    "coordinates": { "lat": 44.255, "lng": -70.87 }
+  }
+]
