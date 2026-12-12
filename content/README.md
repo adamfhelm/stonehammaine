@@ -37,7 +37,10 @@ Files are viewable on the site because of a bucket policy that lets anyone read 
 list or change) objects. The bucket is on an E3 endpoint, which has no per-file "public"
 setting. Apply the policy once with `npm run media:public-policy`.
 
-Write `imageAlt`/`photoAlt` text describing each photo. The bucket address is
+Write `imageAlt`/`photoAlt` text describing each photo. Strip location data from phone
+photos and resize them before uploading (the original cover photo is kept, unuploaded, in
+`media/.originals/`). The hero also takes `imageSrcset` (`[{ "src", "width" }]`) plus
+`imageWidth`/`imageHeight`, so phones download the 1200px version instead of the 2400px one. The bucket address is
 `mediaBaseUrl` in `site.json`; set `NUXT_ENV_MEDIA_BASE_URL` in `.env` to use a CDN instead.
 The upload needs `LINODE_S3_ACCESS_KEY` and `LINODE_S3_SECRET_KEY` in `.env`
 (see `.env.example`).

@@ -3,9 +3,11 @@
     <img
       class="hero__image"
       :src="mediaUrl(hero.image)"
+      :srcset="mediaSrcset(hero.imageSrcset)"
+      :sizes="hero.imageSrcset ? '100vw' : undefined"
       :alt="hero.imageAlt"
-      width="1600"
-      height="720"
+      :width="hero.imageWidth || 1600"
+      :height="hero.imageHeight || 720"
       fetchpriority="high"
       decoding="async"
     />
@@ -31,13 +33,13 @@
 
 <script>
 import SiteIcon from "./SiteIcon.vue";
-import { mediaUrl } from "~/utils/content";
+import { mediaUrl, mediaSrcset } from "~/utils/content";
 
 export default {
   name: "HomeHero",
   components: { SiteIcon },
   props: { hero: { type: Object, required: true } },
-  methods: { mediaUrl },
+  methods: { mediaUrl, mediaSrcset },
 };
 </script>
 
@@ -56,7 +58,7 @@ export default {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 60% 50%;
+  object-position: 50% 42%;
 }
 .hero__shade {
   position: absolute;
@@ -98,7 +100,7 @@ export default {
     min-height: 560px;
   }
   .hero__image {
-    object-position: 72% 50%;
+    object-position: 78% 50%;
   }
   .hero__shade {
     background: linear-gradient(0deg, rgba(12, 20, 15, 0.85) 0%, rgba(12, 20, 15, 0.6) 50%, rgba(12, 20, 15, 0.15) 100%);

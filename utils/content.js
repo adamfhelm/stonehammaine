@@ -22,6 +22,12 @@ export function mediaUrl(path) {
 }
 
 // Absolute URL for <meta> tags and structured data.
+/** Build an <img srcset> string from [{ src, width }], resolving media/ paths. */
+export function mediaSrcset(sources) {
+  if (!Array.isArray(sources) || !sources.length) return undefined;
+  return sources.map((s) => `${mediaUrl(s.src)} ${s.width}w`).join(", ");
+}
+
 export function absoluteUrl(path) {
   const url = mediaUrl(path);
   return /^https?:\/\//.test(url) ? url : site.url + url;

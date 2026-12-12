@@ -20,7 +20,7 @@ import PromoCard from "~/components/site/PromoCard.vue";
 import VideoModal from "~/components/site/VideoModal.vue";
 import categories from "~/content/categories.json";
 import features from "~/content/features.json";
-import { site, events, seoHead, mediaUrl } from "~/utils/content";
+import { site, events, seoHead, mediaUrl, mediaSrcset } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 
 export default {
@@ -49,7 +49,13 @@ export default {
       ...this.upcoming.filter((e) => !e.placeholder).map((e) => eventJsonLd(e, site.url)),
     ];
     head.script = [{ hid: "ld-home", type: "application/ld+json", json: ld }];
-    head.link.push({ hid: "preload-hero", rel: "preload", as: "image", href: mediaUrl(site.hero.image) });
+    const hero = site.hero;
+    const preload = { hid: "preload-hero", rel: "preload", as: "image", href: mediaUrl(hero.image), fetchpriority: "high" };
+    if (hero.imageSrcset) {
+      preload.imagesrcset = mediaSrcset(hero.imageSrcset);
+      preload.imagesizes = "100vw";
+    }
+    head.link.push(preload);
     return head;
   },
 };

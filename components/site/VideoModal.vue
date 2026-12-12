@@ -86,7 +86,10 @@ export default {
     },
     trapFocus(event) {
       // The iframe is the only other focus stop; keep Tab inside the dialog.
-      const focusable = this.$refs.dialog.querySelectorAll("button, iframe, video, a[href]");
+      // Skip the fallback link inside <video>: it is never shown when the video plays.
+      const focusable = [...this.$refs.dialog.querySelectorAll("button, iframe, video, a[href]")].filter(
+        (el) => !el.closest("video") || el.tagName === "VIDEO"
+      );
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
       if (event.shiftKey && document.activeElement === first) {

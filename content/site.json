@@ -8,8 +8,15 @@
   "hero": {
     "titleLines": ["Discover", "Stoneham, Maine"],
     "subtitle": "A mountain lakeside community in the heart of Maine's western wilderness.",
-    "image": "/images/placeholders/hero-lake.svg",
-    "imageAlt": "Misty lake at sunrise below a forested mountain, with a canoe and two Adirondack chairs on a wooden dock",
+    "image": "media/pictures/cover-lake-boathouse-2400.jpg",
+    "imageSrcset": [
+      { "src": "media/pictures/cover-lake-boathouse-1200.jpg", "width": 1200 },
+      { "src": "media/pictures/cover-lake-boathouse-1800.jpg", "width": 1800 },
+      { "src": "media/pictures/cover-lake-boathouse-2400.jpg", "width": 2400 }
+    ],
+    "imageWidth": 2400,
+    "imageHeight": 1800,
+    "imageAlt": "Calm lake reflecting forested hills under a clear blue sky, with a small boathouse among the trees on the shore",
     "primaryCta": { "label": "Explore Stoneham", "href": "/explore" },
     "videoCta": "Watch the Video"
   },
