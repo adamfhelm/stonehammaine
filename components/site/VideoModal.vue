@@ -4,6 +4,7 @@
       <div
         ref="dialog"
         class="video-modal__dialog"
+        :class="{ 'video-modal__dialog--file': url && isFile }"
         role="dialog"
         aria-modal="true"
         aria-labelledby="video-modal-title"
@@ -16,7 +17,7 @@
             <SiteIcon name="x" :size="24" :stroke-width="2" />
           </button>
         </div>
-        <div v-if="url && isFile" class="video-modal__frame">
+        <div v-if="url && isFile" class="video-modal__frame video-modal__frame--file">
           <video :src="src" :poster="posterSrc" controls autoplay playsinline preload="metadata">
             Your browser can't play this video. <a :href="src">Download it</a> instead.
           </video>
@@ -140,13 +141,32 @@ export default {
   position: relative;
   aspect-ratio: 16 / 9;
 }
-.video-modal__frame iframe,
-.video-modal__frame video {
+.video-modal__frame iframe {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   border: 0;
+}
+/* Video files keep their own shape, so portrait phone videos aren't letterboxed
+   into a widescreen box: the dialog shrinks to fit the video. */
+.video-modal__dialog--file {
+  width: auto;
+  min-width: min(320px, 100%);
+  max-width: min(960px, 100%);
+}
+.video-modal__frame--file {
+  aspect-ratio: auto;
+  display: flex;
+  justify-content: center;
+  background: #000;
+}
+.video-modal__frame--file video {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - 120px);
 }
 .video-modal__empty {
   display: flex;

@@ -13,8 +13,8 @@
     "primaryCta": { "label": "Explore Stoneham", "href": "/explore" },
     "videoCta": "Watch the Video"
   },
-  "videoUrl": "",
-  "videoPoster": "",
+  "videoUrl": "media/video/welcome.mp4",
+  "videoPoster": "media/video/welcome-poster.jpg",
   "videoTitle": "Welcome to Stoneham, Maine",
   "promo": {
     "title": "Outdoor Adventures Year-Round",
