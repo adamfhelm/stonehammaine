@@ -5,7 +5,7 @@
         <NuxtLink :to="card.href" class="feature-card">
           <img
             class="feature-card__image"
-            :src="card.image"
+            :src="mediaUrl(card.image)"
             :alt="card.imageAlt"
             width="800"
             height="800"
@@ -25,11 +25,13 @@
 
 <script>
 import SiteIcon from "./SiteIcon.vue";
+import { mediaUrl } from "~/utils/content";
 
 export default {
   name: "FeatureCards",
   components: { SiteIcon },
   props: { cards: { type: Array, required: true } },
+  methods: { mediaUrl },
 };
 </script>
 

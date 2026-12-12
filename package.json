@@ -11,7 +11,9 @@
     "build:staging": "cross-env NODE_ENV=staging NODE_OPTIONS=--openssl-legacy-provider nuxt build",
     "start": "cross-env NODE_ENV=production NODE_OPTIONS=--openssl-legacy-provider node server/index.js",
     "start:staging": "cross-env NODE_ENV=staging NODE_OPTIONS=--openssl-legacy-provider node server/index.js",
-    "generate": "cross-env NODE_OPTIONS=--openssl-legacy-provider nuxt generate"
+    "generate": "cross-env NODE_OPTIONS=--openssl-legacy-provider nuxt generate",
+    "media:upload": "node scripts/media-upload.js",
+    "media:public-policy": "node scripts/media-upload.js --public-policy"
   },
   "dependencies": {
     "@fullstackjs/mail": "^1.0.7",

@@ -2,3 +2,7 @@ node_modules
 .nuxt
 
 .env
+
+# Media lives in the Linode bucket, not in git (npm run media:upload)
+media/*
+!media/README.md

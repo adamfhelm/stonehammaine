@@ -1,6 +1,6 @@
 <template>
   <article :id="item.id" class="listing">
-    <img class="listing__image" :src="item.photo" :alt="item.photoAlt" width="800" height="800" loading="lazy" decoding="async" />
+    <img class="listing__image" :src="mediaUrl(item.photo)" :alt="item.photoAlt" width="800" height="800" loading="lazy" decoding="async" />
     <div class="listing__body">
       <p class="listing__category">{{ categoryLabel }}</p>
       <h3 class="listing__name">
@@ -34,7 +34,7 @@
 <script>
 import SiteIcon from "./SiteIcon.vue";
 import SampleTag from "./SampleTag.vue";
-import { CATEGORY_LABELS, mapUrl } from "~/utils/content";
+import { CATEGORY_LABELS, mapUrl, mediaUrl } from "~/utils/content";
 
 export default {
   name: "ListingCard",
@@ -45,7 +45,7 @@ export default {
       return CATEGORY_LABELS[this.item.category] || this.item.category;
     },
   },
-  methods: { mapUrl },
+  methods: { mapUrl, mediaUrl },
 };
 </script>
 

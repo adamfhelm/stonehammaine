@@ -21,15 +21,33 @@ these with a "Sample" label and leaves them out of search-engine structured data
 When you add a real one, set `"placeholder": false` (or remove the line).
 
 Images in `static/images/placeholders/` are illustrations standing in for photos.
-Put real photos in `static/images/` (WebP or AVIF, about 1600px wide for the hero and
-800px for cards) and change the `image`/`photo` paths. Write `imageAlt`/`photoAlt` text
-describing each photo.
+
+## Photos and videos (Linode Object Storage)
+
+Real photos and videos are stored in the `stonehammaine-images` bucket
+(https://stonehammaine-images.us-iad-18.linodeobjects.com), not in git.
+
+1. Put the file in the `media/` folder, e.g. `media/photos/hero.webp`.
+2. Run `npm run media:upload` (add `-- --dry-run` to preview). It uploads new and
+   changed files and never deletes anything.
+3. Reference it in a content file as `"media/photos/hero.webp"`. Any `image`, `photo`,
+   `videoUrl` or `videoPoster` field accepts a `media/...` path, a `/static` path, or a full URL.
+
+Files are viewable on the site because of a bucket policy that lets anyone read (but not
+list or change) objects. The bucket is on an E3 endpoint, which has no per-file "public"
+setting. Apply the policy once with `npm run media:public-policy`.
+
+Write `imageAlt`/`photoAlt` text describing each photo. The bucket address is
+`mediaBaseUrl` in `site.json`; set `NUXT_ENV_MEDIA_BASE_URL` in `.env` to use a CDN instead.
+The upload needs `LINODE_S3_ACCESS_KEY` and `LINODE_S3_SECRET_KEY` in `.env`
+(see `.env.example`).
 
 ## Video
 
-Set `videoUrl` in `site.json` to an embed URL, for example
-`https://www.youtube-nocookie.com/embed/VIDEO_ID`. Until then the "Watch the Video"
-button opens a "coming soon" message.
+Set `videoUrl` in `site.json` to either a video in the bucket, such as
+`"media/video/welcome.mp4"` (played in the site's own player; set `videoPoster` to a
+still image), or an embed URL such as `https://www.youtube-nocookie.com/embed/VIDEO_ID`.
+Until then the "Watch the Video" button opens a "coming soon" message.
 
 ## Events
 

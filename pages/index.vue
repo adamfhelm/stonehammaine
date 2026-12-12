@@ -7,7 +7,7 @@
       <UpcomingEvents :events="upcoming" />
       <PromoCard :promo="site.promo" />
     </div>
-    <VideoModal :open="videoOpen" :url="site.videoUrl" :title="site.videoTitle" @close="videoOpen = false" />
+    <VideoModal :open="videoOpen" :url="site.videoUrl" :poster="site.videoPoster || ''" :title="site.videoTitle" @close="videoOpen = false" />
   </div>
 </template>
 
@@ -20,7 +20,7 @@ import PromoCard from "~/components/site/PromoCard.vue";
 import VideoModal from "~/components/site/VideoModal.vue";
 import categories from "~/content/categories.json";
 import features from "~/content/features.json";
-import { site, events, seoHead } from "~/utils/content";
+import { site, events, seoHead, mediaUrl } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 
 export default {
@@ -49,7 +49,7 @@ export default {
       ...this.upcoming.filter((e) => !e.placeholder).map((e) => eventJsonLd(e, site.url)),
     ];
     head.script = [{ hid: "ld-home", type: "application/ld+json", json: ld }];
-    head.link.push({ hid: "preload-hero", rel: "preload", as: "image", href: site.hero.image });
+    head.link.push({ hid: "preload-hero", rel: "preload", as: "image", href: mediaUrl(site.hero.image) });
     return head;
   },
 };

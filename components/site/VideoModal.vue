@@ -16,9 +16,14 @@
             <SiteIcon name="x" :size="24" :stroke-width="2" />
           </button>
         </div>
-        <div v-if="url" class="video-modal__frame">
+        <div v-if="url && isFile" class="video-modal__frame">
+          <video :src="src" :poster="posterSrc" controls autoplay playsinline preload="metadata">
+            Your browser can't play this video. <a :href="src">Download it</a> instead.
+          </video>
+        </div>
+        <div v-else-if="url" class="video-modal__frame">
           <iframe
-            :src="url"
+            :src="src"
             :title="title"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen
@@ -36,6 +41,7 @@
 
 <script>
 import SiteIcon from "./SiteIcon.vue";
+import { mediaUrl } from "~/utils/content";
 
 export default {
   name: "VideoModal",
@@ -44,6 +50,19 @@ export default {
     open: { type: Boolean, default: false },
     url: { type: String, default: "" },
     title: { type: String, default: "Video" },
+    poster: { type: String, default: "" },
+  },
+  computed: {
+    src() {
+      return mediaUrl(this.url);
+    },
+    posterSrc() {
+      return this.poster ? mediaUrl(this.poster) : undefined;
+    },
+    // A video file (e.g. from the media bucket) rather than a YouTube/Vimeo embed page
+    isFile() {
+      return /\.(mp4|webm|mov|m4v)(\?|#|$)/i.test(this.url);
+    },
   },
   watch: {
     open(value) {
@@ -66,7 +85,7 @@ export default {
     },
     trapFocus(event) {
       // The iframe is the only other focus stop; keep Tab inside the dialog.
-      const focusable = this.$refs.dialog.querySelectorAll("button, iframe, a[href]");
+      const focusable = this.$refs.dialog.querySelectorAll("button, iframe, video, a[href]");
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
       if (event.shiftKey && document.activeElement === first) {
@@ -121,7 +140,8 @@ export default {
   position: relative;
   aspect-ratio: 16 / 9;
 }
-.video-modal__frame iframe {
+.video-modal__frame iframe,
+.video-modal__frame video {
   position: absolute;
   inset: 0;
   width: 100%;

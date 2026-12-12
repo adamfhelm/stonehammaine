@@ -9,6 +9,24 @@ export { site, navigation, pages, businesses, landmarks, events };
 
 const sources = { businesses, landmarks };
 
+// Images and videos stored in the Linode Object Storage bucket are written in
+// content files as "media/<path>", matching the local media/ folder that
+// `npm run media:upload` sends to the bucket. Anything else (an absolute URL,
+// or a /path served from static/) is returned unchanged.
+// NUXT_ENV_MEDIA_BASE_URL overrides the bucket address, e.g. for a CDN.
+const MEDIA_BASE = (process.env.NUXT_ENV_MEDIA_BASE_URL || site.mediaBaseUrl || "").replace(/\/+$/, "");
+
+export function mediaUrl(path) {
+  if (!path || !path.startsWith("media/")) return path;
+  return `${MEDIA_BASE}/${path.slice("media/".length).split("/").map(encodeURIComponent).join("/")}`;
+}
+
+// Absolute URL for <meta> tags and structured data.
+export function absoluteUrl(path) {
+  const url = mediaUrl(path);
+  return /^https?:\/\//.test(url) ? url : site.url + url;
+}
+
 export const CATEGORY_LABELS = {
   shop: "Shop",
   dining: "Dining",
@@ -44,7 +62,7 @@ export function localBusinessJsonLd(item, siteUrl) {
     "@type": item.category === "lodging" ? "LodgingBusiness" : item.category === "dining" ? "Restaurant" : "LocalBusiness",
     name: item.name,
     description: item.description,
-    image: siteUrl + item.photo,
+    image: absoluteUrl(item.photo),
     telephone: item.phone || undefined,
     url: item.website || undefined,
     address: item.address,
@@ -59,7 +77,7 @@ export function seoHead({ title, description, path, image }) {
   const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | Lakes, Mountains & Wilderness`;
   const desc = description || site.description;
   const url = site.url + normalizePath(path);
-  const img = site.url + (image || site.ogImage);
+  const img = absoluteUrl(image || site.ogImage);
   return {
     title: fullTitle,
     meta: [

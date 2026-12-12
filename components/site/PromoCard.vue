@@ -1,7 +1,7 @@
 <template>
   <section class="promo" aria-labelledby="promo-title">
     <div class="promo__media">
-      <img :src="promo.image" :alt="promo.imageAlt" width="800" height="600" loading="lazy" decoding="async" />
+      <img :src="mediaUrl(promo.image)" :alt="promo.imageAlt" width="800" height="600" loading="lazy" decoding="async" />
     </div>
     <div class="promo__body">
       <h2 id="promo-title" class="promo__title">{{ promo.title }}</h2>
@@ -16,11 +16,13 @@
 
 <script>
 import SiteIcon from "./SiteIcon.vue";
+import { mediaUrl } from "~/utils/content";
 
 export default {
   name: "PromoCard",
   components: { SiteIcon },
   props: { promo: { type: Object, required: true } },
+  methods: { mediaUrl },
 };
 </script>
 

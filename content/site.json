@@ -4,6 +4,7 @@
   "url": "https://stonehammaine.com",
   "description": "Visitor guide to Stoneham, Maine: a mountain-and-lake town in western Maine next to the White Mountain National Forest. Find landmarks, local businesses, lodging, dining, events and things to do in every season.",
   "ogImage": "/images/og-image.png",
+  "mediaBaseUrl": "https://stonehammaine-images.us-iad-18.linodeobjects.com",
   "hero": {
     "titleLines": ["Discover", "Stoneham, Maine"],
     "subtitle": "A mountain lakeside community in the heart of Maine's western wilderness.",
@@ -13,6 +14,7 @@
     "videoCta": "Watch the Video"
   },
   "videoUrl": "",
+  "videoPoster": "",
   "videoTitle": "Welcome to Stoneham, Maine",
   "promo": {
     "title": "Outdoor Adventures Year-Round",

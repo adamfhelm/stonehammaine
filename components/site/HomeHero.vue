@@ -2,7 +2,7 @@
   <section class="hero" aria-labelledby="hero-title">
     <img
       class="hero__image"
-      :src="hero.image"
+      :src="mediaUrl(hero.image)"
       :alt="hero.imageAlt"
       width="1600"
       height="720"
@@ -31,11 +31,13 @@
 
 <script>
 import SiteIcon from "./SiteIcon.vue";
+import { mediaUrl } from "~/utils/content";
 
 export default {
   name: "HomeHero",
   components: { SiteIcon },
   props: { hero: { type: Object, required: true } },
+  methods: { mediaUrl },
 };
 </script>
 
