@@ -52,30 +52,127 @@
     "coordinates": { "lat": 44.233, "lng": -70.84 }
   },
   {
-    "id": "example-lake-cabins",
-    "placeholder": true,
-    "name": "Example Lake Cabins",
+    "id": "meadowbrook",
+    "featured": true,
+    "name": "Meadowbrook",
     "category": "lodging",
-    "description": "Sample listing. Rustic waterfront cabins with docks and canoes.",
-    "photo": "/images/placeholders/lakeside-cabin.svg",
-    "photoAlt": "Log cabin beside a lake",
-    "address": "5 Example Road, Stoneham, ME 04231",
-    "website": "https://example.com",
-    "phone": "(207) 555-0105",
-    "coordinates": { "lat": 44.245, "lng": -70.82 }
-  },
-  {
-    "id": "example-inn",
-    "placeholder": true,
-    "name": "Example Mountain Inn",
-    "category": "lodging",
-    "description": "Sample listing. A small inn near the national forest trailheads.",
-    "photo": "/images/placeholders/lakeside-cabin.svg",
-    "photoAlt": "Cabin-style inn among pines",
-    "address": "6 Example Road, Stoneham, ME 04231",
-    "website": "https://example.com",
-    "phone": "(207) 555-0106",
-    "coordinates": { "lat": 44.23, "lng": -70.845 }
+    "description": "Boutique lakeside cottage with four seasons of guided recreational opportunity in the beautiful mountains of western Maine. Miles of cross-country skiing, hiking, paddle boarding, and more.",
+    "photo": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
+    "photoAlt": "Meadowbrook cottage glowing at night behind snowbanks, with a lit tree on the deck and tall windows",
+    "detailsHref": "/eat-stay/lodging",
+    "contact": true,
+    "photos": [
+      {
+        "src": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/cottage-winter-night-900.jpg", "width": 900 },
+          { "src": "media/pictures/meadowbrook/cottage-winter-night-1600.jpg", "width": 1600 }
+        ],
+        "width": 1600,
+        "height": 1200,
+        "alt": "Meadowbrook cottage glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
+      },
+      {
+        "src": "media/pictures/meadowbrook/lake-autumn-evening-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/lake-autumn-evening-900.jpg", "width": 900 },
+          { "src": "media/pictures/meadowbrook/lake-autumn-evening-1600.jpg", "width": 1600 }
+        ],
+        "width": 1600,
+        "height": 900,
+        "alt": "Still lake at evening reflecting low mountains in autumn color"
+      },
+      {
+        "src": "media/pictures/meadowbrook/living-room-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/living-room-900.jpg", "width": 900 },
+          { "src": "media/pictures/meadowbrook/living-room-1600.jpg", "width": 1600 }
+        ],
+        "width": 1600,
+        "height": 1200,
+        "alt": "Wood-paneled living room with a leather sectional, rocking chair and glass doors opening to a snowy deck"
+      },
+      {
+        "src": "media/pictures/meadowbrook/fireplace-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/fireplace-900.jpg", "width": 676 },
+          { "src": "media/pictures/meadowbrook/fireplace-1600.jpg", "width": 1200 }
+        ],
+        "width": 1200,
+        "height": 1600,
+        "alt": "Brick hearth with a fire burning in the wood stove, stacked firewood and a long-haired cat on the rug"
+      },
+      {
+        "src": "media/pictures/meadowbrook/bedroom-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/bedroom-900.jpg", "width": 566 },
+          { "src": "media/pictures/meadowbrook/bedroom-1600.jpg", "width": 1006 }
+        ],
+        "width": 1006,
+        "height": 1600,
+        "alt": "Bedroom with a patterned red and blue bedspread, a window seat alcove and a view into the woods"
+      },
+      {
+        "src": "media/pictures/meadowbrook/bedroom-windows-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/bedroom-windows-900.jpg", "width": 662 },
+          { "src": "media/pictures/meadowbrook/bedroom-windows-1600.jpg", "width": 1176 }
+        ],
+        "width": 1176,
+        "height": 1600,
+        "alt": "Bedroom with pine ceiling, white curtains and windows looking out to green trees"
+      },
+      {
+        "src": "media/pictures/meadowbrook/cottage-autumn-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/cottage-autumn-900.jpg", "width": 675 },
+          { "src": "media/pictures/meadowbrook/cottage-autumn-1600.jpg", "width": 1200 }
+        ],
+        "width": 1200,
+        "height": 1600,
+        "alt": "Meadowbrook cottage in autumn, with a brick chimney, orange door and split firewood in the yard"
+      },
+      {
+        "src": "media/pictures/meadowbrook/cross-country-skis-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/cross-country-skis-900.jpg", "width": 676 },
+          { "src": "media/pictures/meadowbrook/cross-country-skis-1600.jpg", "width": 1200 }
+        ],
+        "width": 1200,
+        "height": 1600,
+        "alt": "Red cross-country skis and poles standing in deep snow among birch trees"
+      },
+      {
+        "src": "media/pictures/meadowbrook/ski-trail-mountain-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/ski-trail-mountain-900.jpg", "width": 676 },
+          { "src": "media/pictures/meadowbrook/ski-trail-mountain-1600.jpg", "width": 1200 }
+        ],
+        "width": 1200,
+        "height": 1600,
+        "alt": "Packed snow trail curving between evergreens toward a rocky mountain"
+      },
+      {
+        "src": "media/pictures/meadowbrook/ski-trail-birches-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/ski-trail-birches-900.jpg", "width": 676 },
+          { "src": "media/pictures/meadowbrook/ski-trail-birches-1600.jpg", "width": 1200 }
+        ],
+        "width": 1200,
+        "height": 1600,
+        "alt": "Snowy trail through birch woods under a deep blue sky"
+      },
+      {
+        "src": "media/pictures/meadowbrook/winter-sunset-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/winter-sunset-900.jpg", "width": 900 },
+          { "src": "media/pictures/meadowbrook/winter-sunset-1600.jpg", "width": 1600 }
+        ],
+        "width": 1600,
+        "height": 1200,
+        "alt": "Pink sunset over snowy mountains and a frozen marsh"
+      }
+    ]
   },
   {
     "id": "example-outfitters",

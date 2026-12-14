@@ -45,6 +45,13 @@ photos and resize them before uploading (the original cover photo is kept, unupl
 The upload needs `LINODE_S3_ACCESS_KEY` and `LINODE_S3_SECRET_KEY` in `.env`
 (see `.env.example`).
 
+### Featured listings
+
+A business with `"featured": true` and a `photos` list shows its full photo gallery on the page
+named in `detailsHref`, and a normal card everywhere else (Meadowbrook is the example). The first
+photo is the large one. `"contact": true` adds a "Contact" link that emails `footer.contactEmail`
+in `site.json`. In `pages.json`, `"complete": true` hides the "This page is a placeholder" note.
+
 ## Video
 
 Set `videoUrl` in `site.json` to either a video in the bucket, such as

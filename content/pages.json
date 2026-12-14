@@ -68,8 +68,9 @@
   "/eat-stay/lodging": {
     "title": "Lodging",
     "parent": "/eat-stay",
-    "intro": "Cabins, inns and campgrounds.",
-    "listings": [{ "source": "businesses", "categories": ["lodging"] }]
+    "intro": "Stay by the lake, with the mountains of western Maine outside the door.",
+    "complete": true,
+    "listings": [{ "source": "businesses", "categories": ["lodging"], "heading": "Where to stay" }]
   },
   "/local-businesses": {
     "title": "Local Businesses",
@@ -95,6 +96,8 @@
   "/about/contact": {
     "title": "Contact",
     "parent": "/about",
-    "intro": "Questions, corrections or a business to add? Contact details and a form will go here."
+    "intro": "Questions about Meadowbrook or the area, corrections, or a business to add? Send an email.",
+    "complete": true,
+    "contact": true
   }
 }

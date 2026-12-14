@@ -38,13 +38,13 @@
         <p id="footer-signup-status" class="signup__status" aria-live="polite">{{ status }}</p>
         <p class="site-footer__contact">
           <SiteIcon name="mail" :size="18" />
-          <a :href="'mailto:' + site.footer.contactEmail">{{ site.footer.contactEmail }}</a>
+          <a :href="'mailto:' + site.footer.contactEmail">Contact</a>
         </p>
       </div>
     </div>
     <div class="site-footer__bottom">
       <p>{{ site.footer.copyright }}</p>
-      <p>Preview: listings, events and images are placeholders.</p>
+      <p>Preview: items marked “Sample” are placeholders.</p>
     </div>
   </footer>
 </template>

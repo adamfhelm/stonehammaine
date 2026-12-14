@@ -21,13 +21,13 @@ export function mediaUrl(path) {
   return `${MEDIA_BASE}/${path.slice("media/".length).split("/").map(encodeURIComponent).join("/")}`;
 }
 
-// Absolute URL for <meta> tags and structured data.
 /** Build an <img srcset> string from [{ src, width }], resolving media/ paths. */
 export function mediaSrcset(sources) {
   if (!Array.isArray(sources) || !sources.length) return undefined;
   return sources.map((s) => `${mediaUrl(s.src)} ${s.width}w`).join(", ");
 }
 
+// Absolute URL for <meta> tags and structured data.
 export function absoluteUrl(path) {
   const url = mediaUrl(path);
   return /^https?:\/\//.test(url) ? url : site.url + url;
@@ -58,6 +58,12 @@ export function listingsFor({ source, categories }) {
   return categories && categories.length ? list.filter((i) => categories.includes(i.category)) : list;
 }
 
+/** mailto: link to the site owner, with an optional subject. */
+export function contactHref(subject) {
+  const query = typeof subject === "string" ? `?subject=${encodeURIComponent(subject)}` : "";
+  return `mailto:${site.footer.contactEmail}${query}`;
+}
+
 export function mapUrl({ lat, lng }) {
   return `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=14/${lat}/${lng}`;
 }
@@ -68,9 +74,9 @@ export function localBusinessJsonLd(item, siteUrl) {
     "@type": item.category === "lodging" ? "LodgingBusiness" : item.category === "dining" ? "Restaurant" : "LocalBusiness",
     name: item.name,
     description: item.description,
-    image: absoluteUrl(item.photo),
+    image: item.photos ? item.photos.map((p) => absoluteUrl(p.srcset[p.srcset.length - 1].src)) : absoluteUrl(item.photo),
     telephone: item.phone || undefined,
-    url: item.website || undefined,
+    url: item.website || (item.detailsHref ? `${siteUrl}${item.detailsHref}#${item.id}` : undefined),
     address: item.address,
     geo: item.coordinates
       ? { "@type": "GeoCoordinates", latitude: item.coordinates.lat, longitude: item.coordinates.lng }

@@ -20,6 +20,14 @@
           <SiteIcon name="phone" :size="18" />
           <a :href="'tel:' + item.phone.replace(/[^\d+]/g, '')">{{ item.phone }}</a>
         </li>
+        <li v-if="item.detailsHref">
+          <SiteIcon name="camera" :size="18" />
+          <NuxtLink :to="item.detailsHref + '#' + item.id">Photos and details<span class="visually-hidden"> for {{ item.name }}</span></NuxtLink>
+        </li>
+        <li v-if="item.contact">
+          <SiteIcon name="mail" :size="18" />
+          <a :href="contactHref(item.name)">Contact<span class="visually-hidden"> {{ item.name }} by email</span></a>
+        </li>
         <li v-if="item.website">
           <SiteIcon name="globe" :size="18" />
           <a :href="item.website" target="_blank" rel="noopener">
@@ -34,7 +42,7 @@
 <script>
 import SiteIcon from "./SiteIcon.vue";
 import SampleTag from "./SampleTag.vue";
-import { CATEGORY_LABELS, mapUrl, mediaUrl } from "~/utils/content";
+import { CATEGORY_LABELS, contactHref, mapUrl, mediaUrl } from "~/utils/content";
 
 export default {
   name: "ListingCard",
@@ -45,7 +53,7 @@ export default {
       return CATEGORY_LABELS[this.item.category] || this.item.category;
     },
   },
-  methods: { mapUrl, mediaUrl },
+  methods: { contactHref, mapUrl, mediaUrl },
 };
 </script>
 

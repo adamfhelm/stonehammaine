@@ -19,9 +19,16 @@
       </header>
 
       <div class="section-page__wrap section-page__content">
-        <p class="stub-note">
+        <p v-if="!page.complete" class="stub-note">
           <SiteIcon name="info" :size="20" />
           <span>This page is a placeholder. Content and listings marked “Sample” will be replaced with real information.</span>
+        </p>
+
+        <p v-if="page.contact" class="section-block">
+          <a :href="contactHref()" class="btn btn--primary btn--lg">
+            <SiteIcon name="mail" :size="20" />
+            Contact
+          </a>
         </p>
 
         <section v-if="children.length" class="section-block" aria-labelledby="explore-more">
@@ -54,10 +61,11 @@
           :aria-labelledby="'listings-' + gi"
         >
           <h2 :id="'listings-' + gi" class="section-block__title">{{ group.heading }}</h2>
+          <FeaturedListing v-for="item in group.featured" :key="item.id" :item="item" />
           <ul v-if="group.items.length" class="listing-grid">
             <li v-for="item in group.items" :key="item.id"><ListingCard :item="item" /></li>
           </ul>
-          <p v-else class="empty">Nothing listed here yet.</p>
+          <p v-else-if="!group.featured.length" class="empty">Nothing listed here yet.</p>
         </section>
       </div>
     </template>
@@ -80,15 +88,16 @@
 <script>
 import SiteIcon from "~/components/site/SiteIcon.vue";
 import ListingCard from "~/components/site/ListingCard.vue";
+import FeaturedListing from "~/components/site/FeaturedListing.vue";
 import EventCard from "~/components/site/EventCard.vue";
-import { site, pages, navigation, events, getPage, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
+import { site, pages, navigation, events, contactHref, getPage, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 
 const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
 
 export default {
   name: "SectionPage",
-  components: { SiteIcon, ListingCard, EventCard },
+  components: { SiteIcon, ListingCard, FeaturedListing, EventCard },
   layout: "site",
   asyncData({ route, res }) {
     if (process.server && res && !getPage(route.path)) res.statusCode = 404;
@@ -117,21 +126,28 @@ export default {
       return upcomingEvents(events, this.page.events || {});
     },
     listingGroups() {
-      return (this.page.listings || []).map((l) => ({
-        heading: l.heading || SOURCE_HEADINGS[l.source] || "Listings",
-        items: listingsFor(l),
-      }));
+      return (this.page.listings || []).map((l) => {
+        // A featured listing gets its full photo layout on its own page and a normal card elsewhere.
+        const isFeatured = (i) => i.featured && i.detailsHref === this.path;
+        const all = listingsFor(l);
+        return {
+          heading: l.heading || SOURCE_HEADINGS[l.source] || "Listings",
+          featured: all.filter(isFeatured),
+          items: all.filter((i) => !isFeatured(i)),
+        };
+      });
     },
     topLevel() {
       return navigation;
     },
   },
+  methods: { contactHref },
   head() {
     if (!this.page) return { title: `Page not found | ${site.name}`, meta: [{ hid: "robots", name: "robots", content: "noindex" }] };
     const head = seoHead({ title: this.page.title, description: this.page.intro, path: this.path });
     const ld = [
       ...this.listingGroups
-        .flatMap((g) => g.items)
+        .flatMap((g) => [...g.featured, ...g.items])
         .filter((i) => !i.placeholder && ["shop", "dining", "lodging", "outfitter"].includes(i.category))
         .map((i) => localBusinessJsonLd(i, site.url)),
       ...(this.page.events ? this.eventList.filter((e) => !e.placeholder).map((e) => eventJsonLd(e, site.url)) : []),
@@ -272,7 +288,8 @@ export default {
 }
 @media (max-width: 600px) {
   .section-page__wrap {
-    padding: 0 16px;
+    padding-left: 16px;
+    padding-right: 16px;
   }
 }
 </style>
