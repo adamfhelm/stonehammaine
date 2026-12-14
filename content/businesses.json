@@ -56,9 +56,9 @@
     "featured": true,
     "name": "Meadowbrook",
     "category": "lodging",
-    "description": "Boutique lakeside cottage with four seasons of guided recreational opportunity in the beautiful mountains of western Maine. Miles of cross-country skiing, hiking, paddle boarding, and more.",
+    "description": "Boutique lakeside chalet with four seasons of guided recreational opportunity in the beautiful mountains of western Maine. Miles of cross-country skiing, hiking, paddle boarding, and more.",
     "photo": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
-    "photoAlt": "Meadowbrook cottage glowing at night behind snowbanks, with a lit tree on the deck and tall windows",
+    "photoAlt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows",
     "detailsHref": "/eat-stay/lodging",
     "contact": true,
     "photos": [
@@ -70,7 +70,7 @@
         ],
         "width": 1600,
         "height": 1200,
-        "alt": "Meadowbrook cottage glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
+        "alt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
       },
       {
         "src": "media/pictures/meadowbrook/lake-autumn-evening-900.jpg",
@@ -130,7 +130,7 @@
         ],
         "width": 1200,
         "height": 1600,
-        "alt": "Meadowbrook cottage in autumn, with a brick chimney, orange door and split firewood in the yard"
+        "alt": "Meadowbrook chalet in autumn, with a brick chimney, orange door and split firewood in the yard"
       },
       {
         "src": "media/pictures/meadowbrook/cross-country-skis-900.jpg",
