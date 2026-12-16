@@ -1,36 +1,38 @@
 <template>
   <div class="home">
     <HomeHero :hero="site.hero" @play="videoOpen = true" />
-    <CategoryStrip :items="categories" />
     <FeatureCards :cards="features" />
     <div class="home__bottom">
       <UpcomingEvents :events="upcoming" />
       <PromoCard :promo="site.promo" />
     </div>
-    <VideoModal :open="videoOpen" :url="site.videoUrl" :poster="site.videoPoster || ''" :title="site.videoTitle" @close="videoOpen = false" />
+    <VideoModal :open="videoOpen" :videos="videos" @close="videoOpen = false" />
   </div>
 </template>
 
 <script>
 import HomeHero from "~/components/site/HomeHero.vue";
-import CategoryStrip from "~/components/site/CategoryStrip.vue";
 import FeatureCards from "~/components/site/FeatureCards.vue";
 import UpcomingEvents from "~/components/site/UpcomingEvents.vue";
 import PromoCard from "~/components/site/PromoCard.vue";
 import VideoModal from "~/components/site/VideoModal.vue";
-import categories from "~/content/categories.json";
 import features from "~/content/features.json";
 import { site, events, seoHead, mediaUrl, mediaSrcset } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 
 export default {
   name: "HomePage",
-  components: { HomeHero, CategoryStrip, FeatureCards, UpcomingEvents, PromoCard, VideoModal },
+  components: { HomeHero, FeatureCards, UpcomingEvents, PromoCard, VideoModal },
   layout: "site",
   data() {
-    return { site, categories, features, videoOpen: false };
+    return { site, features, videoOpen: false };
   },
   computed: {
+    // The welcome video first, then any others from site.json's moreVideos (the player lists them all).
+    videos() {
+      const main = this.site.videoUrl ? [{ url: this.site.videoUrl, poster: this.site.videoPoster || "", title: this.site.videoTitle }] : [];
+      return [...main, ...(this.site.moreVideos || [])];
+    },
     upcoming() {
       return upcomingEvents(events, { limit: 3 });
     },

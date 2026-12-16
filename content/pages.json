@@ -1,18 +1,27 @@
 {
   "/explore": {
-    "title": "Explore Stoneham",
-    "intro": "Mountains, lakes and quiet back roads at the edge of the White Mountain National Forest. Start with the landmarks and scenic spots below.",
+    "title": "Adventure awaits in Stoneham and the majestic Western Maine Foothills",
+    "complete": true,
+    "intro": "Mountains, lakes and quiet back roads at the edge of the White Mountain National Forest, about 30 minutes from Bethel, Fryeburg, Norway and Bridgton. Pick a category to see places on the map.",
+    "map": {
+      "center": { "lat": 44.2838, "lng": -70.8621 },
+      "zoom": 12,
+      "label": "Topographic map of the Stoneham, Maine area",
+      "start": { "name": "Keewaydin Lake", "coordinates": { "lat": 44.2629, "lng": -70.8347 } }
+    },
     "children": ["/explore/landmarks", "/explore/scenic-spots", "/explore/getting-here"]
   },
   "/explore/landmarks": {
     "title": "Landmarks",
     "parent": "/explore",
+    "complete": true,
     "intro": "Summits, trails, lakes and viewpoints in and around Stoneham.",
     "listings": [{ "source": "landmarks" }]
   },
   "/explore/scenic-spots": {
     "title": "Scenic Spots",
     "parent": "/explore",
+    "complete": true,
     "intro": "Places to stop, look and take a photo.",
     "listings": [{ "source": "landmarks", "categories": ["scenic", "summit"] }]
   },
@@ -29,22 +38,23 @@
   "/things-to-do/hiking-trails": {
     "title": "Hiking & Trails",
     "parent": "/things-to-do",
+    "complete": true,
     "intro": "Trails from easy lakeside walks to full-day summit hikes.",
+    "hideSamples": true,
     "listings": [{ "source": "landmarks", "categories": ["trail", "summit"] }]
   },
   "/things-to-do/lakes-paddling": {
     "title": "Lakes & Paddling",
     "parent": "/things-to-do",
     "intro": "Quiet lakes for canoeing, kayaking, swimming and fishing.",
-    "listings": [
-      { "source": "landmarks", "categories": ["lake"] },
-      { "source": "businesses", "categories": ["outfitter"], "heading": "Rentals & outfitters" }
-    ]
+    "complete": true,
+    "listings": [{ "source": "landmarks", "categories": ["lake"], "heading": "Lakes" }]
   },
   "/things-to-do/winter": {
     "title": "Winter Activities",
     "parent": "/things-to-do",
     "intro": "Snowshoeing, cross-country skiing, ice fishing and snowmobiling.",
+    "hideSamples": true,
     "events": { "categories": ["winter"] },
     "listings": [{ "source": "businesses", "categories": ["outfitter"], "heading": "Gear & rentals" }]
   },
@@ -62,7 +72,8 @@
   "/eat-stay/dining": {
     "title": "Dining",
     "parent": "/eat-stay",
-    "intro": "Cafés, taverns and places to pick up supplies.",
+    "complete": true,
+    "intro": "Places to eat in and around Stoneham, from lakeside dining rooms to casual meals after a day outside.",
     "listings": [{ "source": "businesses", "categories": ["dining"] }]
   },
   "/eat-stay/lodging": {

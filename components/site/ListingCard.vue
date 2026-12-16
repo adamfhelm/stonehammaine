@@ -1,6 +1,6 @@
 <template>
   <article :id="item.id" class="listing">
-    <img class="listing__image" :src="mediaUrl(item.photo)" :alt="item.photoAlt" width="800" height="800" loading="lazy" decoding="async" />
+    <img v-if="item.photo" class="listing__image" :src="mediaUrl(item.photo)" :alt="item.photoAlt" width="800" height="800" loading="lazy" decoding="async" />
     <div class="listing__body">
       <p class="listing__category">{{ categoryLabel }}</p>
       <h3 class="listing__name">
@@ -35,6 +35,10 @@
           </a>
         </li>
       </ul>
+      <p v-if="item.photoCredit" class="listing__credit">
+        Photo: <a :href="item.photoCredit.source" target="_blank" rel="noopener">{{ item.photoCredit.author }}</a>,
+        <a :href="item.photoCredit.licenseUrl" target="_blank" rel="noopener license">{{ item.photoCredit.license }}</a>
+      </p>
     </div>
   </article>
 </template>
@@ -93,6 +97,14 @@ export default {
   margin: 0 0 14px;
   font: 400 16px/1.5 var(--font-sans);
   color: var(--ink-soft);
+}
+.listing__credit {
+  margin: 8px 0 0;
+  font: 400 12px/1.4 var(--font-sans);
+  color: var(--ink-soft);
+}
+.listing__credit a {
+  color: inherit;
 }
 .listing__details {
   list-style: none;

@@ -84,7 +84,7 @@ export default {
   display: block;
 }
 .hero__subtitle {
-  max-width: 30ch;
+  max-width: 34ch;
   margin: 22px 0 34px;
   font: italic 400 clamp(1.15rem, 1.9vw, 1.6rem) / 1.45 var(--font-serif);
   text-shadow: 0 1px 10px rgba(0, 0, 0, 0.4);

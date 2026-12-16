@@ -1,0 +1,524 @@
+[
+  {
+    "id": "keewaydin-north-shore",
+    "title": "Keewaydin Lake, north end",
+    "story": "",
+    "coordinates": {
+      "lat": 44.2709,
+      "lng": -70.84213
+    },
+    "photos": [
+      {
+        "name": "keewaydin-summer-clouds",
+        "src": "media/pictures/stories/keewaydin-summer-clouds-640.jpg",
+        "large": "media/pictures/stories/keewaydin-summer-clouds-1600.jpg",
+        "alt": "Keewaydin Lake on a calm summer evening, glassy water reflecting tall white clouds and wooded hills",
+        "taken": "2023-06",
+        "categories": [
+          "lakes"
+        ]
+      },
+      {
+        "name": "keewaydin-dock-float-morning",
+        "src": "media/pictures/stories/keewaydin-dock-float-morning-640.jpg",
+        "large": "media/pictures/stories/keewaydin-dock-float-morning-1600.jpg",
+        "alt": "Looking out from the end of the dock on a September morning: a swim float on sparkling blue water, with mist lifting off the wooded hills across Keewaydin Lake",
+        "taken": "2026-09",
+        "categories": [
+          "lakes"
+        ]
+      },
+      {
+        "name": "keewaydin-fog-loon",
+        "src": "media/pictures/stories/keewaydin-fog-loon-640.jpg",
+        "large": "media/pictures/stories/keewaydin-fog-loon-1600.jpg",
+        "alt": "A loon swimming on Keewaydin Lake on a still, foggy morning",
+        "taken": "2024-08",
+        "categories": [
+          "lakes",
+          "scenic"
+        ]
+      },
+      {
+        "name": "keewaydin-fog-float",
+        "src": "media/pictures/stories/keewaydin-fog-float-640.jpg",
+        "large": "media/pictures/stories/keewaydin-fog-float-1600.jpg",
+        "alt": "Fog over glassy water with a swim float and a loon near the shore",
+        "taken": "2024-08",
+        "categories": [
+          "lakes",
+          "scenic"
+        ]
+      },
+      {
+        "name": "keewaydin-first-snow",
+        "src": "media/pictures/stories/keewaydin-first-snow-640.jpg",
+        "large": "media/pictures/stories/keewaydin-first-snow-1600.jpg",
+        "alt": "Fresh snow on the shoreline brush and pines beside the lake",
+        "taken": "2023-12",
+        "categories": [
+          "winter"
+        ]
+      },
+      {
+        "name": "keewaydin-ice-fishing-auger",
+        "src": "media/pictures/stories/keewaydin-ice-fishing-auger-640.jpg",
+        "large": "media/pictures/stories/keewaydin-ice-fishing-auger-1600.jpg",
+        "alt": "Children drilling an ice-fishing hole with a hand auger on the frozen lake",
+        "taken": "2023-01",
+        "categories": [
+          "winter"
+        ]
+      },
+      {
+        "name": "keewaydin-ice-fishing-sun",
+        "src": "media/pictures/stories/keewaydin-ice-fishing-sun-640.jpg",
+        "large": "media/pictures/stories/keewaydin-ice-fishing-sun-1600.jpg",
+        "alt": "Three people ice fishing on the frozen lake under a bright winter sun",
+        "taken": "2023-01",
+        "categories": [
+          "winter"
+        ]
+      },
+      {
+        "name": "keewaydin-winter-dock-dusk",
+        "src": "media/pictures/stories/keewaydin-winter-dock-dusk-640.jpg",
+        "large": "media/pictures/stories/keewaydin-winter-dock-dusk-1600.jpg",
+        "alt": "A snowy path to the frozen lake at dusk, with kayaks stored by the trees",
+        "taken": "2023-03",
+        "categories": [
+          "winter"
+        ]
+      },
+      {
+        "name": "keewaydin-snow-bar",
+        "src": "media/pictures/stories/keewaydin-snow-bar-640.jpg",
+        "large": "media/pictures/stories/keewaydin-snow-bar-1600.jpg",
+        "alt": "A snow bar with glowing string lights and drinks beside the frozen lake at sunset",
+        "taken": "2023-01",
+        "categories": [
+          "winter"
+        ]
+      },
+      {
+        "name": "frozen-marsh-ledges",
+        "src": "media/pictures/stories/frozen-marsh-ledges-640.jpg",
+        "large": "media/pictures/stories/frozen-marsh-ledges-1600.jpg",
+        "alt": "A snow-covered marsh below ledgy hills on a clear winter day",
+        "taken": "2021-12",
+        "categories": [
+          "winter",
+          "scenic"
+        ]
+      },
+      {
+        "name": "frozen-marsh-mountains",
+        "src": "media/pictures/stories/frozen-marsh-mountains-640.jpg",
+        "large": "media/pictures/stories/frozen-marsh-mountains-1600.jpg",
+        "alt": "A frozen pond edged with pines and brown marsh grass, mountains beyond",
+        "taken": "2021-12",
+        "categories": [
+          "winter",
+          "scenic"
+        ]
+      },
+      {
+        "name": "ski-trail-woods",
+        "src": "media/pictures/stories/ski-trail-woods-640.jpg",
+        "large": "media/pictures/stories/ski-trail-woods-1600.jpg",
+        "alt": "A snowy woods road through tall pines, groomed for skiing",
+        "taken": "2023-01",
+        "categories": [
+          "winter"
+        ]
+      },
+      {
+        "name": "ski-trail-skis",
+        "src": "media/pictures/stories/ski-trail-skis-640.jpg",
+        "large": "media/pictures/stories/ski-trail-skis-1600.jpg",
+        "alt": "Looking down at cross-country skis on a groomed trail",
+        "taken": "2023-01",
+        "categories": [
+          "winter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "virginia-lake",
+    "title": "Virginia Lake",
+    "story": "A lake entirely within the White Mountain National Forest, about a mile west of Keewaydin Lake, with a nice hidden beach. Great for paddling, kayaking and fishing, and especially beautiful on a still autumn evening.",
+    "coordinates": {
+      "lat": 44.2707,
+      "lng": -70.8635
+    },
+    "photos": [
+      {
+        "name": "virginia-lake-autumn-evening",
+        "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-900.jpg",
+        "large": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg",
+        "alt": "Virginia Lake on a still autumn evening, reflecting low mountains in fall color",
+        "categories": [
+          "lakes",
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "keewaydin-dusk",
+    "title": "Keewaydin Lake at dusk",
+    "story": "",
+    "coordinates": {
+      "lat": 44.26081,
+      "lng": -70.8288
+    },
+    "photos": [
+      {
+        "name": "keewaydin-dusk-float",
+        "src": "media/pictures/stories/keewaydin-dusk-float-640.jpg",
+        "large": "media/pictures/stories/keewaydin-dusk-float-1600.jpg",
+        "alt": "Keewaydin Lake at dusk, with a swim float and the hills reflected in calm water",
+        "taken": "2021-10",
+        "categories": [
+          "lakes",
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "snowshoe-pond",
+    "title": "Snowshoeing a frozen pond",
+    "story": "",
+    "coordinates": {
+      "lat": 44.28516,
+      "lng": -70.8366
+    },
+    "photos": [
+      {
+        "name": "snowshoe-frozen-pond",
+        "src": "media/pictures/stories/snowshoe-frozen-pond-640.jpg",
+        "large": "media/pictures/stories/snowshoe-frozen-pond-1600.jpg",
+        "alt": "A snowshoer with poles on a frozen pond below forested hills",
+        "taken": "2022-01",
+        "categories": [
+          "winter"
+        ]
+      },
+      {
+        "name": "winter-ski-trail-forest",
+        "src": "media/pictures/stories/winter-ski-trail-forest-640.jpg",
+        "large": "media/pictures/stories/winter-ski-trail-forest-1600.jpg",
+        "alt": "A smiling cross-country skier on a snowy trail through the White Mountain National Forest, snow-laden trees and a trail marker behind her",
+        "taken": "2024-12",
+        "categories": [
+          "winter"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "speckled-mountain",
+    "title": "Speckled Mountain",
+    "story": "Speckled Mountain in Stoneham, in the White Mountain National Forest above Evans Notch. Open granite ledges near the top give wide views of the White Mountains; in early October the blueberry bushes turn red and the valleys go gold. Lower down, the granite of Blueberry Ridge looks out over the lakes to the south.",
+    "coordinates": {
+      "lat": 44.2911,
+      "lng": -70.9548
+    },
+    "photos": [
+      {
+        "name": "speckled-mountain-autumn",
+        "src": "media/pictures/stories/speckled-mountain-autumn-640.jpg",
+        "large": "media/pictures/stories/speckled-mountain-autumn-1600.jpg",
+        "alt": "Autumn view from the open granite ledges of Speckled Mountain: red blueberry bushes, spruce, and mountain ridges in fall color under a blue sky",
+        "taken": "2022-10",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      },
+      {
+        "name": "speckled-mountain-summer",
+        "src": "media/pictures/stories/speckled-mountain-summer-640.jpg",
+        "large": "media/pictures/stories/speckled-mountain-summer-1600.jpg",
+        "alt": "A hiker with a green pack on Speckled Mountain's open granite summit, looking out over spruce forest and lakes under a sky full of clouds",
+        "taken": "2024-08",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      },
+      {
+        "name": "lakes-view-ledge",
+        "src": "media/pictures/stories/lakes-view-ledge-640.jpg",
+        "large": "media/pictures/stories/lakes-view-ledge-1600.jpg",
+        "alt": "A hiker on a lichen-covered granite summit with lakes and hills under a cloudy sky",
+        "taken": "2023-09",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      },
+      {
+        "name": "lakes-view-ledge-wide",
+        "src": "media/pictures/stories/lakes-view-ledge-wide-640.jpg",
+        "large": "media/pictures/stories/lakes-view-ledge-wide-1600.jpg",
+        "alt": "Wide view from a granite summit over spruce to distant lakes",
+        "taken": "2023-09",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ledge-hike",
+    "title": "Albany Mountain",
+    "story": "Albany Mountain, just north of Keewaydin Lake in the White Mountain National Forest. The trail climbs through pines and blueberry bushes to open granite ledges with wide views over the forest, ponds and distant mountains.",
+    "coordinates": {
+      "lat": 44.30065,
+      "lng": -70.83892
+    },
+    "photos": [
+      {
+        "name": "ledge-hike-view",
+        "src": "media/pictures/stories/ledge-hike-view-640.jpg",
+        "large": "media/pictures/stories/ledge-hike-view-1600.jpg",
+        "alt": "Pines on an open ledge of Albany Mountain looking over forested ridges",
+        "taken": "2022-06",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      },
+      {
+        "name": "albany-mountain-late-fall",
+        "src": "media/pictures/stories/albany-mountain-late-fall-640.jpg",
+        "large": "media/pictures/stories/albany-mountain-late-fall-1600.jpg",
+        "alt": "Late-fall view from a granite ledge on Albany Mountain: spruce trees, bare hardwood forest below and mountain ridges under big clouds",
+        "taken": "2022-12",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      },
+      {
+        "name": "ledge-hike-trail",
+        "src": "media/pictures/stories/ledge-hike-trail-640.jpg",
+        "large": "media/pictures/stories/ledge-hike-trail-1600.jpg",
+        "alt": "A hiker on a granite ledge path through blueberry bushes and pines on Albany Mountain",
+        "taken": "2022-06",
+        "categories": [
+          "hiking"
+        ]
+      },
+      {
+        "name": "ledge-hike-pond-view",
+        "src": "media/pictures/stories/ledge-hike-pond-view-640.jpg",
+        "large": "media/pictures/stories/ledge-hike-pond-view-1600.jpg",
+        "alt": "A wide view from Albany Mountain's granite ledges over forest to a pond and distant mountains",
+        "taken": "2022-06",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "long-mountain",
+    "title": "Long Mountain Trail",
+    "story": "The Long Mountain Trail, just south of Bethel, climbs to open granite ledges with a wide view over the hills toward the White Mountains. Spectacular in October, when the whole valley turns orange and gold.",
+    "coordinates": {
+      "lat": 44.3214,
+      "lng": -70.7325
+    },
+    "photos": [
+      {
+        "name": "long-mountain-foliage",
+        "src": "media/pictures/stories/long-mountain-foliage-640.jpg",
+        "large": "media/pictures/stories/long-mountain-foliage-1600.jpg",
+        "alt": "Two hikers smiling on an open granite ledge on Long Mountain, with a sweep of orange and gold fall foliage and distant mountains behind them",
+        "taken": "2024-10",
+        "categories": [
+          "hiking"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evans-notch",
+    "title": "Ledges and a waterfall, Evans Notch area",
+    "story": "",
+    "coordinates": {
+      "lat": 44.26758,
+      "lng": -70.98776
+    },
+    "photos": [
+      {
+        "name": "notch-ledge-view",
+        "src": "media/pictures/stories/notch-ledge-view-640.jpg",
+        "large": "media/pictures/stories/notch-ledge-view-1600.jpg",
+        "alt": "Sun rays over a granite ledge and pine-covered mountains",
+        "taken": "2024-08",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      },
+      {
+        "name": "notch-waterfall",
+        "src": "media/pictures/stories/notch-waterfall-640.jpg",
+        "large": "media/pictures/stories/notch-waterfall-1600.jpg",
+        "alt": "A small waterfall slicing through a mossy rock gorge in the woods",
+        "taken": "2024-08",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "basin-pond",
+    "title": "Basin Pond",
+    "story": "A quiet pond below granite cliffs near Evans Notch in Chatham, New Hampshire, in the White Mountain National Forest. A great spot to sneak away from the crowds and take in the fall foliage, with the colors reflected in the water.",
+    "coordinates": {
+      "lat": 44.2706,
+      "lng": -71.0235
+    },
+    "photos": [
+      {
+        "name": "basin-pond-foliage",
+        "src": "media/pictures/stories/basin-pond-foliage-640.jpg",
+        "large": "media/pictures/stories/basin-pond-foliage-1600.jpg",
+        "alt": "Basin Pond in peak foliage: red, orange and gold hillsides and granite cliffs reflected in the rippled water under a blue sky",
+        "taken": "2022-10",
+        "categories": [
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "winter-summit",
+    "title": "Winter summit view",
+    "story": "",
+    "coordinates": {
+      "lat": 44.46165,
+      "lng": -70.906
+    },
+    "photos": [
+      {
+        "name": "winter-summit-ski-view",
+        "src": "media/pictures/stories/winter-summit-ski-view-640.jpg",
+        "large": "media/pictures/stories/winter-summit-ski-view-1600.jpg",
+        "alt": "A winter view from a summit over valleys, ski trails and distant mountains",
+        "taken": "2024-03",
+        "categories": [
+          "hiking",
+          "winter",
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grafton-forest",
+    "title": "Forest trail, Grafton Notch area",
+    "story": "",
+    "coordinates": {
+      "lat": 44.50393,
+      "lng": -70.97497
+    },
+    "photos": [
+      {
+        "name": "grafton-forest-trail",
+        "src": "media/pictures/stories/grafton-forest-trail-640.jpg",
+        "large": "media/pictures/stories/grafton-forest-trail-1600.jpg",
+        "alt": "A hiker in a teal jacket on a rooty trail through spruce forest",
+        "taken": "2022-09",
+        "categories": [
+          "hiking"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eastman-hill",
+    "title": "Eastman Hill",
+    "story": "Open hillside fields and old stone walls on Eastman Hill in Lovell, looking west across the valley to the White Mountains. On fall mornings, fog settles in the low ground below.",
+    "coordinates": {
+      "lat": 44.1699,
+      "lng": -70.8635
+    },
+    "photos": [
+      {
+        "name": "eastman-hill-autumn",
+        "src": "media/pictures/stories/eastman-hill-autumn-640.jpg",
+        "large": "media/pictures/stories/eastman-hill-autumn-1600.jpg",
+        "alt": "Late-autumn view from Eastman Hill in Lovell: a big maple, an old stone wall and an open field, with morning fog in the valley and the White Mountains on the horizon",
+        "taken": "2022-10",
+        "categories": [
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kezar-lake",
+    "title": "Kezar Lake from Pleasant Point",
+    "story": "",
+    "coordinates": {
+      "lat": 44.17751,
+      "lng": -70.90739
+    },
+    "photos": [
+      {
+        "name": "kezar-evening-canoe",
+        "src": "media/pictures/stories/kezar-evening-canoe-640.jpg",
+        "large": "media/pictures/stories/kezar-evening-canoe-1600.jpg",
+        "alt": "A canoe on Kezar Lake under big evening clouds, mountains on the horizon",
+        "taken": "2022-06",
+        "categories": [
+          "lakes",
+          "scenic"
+        ]
+      },
+      {
+        "name": "kezar-evening-dock",
+        "src": "media/pictures/stories/kezar-evening-dock-640.jpg",
+        "large": "media/pictures/stories/kezar-evening-dock-1600.jpg",
+        "alt": "Kezar Lake in the evening with a dock and clouds over the mountains",
+        "taken": "2022-06",
+        "categories": [
+          "lakes",
+          "scenic"
+        ]
+      },
+      {
+        "name": "kezar-beach",
+        "src": "media/pictures/stories/kezar-beach-640.jpg",
+        "large": "media/pictures/stories/kezar-beach-1600.jpg",
+        "alt": "A sandy beach on Kezar Lake with blue water and mountains beyond",
+        "taken": "2023-05",
+        "categories": [
+          "lakes"
+        ]
+      },
+      {
+        "name": "kezar-lake-view",
+        "src": "media/pictures/stories/kezar-lake-view-640.jpg",
+        "large": "media/pictures/stories/kezar-lake-view-1600.jpg",
+        "alt": "Calm blue water on Kezar Lake with a line of mountains on the far shore",
+        "taken": "2023-05",
+        "categories": [
+          "lakes",
+          "scenic"
+        ]
+      }
+    ]
+  }
+]

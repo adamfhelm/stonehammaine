@@ -13,6 +13,11 @@
       <div class="featured__body">
         <h3 :id="item.id + '-name'" class="featured__name">{{ item.name }}</h3>
         <p class="featured__text">{{ item.description }}</p>
+        <p v-if="item.address" class="featured__where">
+          <SiteIcon name="map-pin" :size="18" />
+          <span>{{ item.address }}</span>
+          <NuxtLink v-if="item.mapHref" :to="item.mapHref">See it on the map</NuxtLink>
+        </p>
         <a v-if="item.contact" :href="contactHref(item.name)" class="btn btn--primary btn--lg">
           <SiteIcon name="mail" :size="20" />
           Contact<span class="visually-hidden"> {{ item.name }} by email</span>
@@ -86,6 +91,18 @@ export default {
   margin: 0 0 26px;
   font: 400 18px/1.6 var(--font-sans);
   color: var(--ink-soft);
+}
+.featured__where {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: -12px 0 26px;
+  font: 500 16px/1.5 var(--font-sans);
+  color: var(--ink);
+}
+.featured__where svg {
+  flex: none;
 }
 .featured__gallery {
   columns: 3;

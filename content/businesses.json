@@ -26,36 +26,13 @@
     "coordinates": { "lat": 44.236, "lng": -70.828 }
   },
   {
-    "id": "example-lakeside-cafe",
-    "placeholder": true,
-    "name": "Example Lakeside Café",
-    "category": "dining",
-    "description": "Sample listing. Breakfast and lunch with a view of the water.",
-    "photo": "/images/placeholders/lakeside-cabin.svg",
-    "photoAlt": "Lakeside building at dusk",
-    "address": "3 Example Road, Stoneham, ME 04231",
-    "website": "https://example.com",
-    "phone": "(207) 555-0103",
-    "coordinates": { "lat": 44.24, "lng": -70.835 }
-  },
-  {
-    "id": "example-tavern",
-    "placeholder": true,
-    "name": "Example Mountain Tavern",
-    "category": "dining",
-    "description": "Sample listing. Hearty dinners after a day on the trails.",
-    "photo": "/images/placeholders/general-store.svg",
-    "photoAlt": "Wooden building with lit windows",
-    "address": "4 Example Road, Stoneham, ME 04231",
-    "website": "https://example.com",
-    "phone": "(207) 555-0104",
-    "coordinates": { "lat": 44.233, "lng": -70.84 }
-  },
-  {
     "id": "meadowbrook",
     "featured": true,
     "name": "Meadowbrook",
     "category": "lodging",
+    "address": "North end of Keewaydin Lake, Stoneham",
+    "coordinates": { "lat": 44.2709, "lng": -70.8421 },
+    "mapHref": "/explore?category=lodging",
     "description": "Boutique lakeside chalet with four seasons of guided recreational opportunity in the beautiful mountains of western Maine. Miles of cross-country skiing, hiking, paddle boarding, and more.",
     "photo": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
     "photoAlt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows",
@@ -73,14 +50,24 @@
         "alt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
       },
       {
-        "src": "media/pictures/meadowbrook/lake-autumn-evening-900.jpg",
+        "src": "media/pictures/meadowbrook/dock-spring-dusk-900.jpg",
         "srcset": [
-          { "src": "media/pictures/meadowbrook/lake-autumn-evening-900.jpg", "width": 900 },
-          { "src": "media/pictures/meadowbrook/lake-autumn-evening-1600.jpg", "width": 1600 }
+          { "src": "media/pictures/meadowbrook/dock-spring-dusk-900.jpg", "width": 900 },
+          { "src": "media/pictures/meadowbrook/dock-spring-dusk-1600.jpg", "width": 1600 }
         ],
         "width": 1600,
-        "height": 900,
-        "alt": "Still lake at evening reflecting low mountains in autumn color"
+        "height": 1200,
+        "alt": "Meadowbrook's dock reaching into still water at dusk in early spring, the last ice on the lake and wooded hills reflected"
+      },
+      {
+        "src": "media/pictures/meadowbrook/dock-float-morning-900.jpg",
+        "srcset": [
+          { "src": "media/pictures/meadowbrook/dock-float-morning-900.jpg", "width": 900 },
+          { "src": "media/pictures/meadowbrook/dock-float-morning-1600.jpg", "width": 1600 }
+        ],
+        "width": 1600,
+        "height": 1200,
+        "alt": "Looking out from the end of the dock on a September morning: a swim float on sparkling blue water, with mist lifting off the wooded hills across Keewaydin Lake"
       },
       {
         "src": "media/pictures/meadowbrook/living-room-900.jpg",
@@ -186,5 +173,67 @@
     "website": "https://example.com",
     "phone": "(207) 555-0107",
     "coordinates": { "lat": 44.238, "lng": -70.825 }
+  },
+  {
+    "id": "lodge-at-pleasant-point",
+    "name": "The Lodge at Pleasant Point",
+    "category": "dining",
+    "description": "A historic inn among tall pines on Kezar Lake in Lovell, about 20 minutes south, with a lakeside dining room looking across the water to the White Mountains. Call ahead for hours and reservations.",
+    "photo": "media/pictures/dining/pleasant-point/lodge-porch-640.jpg",
+    "photoCredit": {"author": "Pleasant Point Inn", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "source": "https://www.flickr.com/photos/27089484@N04/2547609523"},
+    "photoAlt": "The Lodge at Pleasant Point, a big shingled inn with a wraparound porch among tall pines",
+    "address": "Pleasant Point Rd, Lovell, ME 04051",
+    "phone": "(207) 925-3008",
+    "website": "https://www.thelodgeatpleasantpoint.com",
+    "coordinates": {
+      "lat": 44.177,
+      "lng": -70.9072
+    }
+  },
+  {
+    "id": "lodge-at-pleasant-point-stay",
+    "name": "The Lodge at Pleasant Point",
+    "category": "lodging",
+    "description": "A historic lakeside inn, formerly the Pleasant Point Inn, among tall pines on Kezar Lake in Lovell, about 20 minutes south. Rooms and suites in the lodge plus cottages by the water, with a beach, dock and canoes. Call ahead for availability.",
+    "photo": "media/pictures/lodging/pleasant-point/room-lake-windows-640.jpg",
+    "photoCredit": {"author": "Pleasant Point Inn", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "source": "https://www.flickr.com/photos/27089484@N04/2547746344"},
+    "photoAlt": "A guest room with three tall windows looking out through the pines to Kezar Lake",
+    "address": "Pleasant Point Rd, Lovell, ME 04051",
+    "phone": "(207) 925-3008",
+    "website": "https://www.thelodgeatpleasantpoint.com",
+    "coordinates": {
+      "lat": 44.177,
+      "lng": -70.9072
+    }
+  },
+  {
+    "id": "waterford-inne-dining",
+    "name": "Tallulah's at The Waterford Inne",
+    "category": "dining",
+    "description": "Tallulah's is the Waterford Inne's farm-to-table dining room: seasonal multi-course tasting menus from the inn's organic farm, nearby farms and foraged wild foods, with craft cocktails from Maine spirits at an antique bar in the barn. Only 12 seats a night, with inn guests given priority; request a reservation and they call to confirm. Open June through October, Friday and Saturday nights (cocktails at 5, dinner at 6); $155 with wine or non-alcoholic pairing.",
+    "photo": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
+    "photoAlt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden",
+    "address": "258 Chadbourne Rd, Waterford, ME 04088",
+    "phone": "(207) 583-4037",
+    "website": "https://www.thewaterfordinne.com/tallulahs",
+    "coordinates": {
+      "lat": 44.213,
+      "lng": -70.6945
+    }
+  },
+  {
+    "id": "waterford-inne-stay",
+    "name": "The Waterford Inne",
+    "category": "lodging",
+    "description": "An 1826 homestead turned farmhouse inn on seventeen acres in Waterford, southeast of Stoneham, close to lakes, swimming holes and hiking. Breakfast is included, with homemade sourdough, local eggs and seasonal produce, and the inn serves farm-to-table dinners too.",
+    "photo": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
+    "photoAlt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden",
+    "address": "258 Chadbourne Rd, Waterford, ME 04088",
+    "phone": "(207) 583-4037",
+    "website": "https://www.thewaterfordinne.com",
+    "coordinates": {
+      "lat": 44.213,
+      "lng": -70.6945
+    }
   }
 ]

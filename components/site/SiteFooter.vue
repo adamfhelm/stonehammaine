@@ -13,7 +13,7 @@
           <h2 class="site-footer__heading">{{ group.label }}</h2>
           <ul>
             <li v-for="link in group.links" :key="link.href">
-              <NuxtLink :to="link.href">{{ link.label }}</NuxtLink>
+              <SiteLink :to="link.href">{{ link.label }}</SiteLink>
             </li>
           </ul>
         </div>
@@ -52,11 +52,12 @@
 <script>
 import SiteLogo from "./SiteLogo.vue";
 import SiteIcon from "./SiteIcon.vue";
+import SiteLink from "./SiteLink.vue";
 import { site, navigation } from "~/utils/content";
 
 export default {
   name: "SiteFooter",
-  components: { SiteLogo, SiteIcon },
+  components: { SiteLogo, SiteIcon, SiteLink },
   data() {
     return { site, email: "", status: "" };
   },

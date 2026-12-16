@@ -1,0 +1,399 @@
+[
+  {
+    "id": "lodge-at-pleasant-point",
+    "category": "dining",
+    "name": "The Lodge at Pleasant Point",
+    "description": "A historic inn among tall pines on Kezar Lake, with a lakeside dining room looking across the water to the White Mountains. Call ahead for hours and reservations: (207) 925-3008.",
+    "address": "Pleasant Point Rd, Center Lovell, ME",
+    "website": "https://www.thelodgeatpleasantpoint.com",
+    "coordinates": {
+      "lat": 44.177,
+      "lng": -70.9072
+    },
+    "photo": "media/pictures/dining/pleasant-point/lodge-porch-640.jpg",
+    "photoAlt": "The Lodge at Pleasant Point, a big shingled inn with a wraparound porch among tall pines",
+    "photos": [
+      {
+        "name": "kezar-evening-canoe",
+        "src": "media/pictures/stories/kezar-evening-canoe-640.jpg",
+        "large": "media/pictures/stories/kezar-evening-canoe-1600.jpg",
+        "alt": "A canoe on Kezar Lake under big evening clouds, mountains on the horizon"
+      },
+      {
+        "name": "lodge-porch",
+        "src": "media/pictures/dining/pleasant-point/lodge-porch-640.jpg",
+        "large": "media/pictures/dining/pleasant-point/lodge-porch-1024.jpg",
+        "alt": "The Lodge at Pleasant Point, a big shingled inn with a wraparound porch and screened gazebo among tall pines",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2547609523"
+        }
+      },
+      {
+        "name": "lodge-pines",
+        "src": "media/pictures/dining/pleasant-point/lodge-pines-640.jpg",
+        "large": "media/pictures/dining/pleasant-point/lodge-pines-1024.jpg",
+        "alt": "The lodge seen down a path through towering white pines, its windows lit",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2548434154"
+        }
+      },
+      {
+        "name": "lobby-dining-entrance",
+        "src": "media/pictures/dining/pleasant-point/lobby-dining-entrance-640.jpg",
+        "large": "media/pictures/dining/pleasant-point/lobby-dining-entrance-1024.jpg",
+        "alt": "The knotty-pine lobby with wingback chairs, looking toward the dining room doors",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2547634034"
+        }
+      },
+      {
+        "name": "lobby-fireplace",
+        "src": "media/pictures/dining/pleasant-point/lobby-fireplace-640.jpg",
+        "large": "media/pictures/dining/pleasant-point/lobby-fireplace-1024.jpg",
+        "alt": "The pine-paneled lobby with a brick fireplace, armchairs and small tables",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2546812337"
+        }
+      },
+      {
+        "name": "kezar-evening-dock",
+        "src": "media/pictures/stories/kezar-evening-dock-640.jpg",
+        "large": "media/pictures/stories/kezar-evening-dock-1600.jpg",
+        "alt": "Kezar Lake in the evening with a dock and clouds over the mountains"
+      },
+      {
+        "name": "kezar-lake-view",
+        "src": "media/pictures/stories/kezar-lake-view-640.jpg",
+        "large": "media/pictures/stories/kezar-lake-view-1600.jpg",
+        "alt": "Calm blue water on Kezar Lake with a line of mountains on the far shore"
+      },
+      {
+        "name": "kezar-beach",
+        "src": "media/pictures/stories/kezar-beach-640.jpg",
+        "large": "media/pictures/stories/kezar-beach-1600.jpg",
+        "alt": "A sandy beach on Kezar Lake with blue water and mountains beyond"
+      }
+    ]
+  },
+  {
+    "id": "waterford-inne-dining",
+    "category": "dining",
+    "name": "Tallulah's at The Waterford Inne",
+    "address": "258 Chadbourne Rd, Waterford, ME 04088",
+    "website": "https://www.thewaterfordinne.com/tallulahs",
+    "coordinates": {
+      "lat": 44.213,
+      "lng": -70.6945
+    },
+    "description": "Farm-to-table tasting menus from the inn's own farm, served in the barn with craft cocktails. Just 12 seats a night, inn guests first; June through October, Friday and Saturday nights. Request a reservation ahead: (207) 583-4037.",
+    "href": "/eat-stay/dining",
+    "photo": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
+    "photoAlt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden",
+    "photos": [
+      {
+        "name": "barn-dining-room",
+        "src": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
+        "large": "media/pictures/dining/waterford-inne/barn-dining-room-1600.jpg",
+        "alt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden"
+      }
+    ]
+  },
+  {
+    "id": "meadowbrook",
+    "category": "lodging",
+    "name": "Meadowbrook",
+    "description": "Boutique lakeside chalet with four seasons of guided recreational opportunity in the beautiful mountains of western Maine. Miles of cross-country skiing, hiking, paddle boarding, and more.",
+    "address": "North end of Keewaydin Lake, Stoneham",
+    "coordinates": {
+      "lat": 44.2709,
+      "lng": -70.8421
+    },
+    "photo": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
+    "photoAlt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows",
+    "photos": [
+      {
+        "name": "cottage-winter-night",
+        "src": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
+        "large": "media/pictures/meadowbrook/cottage-winter-night-1600.jpg",
+        "alt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
+      },
+      {
+        "name": "dock-spring-dusk",
+        "src": "media/pictures/meadowbrook/dock-spring-dusk-900.jpg",
+        "large": "media/pictures/meadowbrook/dock-spring-dusk-1600.jpg",
+        "alt": "Meadowbrook's dock reaching into still water at dusk in early spring, the last ice on the lake and wooded hills reflected"
+      },
+      {
+        "name": "dock-float-morning",
+        "src": "media/pictures/meadowbrook/dock-float-morning-900.jpg",
+        "large": "media/pictures/meadowbrook/dock-float-morning-1600.jpg",
+        "alt": "Looking out from the end of the dock on a September morning: a swim float on sparkling blue water, with mist lifting off the wooded hills across Keewaydin Lake"
+      },
+      {
+        "name": "living-room",
+        "src": "media/pictures/meadowbrook/living-room-900.jpg",
+        "large": "media/pictures/meadowbrook/living-room-1600.jpg",
+        "alt": "Wood-paneled living room with a leather sectional, rocking chair and glass doors opening to a snowy deck"
+      },
+      {
+        "name": "fireplace",
+        "src": "media/pictures/meadowbrook/fireplace-900.jpg",
+        "large": "media/pictures/meadowbrook/fireplace-1600.jpg",
+        "alt": "Brick hearth with a fire burning in the wood stove, stacked firewood and a long-haired cat on the rug"
+      },
+      {
+        "name": "bedroom",
+        "src": "media/pictures/meadowbrook/bedroom-900.jpg",
+        "large": "media/pictures/meadowbrook/bedroom-1600.jpg",
+        "alt": "Bedroom with a patterned red and blue bedspread, a window seat alcove and a view into the woods"
+      },
+      {
+        "name": "bedroom-windows",
+        "src": "media/pictures/meadowbrook/bedroom-windows-900.jpg",
+        "large": "media/pictures/meadowbrook/bedroom-windows-1600.jpg",
+        "alt": "Bedroom with pine ceiling, white curtains and windows looking out to green trees"
+      },
+      {
+        "name": "cottage-autumn",
+        "src": "media/pictures/meadowbrook/cottage-autumn-900.jpg",
+        "large": "media/pictures/meadowbrook/cottage-autumn-1600.jpg",
+        "alt": "Meadowbrook chalet in autumn, with a brick chimney, orange door and split firewood in the yard"
+      },
+      {
+        "name": "cross-country-skis",
+        "src": "media/pictures/meadowbrook/cross-country-skis-900.jpg",
+        "large": "media/pictures/meadowbrook/cross-country-skis-1600.jpg",
+        "alt": "Red cross-country skis and poles standing in deep snow among birch trees"
+      },
+      {
+        "name": "ski-trail-mountain",
+        "src": "media/pictures/meadowbrook/ski-trail-mountain-900.jpg",
+        "large": "media/pictures/meadowbrook/ski-trail-mountain-1600.jpg",
+        "alt": "Packed snow trail curving between evergreens toward a rocky mountain"
+      },
+      {
+        "name": "ski-trail-birches",
+        "src": "media/pictures/meadowbrook/ski-trail-birches-900.jpg",
+        "large": "media/pictures/meadowbrook/ski-trail-birches-1600.jpg",
+        "alt": "Snowy trail through birch woods under a deep blue sky"
+      },
+      {
+        "name": "winter-sunset",
+        "src": "media/pictures/meadowbrook/winter-sunset-900.jpg",
+        "large": "media/pictures/meadowbrook/winter-sunset-1600.jpg",
+        "alt": "Pink sunset over snowy mountains and a frozen marsh"
+      }
+    ],
+    "href": "/eat-stay/lodging"
+  },
+  {
+    "id": "lodge-at-pleasant-point-stay",
+    "category": "lodging",
+    "name": "The Lodge at Pleasant Point",
+    "description": "A historic lakeside inn, formerly the Pleasant Point Inn, among tall pines on Kezar Lake in Lovell, about 20 minutes south. Rooms and suites in the lodge plus cottages by the water, with a beach, dock and canoes. Call ahead for availability: (207) 925-3008.",
+    "address": "Pleasant Point Rd, Lovell, ME",
+    "website": "https://www.thelodgeatpleasantpoint.com",
+    "coordinates": {
+      "lat": 44.177,
+      "lng": -70.9072
+    },
+    "photo": "media/pictures/dining/pleasant-point/lodge-porch-640.jpg",
+    "photoAlt": "The Lodge at Pleasant Point, a big shingled inn with a wraparound porch and screened gazebo among tall pines",
+    "photos": [
+      {
+        "name": "lodge-porch",
+        "src": "media/pictures/dining/pleasant-point/lodge-porch-640.jpg",
+        "large": "media/pictures/dining/pleasant-point/lodge-porch-1024.jpg",
+        "alt": "The Lodge at Pleasant Point, a big shingled inn with a wraparound porch and screened gazebo among tall pines",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2547609523"
+        }
+      },
+      {
+        "name": "room-lake-windows",
+        "src": "media/pictures/lodging/pleasant-point/room-lake-windows-640.jpg",
+        "large": "media/pictures/lodging/pleasant-point/room-lake-windows-1024.jpg",
+        "alt": "A guest room with three tall windows looking out through the pines to Kezar Lake",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2547746344"
+        }
+      },
+      {
+        "name": "guest-room",
+        "src": "media/pictures/lodging/pleasant-point/guest-room-640.jpg",
+        "large": "media/pictures/lodging/pleasant-point/guest-room-1024.jpg",
+        "alt": "A bright guest room with two made-up beds and a window onto the pines",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2546921699"
+        }
+      },
+      {
+        "name": "suite-sitting-room",
+        "src": "media/pictures/lodging/pleasant-point/suite-sitting-room-640.jpg",
+        "large": "media/pictures/lodging/pleasant-point/suite-sitting-room-1024.jpg",
+        "alt": "A suite's sitting room with a sofa, coffee table and windows on three sides",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2547850218"
+        }
+      },
+      {
+        "name": "sunset-mountains",
+        "src": "media/pictures/lodging/pleasant-point/sunset-mountains-640.jpg",
+        "large": "media/pictures/lodging/pleasant-point/sunset-mountains-1024.jpg",
+        "alt": "Sunset over the White Mountains across Kezar Lake",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2546821315"
+        }
+      },
+      {
+        "name": "beach-canoes-dusk",
+        "src": "media/pictures/lodging/pleasant-point/beach-canoes-dusk-640.jpg",
+        "large": "media/pictures/lodging/pleasant-point/beach-canoes-dusk-1024.jpg",
+        "alt": "Canoes and paddle boats pulled up on the lodge's beach at dusk, the lake glowing pink",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2606344469"
+        }
+      },
+      {
+        "name": "spruce-cabin",
+        "src": "media/pictures/lodging/pleasant-point/spruce-cabin-640.jpg",
+        "large": "media/pictures/lodging/pleasant-point/spruce-cabin-1024.jpg",
+        "alt": "Spruce Cabin, a green-roofed cottage behind a white picket fence among tall pines",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2548109002"
+        }
+      },
+      {
+        "name": "dock-sunset",
+        "src": "media/pictures/lodging/pleasant-point/dock-sunset-640.jpg",
+        "large": "media/pictures/lodging/pleasant-point/dock-sunset-1024.jpg",
+        "alt": "A dock reaching into Kezar Lake at sunset, framed by trees",
+        "credit": {
+          "author": "Pleasant Point Inn",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/27089484@N04/2547630185"
+        }
+      }
+    ],
+    "href": "/eat-stay/lodging"
+  },
+  {
+    "id": "waterford-inne-stay",
+    "category": "lodging",
+    "name": "The Waterford Inne",
+    "address": "258 Chadbourne Rd, Waterford, ME 04088",
+    "website": "https://www.thewaterfordinne.com",
+    "coordinates": {
+      "lat": 44.213,
+      "lng": -70.6945
+    },
+    "description": "An 1826 homestead turned farmhouse inn on seventeen acres in Waterford, southeast of Stoneham, close to lakes, swimming holes and hiking. Breakfast is included, with homemade sourdough, local eggs and seasonal produce, and the inn serves farm-to-table dinners too. Phone (207) 583-4037.",
+    "href": "/eat-stay/lodging",
+    "photo": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
+    "photoAlt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden",
+    "photos": [
+      {
+        "name": "barn-dining-room",
+        "src": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
+        "large": "media/pictures/dining/waterford-inne/barn-dining-room-1600.jpg",
+        "alt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden"
+      }
+    ]
+  },
+  {
+    "id": "sample-general-store",
+    "placeholder": true,
+    "category": "shops",
+    "name": "Example General Store",
+    "description": "Sample pin. Groceries, coffee, bait and local goods.",
+    "photo": "/images/placeholders/general-store.svg",
+    "photoAlt": "Rustic general store front",
+    "coordinates": {
+      "lat": 44.262,
+      "lng": -70.842
+    },
+    "href": "/local-businesses/shops",
+    "address": "1 Example Road, Stoneham, ME 04231"
+  },
+  {
+    "id": "sample-craft-gallery",
+    "placeholder": true,
+    "category": "shops",
+    "name": "Example Craft Gallery",
+    "description": "Sample pin. Handmade pottery, woodwork and art from local makers.",
+    "photo": "/images/placeholders/general-store.svg",
+    "photoAlt": "Rustic shop front",
+    "coordinates": {
+      "lat": 44.256,
+      "lng": -70.858
+    },
+    "href": "/local-businesses/shops",
+    "address": "2 Example Road, Stoneham, ME 04231"
+  },
+  {
+    "id": "sample-bazaar",
+    "placeholder": true,
+    "category": "events",
+    "name": "Stoneham Holiday Bazaar",
+    "description": "Sample pin. Local crafts, baked goods and gifts.",
+    "photo": "/images/placeholders/general-store.svg",
+    "photoAlt": "Rustic community building with lit windows",
+    "coordinates": {
+      "lat": 44.268,
+      "lng": -70.852
+    },
+    "href": "/events#holiday-bazaar",
+    "eventId": "holiday-bazaar",
+    "address": "Community Center"
+  },
+  {
+    "id": "sample-trail-day",
+    "placeholder": true,
+    "category": "events",
+    "name": "Winter Trail Day",
+    "description": "Sample pin. A guided snowshoe hike for all ages.",
+    "photo": "/images/placeholders/winter-pines.svg",
+    "photoAlt": "Snow-covered pines below a snowy mountain",
+    "coordinates": {
+      "lat": 44.296,
+      "lng": -70.86
+    },
+    "href": "/events#winter-trail-day",
+    "eventId": "winter-trail-day",
+    "address": "Trailhead parking area"
+  }
+]

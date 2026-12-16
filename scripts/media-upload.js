@@ -5,6 +5,7 @@
  *   npm run media:upload            upload new and changed files
  *   npm run media:upload -- --dry-run   list what would be uploaded, send nothing
  *   npm run media:upload -- --force     re-upload everything
+ *   npm run media:upload -- pictures/towns/fryeburg   only files under that folder (or that one file)
  *   npm run media:public-policy         one-time: let anyone view files in the bucket
  *
  * media/photos/hero.webp is uploaded as photos/hero.webp and is referenced in
@@ -41,6 +42,9 @@ const args = new Set(process.argv.slice(2));
 const DRY_RUN = args.has("--dry-run");
 const FORCE = args.has("--force");
 const PUBLIC_POLICY = args.has("--public-policy");
+// Optional paths (relative to media/) limit the upload to those folders or files, so a stray
+// file elsewhere in media/ isn't published by accident.
+const ONLY = [...args].filter((a) => !a.startsWith("--")).map((a) => a.replace(/^media\//, "").replace(/\/+$/, ""));
 const MEDIA_DIR = path.join(ROOT, "media");
 
 // Defaults from mediaBaseUrl, e.g. https://stonehammaine-images.us-iad-18.linodeobjects.com
@@ -184,7 +188,8 @@ async function applyPublicPolicy() {
 
 async function main() {
   if (PUBLIC_POLICY) return applyPublicPolicy();
-  const files = walk(MEDIA_DIR);
+  const files = walk(MEDIA_DIR).filter((f) => !ONLY.length || ONLY.some((o) => f.key === o || f.key.startsWith(o + "/")));
+  if (ONLY.length) console.log(`Only: ${ONLY.join(", ")}`);
   console.log(`Bucket: ${BUCKET} (${ENDPOINT})${DRY_RUN ? "  [dry run]" : ""}`);
   if (!files.length) {
     console.log("Nothing to upload: put images and videos in the media/ folder first.");

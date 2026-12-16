@@ -1,0 +1,151 @@
+[
+  {
+    "id": "bethel",
+    "name": "Bethel",
+    "drive": "about 30 minutes",
+    "coordinates": {
+      "lat": 44.4059,
+      "lng": -70.7901
+    },
+    "guide": {
+      "description": "A classic New England village on the Androscoggin River, with a historic town common, Gould Academy, and Sunday River's mountains just up the road.",
+      "photo": "media/pictures/towns/bethel/bethel-autumn-800.jpg",
+      "photoLarge": "media/pictures/towns/bethel/bethel-autumn-2000.jpg",
+      "photoAlt": "Bethel in autumn: red and orange maples in front of white church steeples, with forested mountains behind",
+      "credit": {
+        "author": "Ritacandida",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bethel_Main_in_Autumn.jpg"
+      },
+      "highlights": [
+        {
+          "id": "gemini",
+          "name": "Gemini Café & Bakery",
+          "description": "Breakfast, sourdough sandwiches and fresh-baked bread in a former bank on Main Street.",
+          "address": "96 Main St, Bethel, ME",
+          "website": "",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "mineral-museum",
+          "name": "Maine Mineral & Gem Museum",
+          "description": "Maine tourmaline and other gems, plus a remarkable collection of meteorites from the Moon and Mars.",
+          "address": "99 Main St, Bethel, ME",
+          "website": "https://mainemineralmuseum.org",
+          "photo": "media/pictures/towns/bethel/mineral-museum-320.jpg",
+          "photoAlt": "The Maine Mineral & Gem Museum, a grey Victorian building with a wraparound porch and a stone garden on Main Street",
+          "credit": {
+            "author": "Amandabachand",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Maine_Mineral_%26_Gem_Museum_Front_View.jpg"
+          }
+        },
+        {
+          "id": "artists-bridge",
+          "name": "Artist's Covered Bridge",
+          "description": "The Sunday River Bridge of 1872, one of the most painted and photographed covered bridges in Maine.",
+          "address": "Sunday River Rd, Newry, ME",
+          "website": "",
+          "photo": "media/pictures/towns/bethel/artists-bridge-320.jpg",
+          "photoAlt": "The weathered wooden Sunday River covered bridge spanning a rocky stream among green trees",
+          "credit": {
+            "author": "Magicpiano",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:NewryME_SundayRiverBridge_2.jpg"
+          }
+        },
+        {
+          "id": "frenchmans-hole",
+          "name": "Frenchman's Hole",
+          "description": "A waterfall-fed swimming hole on Bull Branch, on public land. Best in July and August.",
+          "address": "Bull Branch Rd, Newry, ME",
+          "website": "",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "fryeburg",
+    "name": "Fryeburg",
+    "drive": "about 30 minutes",
+    "coordinates": {
+      "lat": 44.0165,
+      "lng": -70.9811
+    },
+    "guide": {
+      "description": "A riverside village at the foot of the White Mountains, known for the Saco River's sandy beaches and the Fryeburg Fair, Maine's largest agricultural fair, each October.",
+      "photo": "media/pictures/towns/fryeburg/fryeburg-saco-800.jpg",
+      "photoLarge": "media/pictures/towns/fryeburg/fryeburg-saco-2000.jpg",
+      "photoAlt": "The Saco River at Fryeburg, with fields and bare trees on the far bank and snow-capped White Mountains beyond",
+      "credit": {
+        "author": "Bernt Rostad",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:WhiteMountains.jpg"
+      },
+      "highlights": [
+        {
+          "id": "saco-river-brewing",
+          "name": "Saco River Brewing",
+          "description": "Craft beer across the road from the Jockey Cap trail, with a taproom, outdoor seating and food trucks.",
+          "address": "10 Jockey Cap Ln, Fryeburg, ME",
+          "website": null,
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "saco-river-canoe",
+          "name": "Saco River Canoe & Kayak",
+          "description": "Canoe, kayak and tube rentals with shuttles on the Saco, a gentle river lined with sandy beaches. Open May to October.",
+          "address": "1009 Main St, Fryeburg, ME",
+          "website": "https://sacorivercanoe.com",
+          "photo": "media/pictures/towns/fryeburg/saco-canoes-320.jpg",
+          "photoAlt": "A group of red canoes rafted together on the Saco River on a summer day",
+          "credit": {
+            "author": "vlauria",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "source": "https://www.flickr.com/photos/17979617@N00/34658077"
+          }
+        },
+        {
+          "id": "westons-farm",
+          "name": "Weston's Farm",
+          "description": "A family farm since 1799: farm stand with fresh produce, baked goods and local honey, and pumpkin picking in the fall. Open May to October.",
+          "address": "48 River St, Fryeburg, ME",
+          "website": null,
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "norway",
+    "name": "Norway",
+    "drive": "about 30 minutes",
+    "coordinates": {
+      "lat": 44.2136,
+      "lng": -70.5423
+    }
+  },
+  {
+    "id": "bridgton",
+    "name": "Bridgton",
+    "drive": "about 30 minutes",
+    "coordinates": {
+      "lat": 44.0544,
+      "lng": -70.7089
+    }
+  }
+]

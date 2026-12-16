@@ -38,9 +38,9 @@
                 </li>
               </ul>
             </template>
-            <NuxtLink v-else :to="item.href" class="site-nav__link" active-class="is-active">
+            <SiteLink v-else :to="item.href" class="site-nav__link" active-class="is-active">
               {{ item.label }}
-            </NuxtLink>
+            </SiteLink>
           </li>
         </ul>
       </nav>
@@ -88,7 +88,7 @@
         <nav aria-label="Main">
           <ul class="mobile-menu__list">
             <li v-for="item in navigation" :key="item.label">
-              <NuxtLink :to="item.href" class="mobile-menu__link">{{ item.label }}</NuxtLink>
+              <SiteLink :to="item.href" class="mobile-menu__link">{{ item.label }}</SiteLink>
               <ul v-if="item.children" class="mobile-menu__sub">
                 <li v-for="child in item.children.filter((c) => c.href !== item.href)" :key="child.href">
                   <NuxtLink :to="child.href" class="mobile-menu__sublink">{{ child.label }}</NuxtLink>
@@ -108,13 +108,14 @@
 <script>
 import SiteLogo from "./SiteLogo.vue";
 import SiteIcon from "./SiteIcon.vue";
+import SiteLink from "./SiteLink.vue";
 import { navigation, normalizePath } from "~/utils/content";
 
 export default {
   name: "SiteHeader",
-  components: { SiteLogo, SiteIcon },
+  components: { SiteLogo, SiteIcon, SiteLink },
   data() {
-    return { navigation, openIndex: null, mobileOpen: false, hoverTimer: null };
+    return { navigation, openIndex: null, openedByHover: null, mobileOpen: false, hoverTimer: null };
   },
   watch: {
     $route() {
@@ -134,14 +135,26 @@ export default {
   methods: {
     isSectionActive(item) {
       const path = normalizePath(this.$route.path);
-      return item.children.some((c) => path === c.href || path.startsWith(c.href + "/"));
+      // Compare paths only: a menu link may carry a query, like /explore?category=scenic.
+      return item.children.some((c) => {
+        const href = c.href.split("?")[0];
+        return path === href || path.startsWith(href + "/");
+      });
     },
     toggle(i) {
+      // With a mouse, pointing at the menu already opened it: the click that follows should keep it
+      // open, not close it again. A second click closes it.
+      if (this.openedByHover === i && this.openIndex === i) {
+        this.openedByHover = null;
+        return;
+      }
+      this.openedByHover = null;
       this.openIndex = this.openIndex === i ? null : i;
     },
     hoverOpen(i) {
       if (!this.canHover || !this.navigation[i].children) return;
       clearTimeout(this.hoverTimer);
+      if (this.openIndex !== i) this.openedByHover = i;
       this.openIndex = i;
     },
     hoverClose(i) {

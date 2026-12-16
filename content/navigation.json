@@ -3,7 +3,7 @@
     "label": "Explore",
     "href": "/explore",
     "children": [
-      { "label": "Explore Stoneham", "href": "/explore" },
+      { "label": "Start exploring", "href": "/explore?category=scenic" },
       { "label": "Landmarks", "href": "/explore/landmarks" },
       { "label": "Scenic Spots", "href": "/explore/scenic-spots" },
       { "label": "Getting Here", "href": "/explore/getting-here" }
@@ -29,7 +29,7 @@
     ]
   },
   { "label": "Local Businesses", "href": "/local-businesses" },
-  { "label": "Community", "href": "/community" },
+  { "label": "Community", "href": "https://app.smore.com/n/n78ve-keewaydin-chronicle?ref=email" },
   {
     "label": "About",
     "href": "/about",

@@ -7,7 +7,7 @@
   "mediaBaseUrl": "https://stonehammaine-images.us-iad-18.linodeobjects.com",
   "hero": {
     "titleLines": ["Discover", "Stoneham, Maine"],
-    "subtitle": "A mountain lakeside community in the heart of Maine's western wilderness.",
+    "subtitle": "Secluded lakes, mountain trails and starlit skies, just three hours from Boston. Your bespoke Maine\u00a0escape.",
     "image": "media/pictures/cover-lake-boathouse-2400.jpg",
     "imageSrcset": [
       { "src": "media/pictures/cover-lake-boathouse-1200.jpg", "width": 1200 },
@@ -17,12 +17,19 @@
     "imageWidth": 2400,
     "imageHeight": 1800,
     "imageAlt": "Calm lake reflecting forested hills under a clear blue sky, with a small boathouse among the trees on the shore",
-    "primaryCta": { "label": "Explore Stoneham", "href": "/explore" },
+    "primaryCta": { "label": "Start exploring", "href": "/explore?category=scenic" },
     "videoCta": "Watch the Video"
   },
   "videoUrl": "media/video/welcome.mp4",
   "videoPoster": "media/video/welcome-poster.jpg",
   "videoTitle": "Welcome to Stoneham, Maine",
+  "moreVideos": [
+    {
+      "url": "media/video/ski-trail.mp4",
+      "poster": "media/video/ski-trail-poster.jpg",
+      "title": "Cross-country skiing"
+    }
+  ],
   "promo": {
     "title": "Outdoor Adventures Year-Round",
     "body": "Hike, paddle, fish, snowshoe, and explore the nearby White Mountain National Forest.",

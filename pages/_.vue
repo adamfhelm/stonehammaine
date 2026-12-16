@@ -1,7 +1,7 @@
 <template>
   <div class="section-page">
     <template v-if="page">
-      <header class="section-page__head">
+      <header class="section-page__head" :class="{ 'section-page__head--compact': page.map }">
         <div class="section-page__wrap">
           <nav aria-label="Breadcrumb" class="breadcrumb">
             <ol>
@@ -14,11 +14,16 @@
             </ol>
           </nav>
           <h1 class="section-page__title">{{ page.title }}</h1>
-          <p class="section-page__intro">{{ page.intro }}</p>
+          <!-- On map pages the intro sits beside the map instead (ExploreMap). -->
+          <p v-if="!page.map" class="section-page__intro">{{ page.intro }}</p>
         </div>
       </header>
 
       <div class="section-page__wrap section-page__content">
+        <section v-if="page.map" id="explore-map" class="section-block section-block--map" aria-label="Explore the map">
+          <ExploreMap :config="page.map" :intro="page.intro" />
+        </section>
+
         <p v-if="!page.complete" class="stub-note">
           <SiteIcon name="info" :size="20" />
           <span>This page is a placeholder. Content and listings marked “Sample” will be replaced with real information.</span>
@@ -75,10 +80,10 @@
       <p class="section-page__intro">We couldn't find that page. Try one of these instead:</p>
       <ul class="child-links">
         <li v-for="item in topLevel" :key="item.href">
-          <NuxtLink :to="item.href" class="child-link">
+          <SiteLink :to="item.href" class="child-link">
             <strong>{{ item.label }}</strong>
             <SiteIcon name="arrow-right" :size="20" :stroke-width="2" />
-          </NuxtLink>
+          </SiteLink>
         </li>
       </ul>
     </div>
@@ -87,8 +92,10 @@
 
 <script>
 import SiteIcon from "~/components/site/SiteIcon.vue";
+import SiteLink from "~/components/site/SiteLink.vue";
 import ListingCard from "~/components/site/ListingCard.vue";
 import FeaturedListing from "~/components/site/FeaturedListing.vue";
+import ExploreMap from "~/components/site/ExploreMap.vue";
 import EventCard from "~/components/site/EventCard.vue";
 import { site, pages, navigation, events, contactHref, getPage, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
@@ -97,7 +104,7 @@ const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
 
 export default {
   name: "SectionPage",
-  components: { SiteIcon, ListingCard, FeaturedListing, EventCard },
+  components: { SiteIcon, SiteLink, ListingCard, FeaturedListing, ExploreMap, EventCard },
   layout: "site",
   asyncData({ route, res }) {
     if (process.server && res && !getPage(route.path)) res.statusCode = 404;
@@ -123,13 +130,15 @@ export default {
       return (this.page.children || []).map((p) => ({ path: p, title: pages[p].title, intro: pages[p].intro }));
     },
     eventList() {
-      return upcomingEvents(events, this.page.events || {});
+      const list = upcomingEvents(events, this.page.events || {});
+      return this.page.hideSamples ? list.filter((e) => !e.placeholder) : list;
     },
     listingGroups() {
       return (this.page.listings || []).map((l) => {
         // A featured listing gets its full photo layout on its own page and a normal card elsewhere.
         const isFeatured = (i) => i.featured && i.detailsHref === this.path;
-        const all = listingsFor(l);
+        // hideSamples (pages.json) leaves out listings marked "Sample" on that page.
+        const all = listingsFor(l).filter((i) => !(this.page.hideSamples && i.placeholder));
         return {
           heading: l.heading || SOURCE_HEADINGS[l.source] || "Listings",
           featured: all.filter(isFeatured),
@@ -198,6 +207,18 @@ export default {
   margin: 0;
   font: italic 400 clamp(1.05rem, 1.5vw, 1.25rem) / 1.55 var(--font-serif);
   color: var(--ink-soft);
+}
+.section-page__head--compact {
+  padding: 22px 0 18px;
+}
+.section-page__head--compact .breadcrumb ol {
+  margin-bottom: 8px;
+}
+.section-page__head--compact .section-page__title {
+  margin: 0;
+}
+.section-block--map {
+  margin-bottom: 36px;
 }
 .section-page__content {
   padding-top: 28px;

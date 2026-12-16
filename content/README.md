@@ -7,7 +7,7 @@ Edit a file, save, and the site picks it up (restart `npm run site` if it is run
 | --- | --- |
 | `site.json` | Site name, hero text and image, the video URL, the promo card and footer text |
 | `navigation.json` | Header and footer menus |
-| `categories.json` | The icon strip under the hero |
+| `categories.json` | The category buttons on the Explore Stoneham map |
 | `features.json` | The four large photo cards |
 | `events.json` | Events. Sorted by date; past events are hidden automatically |
 | `businesses.json` | Business listings (categories: `shop`, `dining`, `lodging`, `outfitter`) |
@@ -52,12 +52,38 @@ named in `detailsHref`, and a normal card everywhere else (Meadowbrook is the ex
 photo is the large one. `"contact": true` adds a "Contact" link that emails `footer.contactEmail`
 in `site.json`. In `pages.json`, `"complete": true` hides the "This page is a placeholder" note.
 
+### Explore map pins
+
+`map-places.json` holds the pins on the Explore Stoneham map. Each pin has an `id`, a `category`
+(one of the `id`s in `categories.json`: hiking, lakes, winter, dining, lodging, shops, events,
+scenic), a `name`, `coordinates` (`lat`, `lng`), a `description`, a `photo` and `photoAlt`, an
+optional `address`, and an `href` for the card's "More details" link. Event pins add `eventId`
+(an `id` from `events.json`): the card shows that event's date, and the pin disappears once the
+event has passed. Pins with `"placeholder": true` show a "Sample" tag. The map's starting
+center and zoom are under `map` for `/explore` in `pages.json`.
+
+### Photo stories on the map
+
+`photo-stories.json` holds spots placed from photo locations. Each spot has an `id`, a `title`,
+a `story` (shown on its card; empty shows "Story coming soon."), `coordinates`, and `photos`.
+Each photo has a `name`, `src` (640 px), `large` (1600 px, opened when the photo is tapped), `alt`,
+`taken` (year-month) and `categories`: the Explore buttons it appears under. A spot shows under a
+button when any of its photos has that category, and its card swipes through just those photos.
+Spots whose photos were taken close together share one card.
+
+`hideSamples: true` on a page in `pages.json` hides the events and listings marked "Sample" there.
+
 ## Video
 
 Set `videoUrl` in `site.json` to either a video in the bucket, such as
 `"media/video/welcome.mp4"` (played in the site's own player; set `videoPoster` to a
 still image), or an embed URL such as `https://www.youtube-nocookie.com/embed/VIDEO_ID`.
 Until then the "Watch the Video" button opens a "coming soon" message.
+
+More videos go in `moreVideos` in `site.json`, each with `url`, `poster` and `title`. The
+player opens on the welcome video and shows a button for each video under it. Phone videos
+should be compressed and have their location removed before they go in `media/video/`.
+Upload one folder or file at a time with `npm run media:upload -- video/ski-trail.mp4`.
 
 ## Events
 
