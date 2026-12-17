@@ -24,11 +24,6 @@
           <ExploreMap :config="page.map" :intro="page.intro" />
         </section>
 
-        <p v-if="!page.complete" class="stub-note">
-          <SiteIcon name="info" :size="20" />
-          <span>This page is a placeholder. Content and listings marked “Sample” will be replaced with real information.</span>
-        </p>
-
         <p v-if="page.contact" class="section-block">
           <a :href="contactHref()" class="btn btn--primary btn--lg">
             <SiteIcon name="mail" :size="20" />
@@ -51,7 +46,27 @@
           </ul>
         </section>
 
-        <section v-if="page.events" class="section-block" aria-labelledby="events-heading">
+        <!-- Activities with photos: a short write-up and a row of photos that open large. -->
+        <section
+          v-for="activity in page.activities || []"
+          :id="activity.id"
+          :key="activity.id"
+          class="section-block activity"
+          :aria-labelledby="activity.id + '-heading'"
+        >
+          <h2 :id="activity.id + '-heading'" class="section-block__title">{{ activity.title }}</h2>
+          <p class="activity__text">{{ activity.text }}</p>
+          <ul class="activity__photos">
+            <li v-for="(photo, i) in activity.photos" :key="photo.src">
+              <button type="button" class="activity__photo" :aria-label="'Enlarge photo: ' + photo.alt" @click="enlarge(activity, i, $event.currentTarget)">
+                <img :src="mediaUrl(photo.src)" :alt="photo.alt" width="640" height="480" loading="lazy" decoding="async" />
+              </button>
+            </li>
+          </ul>
+        </section>
+
+        <!-- On a finished page an empty events list is left out rather than shown as "none yet". -->
+        <section v-if="page.events && (eventList.length || !page.complete)" class="section-block" aria-labelledby="events-heading">
           <h2 id="events-heading" class="section-block__title">Upcoming events</h2>
           <ul v-if="eventList.length" class="event-list">
             <li v-for="event in eventList" :key="event.id"><EventCard :event="event" /></li>
@@ -73,6 +88,7 @@
           <p v-else-if="!group.featured.length" class="empty">Nothing listed here yet.</p>
         </section>
       </div>
+      <PhotoViewer :photo="photo" @close="photo = null" />
     </template>
 
     <div v-else class="section-page__wrap not-found">
@@ -97,18 +113,22 @@ import ListingCard from "~/components/site/ListingCard.vue";
 import FeaturedListing from "~/components/site/FeaturedListing.vue";
 import ExploreMap from "~/components/site/ExploreMap.vue";
 import EventCard from "~/components/site/EventCard.vue";
-import { site, pages, navigation, events, contactHref, getPage, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
+import PhotoViewer from "~/components/site/PhotoViewer.vue";
+import { site, pages, navigation, events, contactHref, getPage, mediaUrl, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 
 const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
 
 export default {
   name: "SectionPage",
-  components: { SiteIcon, SiteLink, ListingCard, FeaturedListing, ExploreMap, EventCard },
+  components: { SiteIcon, SiteLink, ListingCard, FeaturedListing, ExploreMap, EventCard, PhotoViewer },
   layout: "site",
   asyncData({ route, res }) {
     if (process.server && res && !getPage(route.path)) res.statusCode = 404;
     return {};
+  },
+  data() {
+    return { photo: null };
   },
   computed: {
     path() {
@@ -150,7 +170,19 @@ export default {
       return navigation;
     },
   },
-  methods: { contactHref },
+  methods: {
+    contactHref,
+    mediaUrl,
+    // Open an activity's photos large, starting at photo i.
+    enlarge(activity, i, returnTo) {
+      this.photo = {
+        photos: activity.photos.map((p) => ({ src: mediaUrl(p.large || p.src), alt: p.alt })),
+        index: i,
+        caption: activity.title,
+        returnTo,
+      };
+    },
+  },
   head() {
     if (!this.page) return { title: `Page not found | ${site.name}`, meta: [{ hid: "robots", name: "robots", content: "noindex" }] };
     const head = seoHead({ title: this.page.title, description: this.page.intro, path: this.path });
@@ -222,20 +254,6 @@ export default {
 }
 .section-page__content {
   padding-top: 28px;
-}
-.stub-note {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  margin: 0 0 32px;
-  padding: 14px 18px;
-  border-radius: 12px;
-  background: #fbefd5;
-  color: #5c3d00;
-  font: 400 16px/1.5 var(--font-sans);
-}
-.stub-note .site-icon {
-  margin-top: 2px;
 }
 .section-block {
   margin-bottom: 44px;
@@ -311,6 +329,59 @@ export default {
   .section-page__wrap {
     padding-left: 16px;
     padding-right: 16px;
+  }
+}
+.activity__text {
+  max-width: 68ch;
+  margin: 0 0 18px;
+  font: 400 18px/1.6 var(--font-sans);
+  color: var(--ink-soft);
+}
+.activity__photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.activity__photo {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--line);
+  cursor: zoom-in;
+}
+.activity__photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+.activity__photo:hover img {
+  transform: scale(1.03);
+}
+.activity__photo:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .activity__photos {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .activity__text {
+    font-size: 17px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .activity__photo img {
+    transition: none;
   }
 }
 </style>

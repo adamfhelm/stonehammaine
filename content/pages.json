@@ -54,9 +54,65 @@
     "title": "Winter Activities",
     "parent": "/things-to-do",
     "intro": "Snowshoeing, cross-country skiing, ice fishing and snowmobiling.",
+    "complete": true,
     "hideSamples": true,
     "events": { "categories": ["winter"] },
-    "listings": [{ "source": "businesses", "categories": ["outfitter"], "heading": "Gear & rentals" }]
+    "activities": [
+      {
+        "id": "ice-fishing",
+        "title": "Ice fishing",
+        "text": "Once Keewaydin Lake freezes solid, the north end fills with tip-ups, hand augers and long, bright afternoons on the ice. Check ice thickness and conditions before heading out, and bring a Maine fishing license if you are 16 or older.",
+        "photos": [
+          {
+            "src": "media/pictures/stories/keewaydin-ice-fishing-sun-640.jpg",
+            "large": "media/pictures/stories/keewaydin-ice-fishing-sun-1600.jpg",
+            "alt": "Three people ice fishing on frozen Keewaydin Lake under a bright winter sun"
+          },
+          {
+            "src": "media/pictures/stories/keewaydin-ice-fishing-auger-640.jpg",
+            "large": "media/pictures/stories/keewaydin-ice-fishing-auger-1600.jpg",
+            "alt": "Children drilling an ice-fishing hole with a hand auger on the frozen lake"
+          }
+        ]
+      },
+      {
+        "id": "cross-country-skiing",
+        "title": "Cross-country skiing",
+        "text": "Quiet woods roads and trails around Keewaydin Lake and into the White Mountain National Forest wind through tall pines and birches, with mountain views along the way. After a fresh snowfall, it is some of the most peaceful skiing in western Maine.",
+        "photos": [
+          {
+            "src": "media/pictures/stories/winter-ski-trail-forest-640.jpg",
+            "large": "media/pictures/stories/winter-ski-trail-forest-1600.jpg",
+            "alt": "A smiling cross-country skier on a snowy trail through the White Mountain National Forest"
+          },
+          {
+            "src": "media/pictures/stories/ski-trail-woods-640.jpg",
+            "large": "media/pictures/stories/ski-trail-woods-1600.jpg",
+            "alt": "A snowy woods road through tall pines, groomed for skiing"
+          },
+          {
+            "src": "media/pictures/meadowbrook/ski-trail-mountain-900.jpg",
+            "large": "media/pictures/meadowbrook/ski-trail-mountain-1600.jpg",
+            "alt": "Packed snow trail curving between evergreens toward a rocky mountain"
+          },
+          {
+            "src": "media/pictures/meadowbrook/ski-trail-birches-900.jpg",
+            "large": "media/pictures/meadowbrook/ski-trail-birches-1600.jpg",
+            "alt": "Snowy trail through birch woods under a deep blue sky"
+          },
+          {
+            "src": "media/pictures/stories/ski-trail-skis-640.jpg",
+            "large": "media/pictures/stories/ski-trail-skis-1600.jpg",
+            "alt": "Looking down at cross-country skis on a groomed trail"
+          },
+          {
+            "src": "media/pictures/meadowbrook/cross-country-skis-900.jpg",
+            "large": "media/pictures/meadowbrook/cross-country-skis-1600.jpg",
+            "alt": "Red cross-country skis and poles standing in deep snow among birch trees"
+          }
+        ]
+      }
+    ]
   },
   "/events": {
     "title": "Events",

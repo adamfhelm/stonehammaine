@@ -107,6 +107,12 @@
         "src": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
         "large": "media/pictures/dining/waterford-inne/barn-dining-room-1600.jpg",
         "alt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden"
+      },
+      {
+        "name": "tasting-drinks",
+        "src": "media/pictures/dining/waterford-inne/tasting-drinks-640.jpg",
+        "large": "media/pictures/dining/waterford-inne/tasting-drinks-1600.jpg",
+        "alt": "Looking down on a weathered wooden table at Tallulah's: glasses of red wine, a golden drink and a deep red drink, water glasses and silverware"
       }
     ]
   },
@@ -350,19 +356,27 @@
     "address": "1 Example Road, Stoneham, ME 04231"
   },
   {
-    "id": "sample-craft-gallery",
-    "placeholder": true,
+    "id": "harvest-gold-gallery",
     "category": "shops",
-    "name": "Example Craft Gallery",
-    "description": "Sample pin. Handmade pottery, woodwork and art from local makers.",
-    "photo": "/images/placeholders/general-store.svg",
-    "photoAlt": "Rustic shop front",
+    "name": "Harvest Gold Gallery",
+    "description": "Fine American crafts, original art and jewelry made on the premises, in seven rooms looking over Kezar Lake to the White Mountains. Hours are seasonal; call ahead: (207) 925-6502.",
+    "photo": "media/pictures/shops/harvest-gold/garden-dog-sculpture-640.jpg",
+    "photoAlt": "A rust-colored steel dog sculpture on the lawn at Harvest Gold Gallery, between white picket fences, with Kezar Lake and the White Mountains beyond",
+    "photos": [
+      {
+        "name": "garden-dog-sculpture",
+        "src": "media/pictures/shops/harvest-gold/garden-dog-sculpture-640.jpg",
+        "large": "media/pictures/shops/harvest-gold/garden-dog-sculpture-1600.jpg",
+        "alt": "A rust-colored steel dog sculpture on the lawn at Harvest Gold Gallery, between white picket fences, with Kezar Lake and the White Mountains beyond"
+      }
+    ],
     "coordinates": {
-      "lat": 44.256,
-      "lng": -70.858
+      "lat": 44.1807,
+      "lng": -70.8921
     },
     "href": "/local-businesses/shops",
-    "address": "2 Example Road, Stoneham, ME 04231"
+    "address": "1082 Main St, Center Lovell, ME 04016",
+    "website": "https://www.harvestgoldgallery.com"
   },
   {
     "id": "sample-bazaar",

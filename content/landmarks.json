@@ -154,5 +154,20 @@
     "website": "",
     "phone": "",
     "coordinates": { "lat": 44.2706, "lng": -71.0235 }
+  },
+  {
+    "id": "rattlesnake-pool",
+    "name": "Rattlesnake Pool",
+    "category": "trail",
+    "description": "An emerald-green swimming hole below a small waterfall on Rattlesnake Brook, at the Stoneham–Stow line in the White Mountain National Forest. About a mile's easy walk on the Stone House Trail from Stone House Road, off Route 113 in Stow. The water is clear and very cold, even in August.",
+    "photo": "media/pictures/stories/rattlesnake-pool-falls-640.jpg",
+    "photoAlt": "Rattlesnake Pool: clear emerald-green water below a small waterfall, between smooth granite ledges and tall trees",
+    "address": "Stone House Trail, Stow, ME (White Mountain National Forest)",
+    "website": "",
+    "phone": "",
+    "coordinates": {
+      "lat": 44.2561,
+      "lng": -70.9758
+    }
   }
 ]

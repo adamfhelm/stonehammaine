@@ -12,6 +12,7 @@
       decoding="async"
     />
     <div class="hero__shade" aria-hidden="true" />
+    <HeroWeather />
     <div class="hero__content">
       <h1 id="hero-title" class="hero__title">
         <span v-for="line in hero.titleLines" :key="line">{{ line }}</span>
@@ -33,11 +34,12 @@
 
 <script>
 import SiteIcon from "./SiteIcon.vue";
+import HeroWeather from "./HeroWeather.vue";
 import { mediaUrl, mediaSrcset } from "~/utils/content";
 
 export default {
   name: "HomeHero",
-  components: { SiteIcon },
+  components: { SiteIcon, HeroWeather },
   props: { hero: { type: Object, required: true } },
   methods: { mediaUrl, mediaSrcset },
 };

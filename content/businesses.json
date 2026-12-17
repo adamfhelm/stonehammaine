@@ -1,29 +1,26 @@
 [
   {
-    "id": "example-general-store",
-    "placeholder": true,
-    "name": "Example General Store",
+    "id": "ajs-everything",
+    "name": "AJ's Everything",
     "category": "shop",
-    "description": "Sample listing. Groceries, coffee, bait and local goods, the kind of store most visitors stop at first.",
-    "photo": "/images/placeholders/general-store.svg",
-    "photoAlt": "Rustic general store front",
-    "address": "1 Example Road, Stoneham, ME 04231",
-    "website": "https://example.com",
-    "phone": "(207) 555-0101",
-    "coordinates": { "lat": 44.235, "lng": -70.83 }
+    "description": "East Stoneham's general store and bar, and the place most people stop first. Groceries, fishing gear, ice cream, beer and wine, plus drinks and a bite to eat, with live music some nights. Call ahead for hours.",
+    "address": "409 Main St, Stoneham, ME 04231",
+    "phone": "(207) 928-2454"
   },
   {
-    "id": "example-craft-gallery",
-    "placeholder": true,
-    "name": "Example Craft Gallery",
+    "id": "harvest-gold-gallery",
+    "name": "Harvest Gold Gallery",
     "category": "shop",
-    "description": "Sample listing. Handmade pottery, woodwork and art from western Maine makers.",
-    "photo": "/images/placeholders/general-store.svg",
-    "photoAlt": "Rustic shop front",
-    "address": "2 Example Road, Stoneham, ME 04231",
-    "website": "https://example.com",
-    "phone": "(207) 555-0102",
-    "coordinates": { "lat": 44.236, "lng": -70.828 }
+    "description": "A seven-room gallery of fine American crafts and original art in Center Lovell, looking out over Kezar Lake to the White Mountains, with sculpture in the garden. Gold and silver jewelry is made on the premises by Harvest Gold Jewelry, alongside the work of more than 200 artists. Hours are seasonal; call ahead.",
+    "photo": "media/pictures/shops/harvest-gold/garden-dog-sculpture-640.jpg",
+    "photoAlt": "A rust-colored steel dog sculpture on the lawn at Harvest Gold Gallery, between white picket fences, with Kezar Lake and the White Mountains beyond",
+    "address": "1082 Main St, Center Lovell, ME 04016",
+    "phone": "(207) 925-6502",
+    "website": "https://www.harvestgoldgallery.com",
+    "coordinates": {
+      "lat": 44.1807,
+      "lng": -70.8921
+    }
   },
   {
     "id": "meadowbrook",
@@ -162,17 +159,25 @@
     ]
   },
   {
-    "id": "example-outfitters",
-    "placeholder": true,
-    "name": "Example Outfitters",
+    "id": "saco-river-canoe-kayak",
+    "name": "Saco River Canoe & Kayak",
     "category": "outfitter",
-    "description": "Sample listing. Canoe and kayak rentals in summer, snowshoes in winter.",
-    "photo": "/images/placeholders/kayak-lake.svg",
-    "photoAlt": "Kayaker on a lake",
-    "address": "7 Example Road, Stoneham, ME 04231",
-    "website": "https://example.com",
-    "phone": "(207) 555-0107",
-    "coordinates": { "lat": 44.238, "lng": -70.825 }
+    "photo": "media/pictures/shops/saco-river/sandy-beach-640.jpg",
+    "photoAlt": "A wide sandy beach along the Saco River in Fryeburg, with a few people in the distance, green trees and big summer clouds",
+    "photoCredit": {
+      "author": "Sharon Hahn Darlin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/41980486@N07/53828770418"
+    },
+    "description": "Canoe, kayak and tube rentals on the Saco River in Fryeburg, about 40 minutes south, near the Swans Falls put-in. Boats come with paddles and life jackets, and the shuttle takes you to and from the river, with trips from an hour and a half to a full day. Open May through October; call ahead for prices and reservations.",
+    "address": "1009 Main St, Fryeburg, ME 04037",
+    "phone": "(207) 935-2369",
+    "website": "https://www.sacorivercanoe.com",
+    "coordinates": {
+      "lat": 44.028,
+      "lng": -70.9704
+    }
   },
   {
     "id": "lodge-at-pleasant-point",
@@ -235,5 +240,15 @@
       "lat": 44.213,
       "lng": -70.6945
     }
+  },
+  {
+    "id": "maine-mountain-view-glamping",
+    "name": "Maine Mountain View Glamping",
+    "category": "lodging",
+    "description": "A 16-foot bell tent on a raised platform on 15 wooded acres in Stoneham, with a queen memory-foam bed, a safari-style pavilion for cooking and gathering, a fire pit, solar showers and a small pond with a tiny beach. The view takes in the Presidential Range, and the night sky is full of stars. About 1.6 miles from AJ's Everything. Book through Hipcamp; no wifi.",
+    "photo": "media/pictures/lodging/mountain-view-glamping/bell-tent-640.jpg",
+    "photoAlt": "A white bell tent on a wooden deck with railings and steps, in a sunny clearing among tall trees and ferns",
+    "address": "Stoneham, ME 04231",
+    "website": "https://www.hipcamp.com/en-US/land/maine-maine-mountain-view-glamping-1xmhvxyr"
   }
 ]
