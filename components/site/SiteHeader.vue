@@ -46,7 +46,8 @@
       </nav>
 
       <div class="site-header__actions">
-        <NuxtLink to="/search" class="icon-button" aria-label="Search">
+        <HeaderWeather />
+        <NuxtLink to="/search" class="icon-button site-header__search" aria-label="Search">
           <SiteIcon name="search" :size="22" :stroke-width="2" />
         </NuxtLink>
         <button
@@ -109,11 +110,12 @@
 import SiteLogo from "./SiteLogo.vue";
 import SiteIcon from "./SiteIcon.vue";
 import SiteLink from "./SiteLink.vue";
+import HeaderWeather from "./HeaderWeather.vue";
 import { navigation, normalizePath } from "~/utils/content";
 
 export default {
   name: "SiteHeader",
-  components: { SiteLogo, SiteIcon, SiteLink },
+  components: { SiteLogo, SiteIcon, SiteLink, HeaderWeather },
   data() {
     return { navigation, openIndex: null, openedByHover: null, mobileOpen: false, hoverTimer: null };
   },
@@ -437,11 +439,19 @@ export default {
 @media (max-width: 520px) {
   .site-header__inner {
     height: 66px;
-    padding: 0 12px 0 16px;
-    gap: 8px;
+    padding: 0 8px 0 14px;
+    gap: 4px;
   }
+  /* Shrink the logo on narrow phones so weather and the menu button always fit. */
   .site-header__logo {
-    height: 40px;
+    height: min(40px, calc((100vw - 140px) / 5.9));
+  }
+  .site-header__actions {
+    gap: 0;
+  }
+  /* Search is in the slide-out menu on phones. */
+  .site-header__search {
+    display: none;
   }
 }
 </style>

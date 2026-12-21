@@ -16,7 +16,7 @@
         <p v-if="item.address" class="featured__where">
           <SiteIcon name="map-pin" :size="18" />
           <span>{{ item.address }}</span>
-          <NuxtLink v-if="item.mapHref" :to="item.mapHref">See it on the map</NuxtLink>
+          <NuxtLink v-if="mapLink" :to="mapLink">See it on the map</NuxtLink>
         </p>
         <a v-if="item.contact" :href="contactHref(item.name)" class="btn btn--primary btn--lg">
           <SiteIcon name="mail" :size="20" />
@@ -43,6 +43,7 @@
 
 <script>
 import SiteIcon from "./SiteIcon.vue";
+import { exploreHref } from "~/utils/explore-links";
 import { contactHref, mediaSrcset, mediaUrl } from "~/utils/content";
 
 export default {
@@ -50,6 +51,10 @@ export default {
   components: { SiteIcon },
   props: { item: { type: Object, required: true } },
   computed: {
+    // The listing's pin on the Explore map, if it has one.
+    mapLink() {
+      return exploreHref(this.item);
+    },
     lead() {
       return this.item.photos[0];
     },

@@ -11,9 +11,9 @@
       <ul class="listing__details">
         <li v-if="item.address">
           <SiteIcon name="map-pin" :size="18" />
-          <a v-if="item.coordinates" :href="mapUrl(item.coordinates)" target="_blank" rel="noopener">
-            {{ item.address }}<span class="visually-hidden"> (map, opens in a new tab)</span>
-          </a>
+          <NuxtLink v-if="mapLink" :to="mapLink">
+            {{ item.address }}<span class="visually-hidden"> (see it on the Explore map)</span>
+          </NuxtLink>
           <span v-else>{{ item.address }}</span>
         </li>
         <li v-if="item.phone">
@@ -46,18 +46,23 @@
 <script>
 import SiteIcon from "./SiteIcon.vue";
 import SampleTag from "./SampleTag.vue";
-import { CATEGORY_LABELS, contactHref, mapUrl, mediaUrl } from "~/utils/content";
+import { CATEGORY_LABELS, contactHref, mediaUrl } from "~/utils/content";
+import { exploreHref } from "~/utils/explore-links";
 
 export default {
   name: "ListingCard",
   components: { SiteIcon, SampleTag },
   props: { item: { type: Object, required: true } },
   computed: {
+    // The listing's pin on the Explore map, if it has one.
+    mapLink() {
+      return exploreHref(this.item);
+    },
     categoryLabel() {
       return CATEGORY_LABELS[this.item.category] || this.item.category;
     },
   },
-  methods: { contactHref, mapUrl, mediaUrl },
+  methods: { contactHref, mediaUrl },
 };
 </script>
 

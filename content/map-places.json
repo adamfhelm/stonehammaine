@@ -341,6 +341,41 @@
     ]
   },
   {
+    "id": "saco-river-canoe-kayak",
+    "category": "lakes",
+    "name": "Saco River Canoe & Kayak",
+    "description": "Canoe, kayak and tube rentals with a shuttle to and from the Saco River, near the Swans Falls put-in. Open May through October; call ahead: (207) 935-2369.",
+    "photo": "media/pictures/shops/saco-river/sandy-beach-640.jpg",
+    "photoAlt": "A wide sandy beach along the Saco River in Fryeburg, with a few people in the distance, green trees and big summer clouds",
+    "photoCredit": {
+      "author": "Sharon Hahn Darlin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://www.flickr.com/photos/41980486@N07/53828770418"
+    },
+    "photos": [
+      {
+        "name": "sandy-beach",
+        "src": "media/pictures/shops/saco-river/sandy-beach-640.jpg",
+        "large": "media/pictures/shops/saco-river/sandy-beach-1024.jpg",
+        "alt": "A wide sandy beach along the Saco River in Fryeburg, with a few people in the distance, green trees and big summer clouds",
+        "credit": {
+          "author": "Sharon Hahn Darlin",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://www.flickr.com/photos/41980486@N07/53828770418"
+        }
+      }
+    ],
+    "coordinates": {
+      "lat": 44.028,
+      "lng": -70.9704
+    },
+    "href": "/local-businesses",
+    "address": "1009 Main St, Fryeburg, ME 04037",
+    "website": "https://www.sacorivercanoe.com"
+  },
+  {
     "id": "sample-general-store",
     "placeholder": true,
     "category": "shops",

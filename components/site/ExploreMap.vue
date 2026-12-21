@@ -192,8 +192,49 @@ export default {
         this.active = id;
       }
     },
+    // A listing's address link (?category=...&place=...) while already here: open that pin.
+    "$route.query.place"(id) {
+      if (id) this.$nextTick(() => this.openPlace(id));
+    },
+  },
+  created() {
+    // Arriving from a listing: open its pin (the map draws with it selected).
+    const id = this.$route.query.place;
+    if (id && this.visible.some((p) => p.id === id)) this.selectedId = id;
+  },
+  mounted() {
+    // Wait for the router's scroll-to-top after a page change, then bring the map into view.
+    if (this.selectedId) {
+      this.scrollTimer = setTimeout(() => {
+        this.bringMapIntoView();
+        // The card grows as its photo loads: fit it inside the map again once it has.
+        this.fitTimer = setTimeout(() => this.$refs.map && this.$refs.map.fitSelected(), 600);
+      }, 450);
+    }
+  },
+  beforeDestroy() {
+    clearTimeout(this.scrollTimer);
+    clearTimeout(this.fitTimer);
   },
   methods: {
+    openPlace(id) {
+      if (!this.visible.some((p) => p.id === id)) return;
+      this.selectedId = id;
+      this.bringMapIntoView();
+      clearTimeout(this.fitTimer);
+      this.fitTimer = setTimeout(() => this.$refs.map && this.$refs.map.fitSelected(), 600);
+    },
+    // On phones the map sits below the intro and buttons: scroll it up under the header.
+    bringMapIntoView() {
+      const stage = this.$el.querySelector(".explore-map__stage");
+      if (!stage) return;
+      const rect = stage.getBoundingClientRect();
+      const header = document.querySelector(".site-header");
+      const top = header ? header.getBoundingClientRect().bottom : 0;
+      if (rect.top >= top - 1 && rect.bottom <= window.innerHeight + 1) return;
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: window.scrollY + rect.top - top - 8, behavior: reduce ? "auto" : "smooth" });
+    },
     // Leave the card on the photo that was showing large.
     closePhoto(index) {
       this.photo = null;
@@ -223,6 +264,7 @@ export default {
       const url = new URL(window.location.href);
       if (this.active) url.searchParams.set("category", this.active);
       else url.searchParams.delete("category");
+      url.searchParams.delete("place");
       window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
     },
     labelFor(id) {
