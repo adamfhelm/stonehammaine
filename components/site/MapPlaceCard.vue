@@ -63,10 +63,19 @@
         {{ longDate(place.event.date) }}<template v-if="place.event.time"> • {{ place.event.time }}</template>
       </p>
       <p class="map-card__text">{{ place.description }}</p>
-      <ul v-if="place.address || place.href || place.website" class="map-card__details">
+      <ul v-if="place.address || place.href || place.website || directions" class="map-card__details">
         <li v-if="place.address">
           <SiteIcon name="map-pin" :size="16" />
           <span>{{ place.address }}</span>
+        </li>
+        <li v-if="directions">
+          <SiteIcon name="navigation" :size="16" />
+          <span>
+            <a :href="directions" target="_blank" rel="noopener">Get directions<span class="visually-hidden"> to {{ place.name }} (opens {{ apple ? "Apple" : "Google" }} Maps)</span></a>
+            <small v-if="place.category === 'hiking' && !place.address" class="map-card__note">
+              Leads to the nearest road. Check the trailhead before you go.
+            </small>
+          </span>
         </li>
         <li v-if="place.website">
           <SiteIcon name="globe" :size="16" />
@@ -94,6 +103,7 @@ import SiteIcon from "./SiteIcon.vue";
 import SampleTag from "./SampleTag.vue";
 import { mediaUrl } from "~/utils/content";
 import { longDate } from "~/utils/events";
+import { directionsUrl, prefersAppleMaps } from "~/utils/directions";
 
 export default {
   name: "MapPlaceCard",
@@ -103,11 +113,15 @@ export default {
     categoryLabel: { type: String, default: "" },
   },
   data() {
-    return { index: 0 };
+    return { index: 0, apple: false };
   },
   computed: {
     photos() {
       return this.place.photos || [];
+    },
+    // Not for sample places: their addresses aren't real.
+    directions() {
+      return this.place.placeholder ? null : directionsUrl(this.place, this.apple);
     },
     // Licensed photos need their credit shown: one line per author and license (linked to the first photo's page).
     credits() {
@@ -117,6 +131,9 @@ export default {
       }
       return [...seen.values()];
     },
+  },
+  mounted() {
+    this.apple = prefersAppleMaps();
   },
   methods: {
     mediaUrl,
@@ -290,6 +307,11 @@ export default {
 .map-card .map-card__details a {
   color: var(--green);
   font-weight: 600;
+}
+.map-card .map-card__note {
+  display: block;
+  font-size: 12.5px;
+  line-height: 1.35;
 }
 .map-card .map-card__credits {
   margin: 8px 0 0;

@@ -28,6 +28,7 @@ module.exports = {
     "~plugins/vuetify.js",
     "~/plugins/globalMixins.js",
     { src: "~/plugins/nuxtClientInit.js", mode: "client" },
+    { src: "~/plugins/google-tag-manager.client.js", mode: "client" }, // live domain only
     "~/plugins/vuelidate.js",
     "~/plugins/v-tooltip.js",
     "~/plugins/global-icons.js",

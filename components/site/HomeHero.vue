@@ -17,27 +17,15 @@
         <span v-for="line in hero.titleLines" :key="line">{{ line }}</span>
       </h1>
       <p class="hero__subtitle">{{ hero.subtitle }}</p>
-      <div class="hero__actions">
-        <NuxtLink :to="hero.primaryCta.href" class="btn btn--primary btn--lg">
-          {{ hero.primaryCta.label }}
-          <SiteIcon name="arrow-right" :size="20" :stroke-width="2.25" />
-        </NuxtLink>
-        <button type="button" class="btn btn--ghost btn--lg" aria-haspopup="dialog" @click="$emit('play')">
-          <SiteIcon name="play" :size="18" />
-          {{ hero.videoCta }}
-        </button>
-      </div>
     </div>
   </section>
 </template>
 
 <script>
-import SiteIcon from "./SiteIcon.vue";
 import { mediaUrl, mediaSrcset } from "~/utils/content";
 
 export default {
   name: "HomeHero",
-  components: { SiteIcon },
   props: { hero: { type: Object, required: true } },
   methods: { mediaUrl, mediaSrcset },
 };
@@ -85,14 +73,9 @@ export default {
 }
 .hero__subtitle {
   max-width: 34ch;
-  margin: 22px 0 34px;
+  margin: 22px 0 0;
   font: italic 400 clamp(1.15rem, 1.9vw, 1.6rem) / 1.45 var(--font-serif);
   text-shadow: 0 1px 10px rgba(0, 0, 0, 0.4);
-}
-.hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
 }
 @media (max-width: 720px) {
   .hero {
