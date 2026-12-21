@@ -35,7 +35,7 @@
 
 <script>
 import SiteIcon from "~/components/site/SiteIcon.vue";
-import { pages, businesses, landmarks, events, seoHead } from "~/utils/content";
+import { pages, businesses, landmarks, events, seoHead, businessPath } from "~/utils/content";
 import { upcomingEvents, shortDate } from "~/utils/events";
 
 const BUSINESS_PAGES = { shop: "/local-businesses/shops", dining: "/eat-stay/dining", lodging: "/eat-stay/lodging", outfitter: "/things-to-do/lakes-paddling" };
@@ -45,7 +45,7 @@ function buildIndex() {
   return [
     ...Object.entries(pages).map(([href, p]) => ({ type: "Page", href, title: p.title, text: p.intro })),
     ...landmarks.map((l) => ({ type: "Place", href: `${LANDMARK_PAGES[l.category] || "/explore/landmarks"}#${l.id}`, title: l.name, text: l.description })),
-    ...businesses.map((b) => ({ type: "Business", href: `${BUSINESS_PAGES[b.category] || "/local-businesses"}#${b.id}`, title: b.name, text: b.description })),
+    ...businesses.map((b) => ({ type: "Business", href: businessPath(b) || `${BUSINESS_PAGES[b.category] || "/local-businesses"}#${b.id}`, title: b.name, text: b.description })),
     ...upcomingEvents(events).map((e) => ({ type: "Event", href: `/events#${e.id}`, title: e.title, text: `${shortDate(e.date)} • ${e.location}` })),
   ];
 }

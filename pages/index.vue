@@ -44,10 +44,11 @@ export default {
       ...this.upcoming.filter((e) => !e.placeholder).map((e) => eventJsonLd(e, site.url)),
     ];
     head.script = [{ hid: "ld-home", type: "application/ld+json", json: ld }];
-    const hero = site.hero;
-    const preload = { hid: "preload-hero", rel: "preload", as: "image", href: mediaUrl(hero.image), fetchpriority: "high" };
-    if (hero.imageSrcset) {
-      preload.imagesrcset = mediaSrcset(hero.imageSrcset);
+    // Only the first slide is needed straight away; the carousel loads the rest after the page.
+    const first = site.hero.slides[0];
+    const preload = { hid: "preload-hero", rel: "preload", as: "image", href: mediaUrl(first.image), fetchpriority: "high" };
+    if (first.srcset) {
+      preload.imagesrcset = mediaSrcset(first.srcset);
       preload.imagesizes = "100vw";
     }
     head.link.push(preload);

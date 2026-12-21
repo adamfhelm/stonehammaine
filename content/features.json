@@ -2,28 +2,28 @@
   {
     "title": "Things to Do",
     "lines": ["Things", "to Do"],
-    "href": "/things-to-do",
+    "href": "/explore?category=hiking&view=map",
     "image": "/images/placeholders/kayak-lake.svg",
     "imageAlt": "Person in a red life vest kayaking on a calm lake below a forested hill"
   },
   {
     "title": "Where to Stay",
     "lines": ["Where", "to Stay"],
-    "href": "/eat-stay/lodging",
+    "href": "/explore?category=lodging&view=map",
     "image": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
     "imageAlt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
   },
   {
     "title": "Explore Landmarks",
     "lines": ["Explore", "Landmarks"],
-    "href": "/explore/landmarks",
+    "href": "/explore?category=scenic&view=map",
     "image": "/images/placeholders/summit-view.svg",
     "imageAlt": "View from a rocky mountain summit over forested ridges"
   },
   {
     "title": "Local Businesses",
     "lines": ["Local", "Businesses"],
-    "href": "/local-businesses",
+    "href": "/explore?category=shops&view=map",
     "image": "/images/placeholders/ajs-everything.svg",
     "imageAlt": "Illustration of a rustic general store with “AJ’s Everything” on its sign, warmly lit windows and flower boxes"
   }

@@ -24,7 +24,6 @@
   },
   {
     "id": "meadowbrook",
-    "featured": true,
     "name": "Meadowbrook",
     "category": "lodging",
     "address": "North end of Keewaydin Lake, Stoneham",
@@ -32,8 +31,15 @@
     "description": "Boutique lakeside chalet with four seasons of guided recreational opportunity in the beautiful mountains of western Maine. Miles of cross-country skiing, hiking, paddle boarding, and more.",
     "photo": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
     "photoAlt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows",
-    "detailsHref": "/eat-stay/lodging",
     "contact": true,
+    "video": {
+      "src": "media/video/ski-trail.mp4",
+      "poster": "media/video/ski-trail-poster.jpg",
+      "width": 540,
+      "height": 960,
+      "title": "Cross-country skiing",
+      "caption": "Freshly groomed cross-country ski trail through the woods."
+    },
     "photos": [
       {
         "src": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
@@ -196,6 +202,7 @@
   },
   {
     "id": "lodge-at-pleasant-point-stay",
+    "slug": "lodge-at-pleasant-point",
     "name": "The Lodge at Pleasant Point",
     "category": "lodging",
     "description": "A historic lakeside inn, formerly the Pleasant Point Inn, among tall pines on Kezar Lake in Lovell, about 20 minutes south. Rooms and suites in the lodge plus cottages by the water, with a beach, dock and canoes. Call ahead for availability.",
@@ -227,6 +234,7 @@
   },
   {
     "id": "waterford-inne-stay",
+    "slug": "waterford-inne",
     "name": "The Waterford Inne",
     "category": "lodging",
     "description": "An 1826 homestead turned farmhouse inn on seventeen acres in Waterford, southeast of Stoneham, close to lakes, swimming holes and hiking. Breakfast is included, with homemade sourdough, local eggs and seasonal produce, and the inn serves farm-to-table dinners too.",

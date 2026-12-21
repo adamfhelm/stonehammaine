@@ -53,6 +53,22 @@ export function getPage(path) {
   return pages[normalizePath(path)] || null;
 }
 
+// Businesses that get a page of their own, under their category's listing page:
+// /eat-stay/lodging/meadowbrook. Other categories are listed on their pages only.
+const DETAIL_BASES = { lodging: "/eat-stay/lodging" };
+
+/** The business's own page, or null if its category doesn't have them. Samples never do. */
+export function businessPath(item) {
+  const base = item && !item.placeholder && DETAIL_BASES[item.category];
+  return base ? `${base}/${item.slug || item.id}` : null;
+}
+
+/** The business whose own page is at this path, or null. */
+export function getBusiness(path) {
+  const p = normalizePath(path);
+  return businesses.find((b) => businessPath(b) === p) || null;
+}
+
 export function listingsFor({ source, categories }) {
   const list = sources[source] || [];
   return categories && categories.length ? list.filter((i) => categories.includes(i.category)) : list;
@@ -76,7 +92,8 @@ export function localBusinessJsonLd(item, siteUrl) {
     description: item.description,
     image: item.photos ? item.photos.map((p) => absoluteUrl(p.srcset[p.srcset.length - 1].src)) : absoluteUrl(item.photo),
     telephone: item.phone || undefined,
-    url: item.website || (item.detailsHref ? `${siteUrl}${item.detailsHref}#${item.id}` : undefined),
+    url: businessPath(item) ? siteUrl + businessPath(item) : item.website || undefined,
+    sameAs: businessPath(item) && item.website ? [item.website] : undefined,
     address: item.address,
     geo: item.coordinates
       ? { "@type": "GeoCoordinates", latitude: item.coordinates.lat, longitude: item.coordinates.lng }

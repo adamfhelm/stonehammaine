@@ -18,7 +18,13 @@ module.exports = {
           "Visitor guide to Stoneham, Maine: lakes, mountains and wilderness next to the White Mountain National Forest.",
       },
     ],
-    link: [{ rel: "icon", type: "image/x-icon", href: "/favicon.ico" }],
+    link: [
+      // A pine against a golden-hour sky over the foothills (static/favicon.svg and its PNG/ICO copies).
+      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+      { rel: "icon", href: "/favicon.ico", sizes: "48x48" }, // browsers without SVG icons
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
+      { rel: "manifest", href: "/site.webmanifest" },
+    ],
   },
 
   loading: { color: "#fff" },
@@ -46,6 +52,7 @@ module.exports = {
       // Visitor site: serif headings, sans-serif UI
       Merriweather: { wght: [400, 700, 900], ital: [400] },
       "Source+Sans+3": [400, 500, 600, 700],
+      "Cormorant+Garamond": { wght: [500, 600], ital: [400, 500] }, // home page headline
     },
     display: "swap",
   },

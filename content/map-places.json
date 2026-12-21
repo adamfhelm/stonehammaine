@@ -202,7 +202,7 @@
         "alt": "Pink sunset over snowy mountains and a frozen marsh"
       }
     ],
-    "href": "/eat-stay/lodging"
+    "href": "/eat-stay/lodging/meadowbrook"
   },
   {
     "id": "lodge-at-pleasant-point-stay",
@@ -315,7 +315,7 @@
         }
       }
     ],
-    "href": "/eat-stay/lodging"
+    "href": "/eat-stay/lodging/lodge-at-pleasant-point"
   },
   {
     "id": "waterford-inne-stay",
@@ -328,7 +328,7 @@
       "lng": -70.6945
     },
     "description": "An 1826 homestead turned farmhouse inn on seventeen acres in Waterford, southeast of Stoneham, close to lakes, swimming holes and hiking. Breakfast is included, with homemade sourdough, local eggs and seasonal produce, and the inn serves farm-to-table dinners too. Phone (207) 583-4037.",
-    "href": "/eat-stay/lodging",
+    "href": "/eat-stay/lodging/waterford-inne",
     "photo": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
     "photoAlt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden",
     "photos": [

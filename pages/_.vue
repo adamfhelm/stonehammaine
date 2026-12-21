@@ -81,12 +81,37 @@
           :aria-labelledby="'listings-' + gi"
         >
           <h2 :id="'listings-' + gi" class="section-block__title">{{ group.heading }}</h2>
-          <FeaturedListing v-for="item in group.featured" :key="item.id" :item="item" />
           <ul v-if="group.items.length" class="listing-grid">
             <li v-for="item in group.items" :key="item.id"><ListingCard :item="item" /></li>
           </ul>
-          <p v-else-if="!group.featured.length" class="empty">Nothing listed here yet.</p>
+          <p v-else class="empty">Nothing listed here yet.</p>
         </section>
+      </div>
+      <PhotoViewer :photo="photo" @close="photo = null" />
+    </template>
+
+    <!-- A business with a page of its own (utils/content.js businessPath): only that business. -->
+    <template v-else-if="business">
+      <header class="section-page__head section-page__head--detail">
+        <div class="section-page__wrap">
+          <nav aria-label="Breadcrumb" class="breadcrumb">
+            <ol>
+              <li><NuxtLink to="/">Home</NuxtLink></li>
+              <li v-for="crumb in breadcrumbs" :key="crumb.path">
+                <SiteIcon name="chevron-right" :size="14" />
+                <NuxtLink :to="crumb.path">{{ crumb.title }}</NuxtLink>
+              </li>
+              <li>
+                <SiteIcon name="chevron-right" :size="14" />
+                <span aria-current="page">{{ business.name }}</span>
+              </li>
+            </ol>
+          </nav>
+          <h1 id="business-title" class="section-page__title">{{ business.name }}</h1>
+        </div>
+      </header>
+      <div class="section-page__wrap">
+        <BusinessDetail :item="business" title-id="business-title" :back-to="breadcrumbs[breadcrumbs.length - 1]" @enlarge="photo = $event" />
       </div>
       <PhotoViewer :photo="photo" @close="photo = null" />
     </template>
@@ -110,21 +135,21 @@
 import SiteIcon from "~/components/site/SiteIcon.vue";
 import SiteLink from "~/components/site/SiteLink.vue";
 import ListingCard from "~/components/site/ListingCard.vue";
-import FeaturedListing from "~/components/site/FeaturedListing.vue";
+import BusinessDetail from "~/components/site/BusinessDetail.vue";
 import ExploreMap from "~/components/site/ExploreMap.vue";
 import EventCard from "~/components/site/EventCard.vue";
 import PhotoViewer from "~/components/site/PhotoViewer.vue";
-import { site, pages, navigation, events, contactHref, getPage, mediaUrl, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
+import { site, pages, navigation, events, contactHref, getPage, getBusiness, mediaUrl, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 
 const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
 
 export default {
   name: "SectionPage",
-  components: { SiteIcon, SiteLink, ListingCard, FeaturedListing, ExploreMap, EventCard, PhotoViewer },
+  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, EventCard, PhotoViewer },
   layout: "site",
   asyncData({ route, res }) {
-    if (process.server && res && !getPage(route.path)) res.statusCode = 404;
+    if (process.server && res && !getPage(route.path) && !getBusiness(route.path)) res.statusCode = 404;
     return {};
   },
   data() {
@@ -137,9 +162,14 @@ export default {
     page() {
       return getPage(this.path);
     },
+    // Only when there's no page at this path: a business's own page (/eat-stay/lodging/meadowbrook).
+    business() {
+      return this.page ? null : getBusiness(this.path);
+    },
     breadcrumbs() {
       const crumbs = [];
-      let p = this.path;
+      // A business's trail is its listing page's, then the business itself (added in the template).
+      let p = this.business ? this.path.replace(/\/[^/]+$/, "") : this.path;
       while (p && pages[p]) {
         crumbs.unshift({ path: p, title: pages[p].title });
         p = pages[p].parent;
@@ -155,14 +185,11 @@ export default {
     },
     listingGroups() {
       return (this.page.listings || []).map((l) => {
-        // A featured listing gets its full photo layout on its own page and a normal card elsewhere.
-        const isFeatured = (i) => i.featured && i.detailsHref === this.path;
         // hideSamples (pages.json) leaves out listings marked "Sample" on that page.
         const all = listingsFor(l).filter((i) => !(this.page.hideSamples && i.placeholder));
         return {
           heading: l.heading || SOURCE_HEADINGS[l.source] || "Listings",
-          featured: all.filter(isFeatured),
-          items: all.filter((i) => !isFeatured(i)),
+          items: all,
         };
       });
     },
@@ -184,11 +211,18 @@ export default {
     },
   },
   head() {
+    if (this.business) {
+      const b = this.business;
+      const lead = b.photos && b.photos.length ? b.photos[0].srcset[b.photos[0].srcset.length - 1].src : b.photo;
+      const head = seoHead({ title: b.name, description: b.description, path: this.path, image: lead });
+      head.script = [{ hid: "ld-page", type: "application/ld+json", json: [localBusinessJsonLd(b, site.url)] }];
+      return head;
+    }
     if (!this.page) return { title: `Page not found | ${site.name}`, meta: [{ hid: "robots", name: "robots", content: "noindex" }] };
     const head = seoHead({ title: this.page.title, description: this.page.intro, path: this.path });
     const ld = [
       ...this.listingGroups
-        .flatMap((g) => [...g.featured, ...g.items])
+        .flatMap((g) => g.items)
         .filter((i) => !i.placeholder && ["shop", "dining", "lodging", "outfitter"].includes(i.category))
         .map((i) => localBusinessJsonLd(i, site.url)),
       ...(this.page.events ? this.eventList.filter((e) => !e.placeholder).map((e) => eventJsonLd(e, site.url)) : []),
@@ -239,6 +273,9 @@ export default {
   margin: 0;
   font: italic 400 clamp(1.05rem, 1.5vw, 1.25rem) / 1.55 var(--font-serif);
   color: var(--ink-soft);
+}
+.section-page__head--detail {
+  padding-bottom: 24px;
 }
 .section-page__head--compact {
   padding: 22px 0 18px;
@@ -308,6 +345,13 @@ export default {
   list-style: none;
   margin: 0;
   padding: 0;
+}
+/* Cards in a row are the same height, with "View details" lined up along the bottom. */
+.listing-grid > li {
+  display: flex;
+}
+.listing-grid > li > .listing {
+  flex: 1;
 }
 .event-list {
   display: grid;

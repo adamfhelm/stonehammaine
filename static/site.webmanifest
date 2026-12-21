@@ -1,0 +1,13 @@
+{
+  "name": "Stoneham, Maine",
+  "short_name": "Stoneham",
+  "description": "Bespoke escapes to the western Maine foothills.",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#2f5233",
+  "background_color": "#f7f4ec",
+  "display": "browser",
+  "start_url": "/"
+}

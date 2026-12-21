@@ -1,14 +1,21 @@
 <template>
-  <article :id="item.id" class="listing">
+  <!-- A business with its own page: the whole card opens it (the name is the link; its ::after covers
+       the card), and its contact details live on that page. Others list their details here. -->
+  <article :id="item.id" class="listing" :class="{ 'listing--linked': detailPath }">
     <img v-if="item.photo" class="listing__image" :src="mediaUrl(item.photo)" :alt="item.photoAlt" width="800" height="800" loading="lazy" decoding="async" />
     <div class="listing__body">
       <p class="listing__category">{{ categoryLabel }}</p>
       <h3 class="listing__name">
-        {{ item.name }}
+        <NuxtLink v-if="detailPath" :to="detailPath" class="listing__link">{{ item.name }}</NuxtLink>
+        <template v-else>{{ item.name }}</template>
         <SampleTag v-if="item.placeholder" />
       </h3>
       <p class="listing__text">{{ item.description }}</p>
-      <ul class="listing__details">
+      <p v-if="detailPath" class="listing__more" aria-hidden="true">
+        View details
+        <SiteIcon name="arrow-right" :size="18" :stroke-width="2.25" />
+      </p>
+      <ul v-else class="listing__details">
         <li v-if="item.address">
           <SiteIcon name="map-pin" :size="18" />
           <NuxtLink v-if="mapLink" :to="mapLink">
@@ -19,10 +26,6 @@
         <li v-if="item.phone">
           <SiteIcon name="phone" :size="18" />
           <a :href="'tel:' + item.phone.replace(/[^\d+]/g, '')">{{ item.phone }}</a>
-        </li>
-        <li v-if="item.detailsHref">
-          <SiteIcon name="camera" :size="18" />
-          <NuxtLink :to="item.detailsHref + '#' + item.id">Photos and details<span class="visually-hidden"> for {{ item.name }}</span></NuxtLink>
         </li>
         <li v-if="item.contact">
           <SiteIcon name="mail" :size="18" />
@@ -46,7 +49,7 @@
 <script>
 import SiteIcon from "./SiteIcon.vue";
 import SampleTag from "./SampleTag.vue";
-import { CATEGORY_LABELS, contactHref, mediaUrl } from "~/utils/content";
+import { CATEGORY_LABELS, businessPath, contactHref, mediaUrl } from "~/utils/content";
 import { exploreHref } from "~/utils/explore-links";
 
 export default {
@@ -57,6 +60,10 @@ export default {
     // The listing's pin on the Explore map, if it has one.
     mapLink() {
       return exploreHref(this.item);
+    },
+    // Its own page (lodging), if it has one.
+    detailPath() {
+      return businessPath(this.item);
     },
     categoryLabel() {
       return CATEGORY_LABELS[this.item.category] || this.item.category;
@@ -131,5 +138,76 @@ export default {
 }
 .listing__details a {
   color: var(--green);
+}
+/* Cards that open a page of their own. */
+.listing--linked {
+  position: relative;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.listing--linked:hover {
+  box-shadow: 0 12px 30px rgba(20, 28, 22, 0.12);
+  transform: translateY(-2px);
+}
+.listing--linked:focus-within {
+  outline: 3px solid var(--gold, #b7791f);
+  outline-offset: 2px;
+}
+.listing__link {
+  color: inherit;
+  text-decoration: none;
+}
+.listing__link:focus {
+  outline: none;
+}
+.listing__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.listing--linked .listing__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+.listing--linked .listing__text {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.listing__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: auto 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font: 600 16px/1.4 var(--font-sans);
+  color: var(--green);
+}
+.listing--linked:hover .listing__more .site-icon {
+  transform: translateX(3px);
+}
+.listing__more .site-icon {
+  transition: transform 0.2s ease;
+}
+.listing--linked .listing__credit {
+  position: relative;
+  z-index: 2;
+  margin: 0 0 12px;
+}
+/* Keep "View details" along the bottom even when a card has a photo credit. */
+.listing--linked .listing__more {
+  order: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .listing--linked,
+  .listing__more .site-icon {
+    transition: none;
+  }
+  .listing--linked:hover {
+    transform: none;
+  }
 }
 </style>

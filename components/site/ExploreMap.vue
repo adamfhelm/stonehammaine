@@ -203,8 +203,9 @@ export default {
     if (id && this.visible.some((p) => p.id === id)) this.selectedId = id;
   },
   mounted() {
-    // Wait for the router's scroll-to-top after a page change, then bring the map into view.
-    if (this.selectedId) {
+    // Arriving from a listing (?place=) or a home page card (?view=map): wait for the router's
+    // scroll-to-top after the page change, then bring the map into view.
+    if (this.selectedId || this.$route.query.view === "map") {
       this.scrollTimer = setTimeout(() => {
         this.bringMapIntoView();
         // The card grows as its photo loads: fit it inside the map again once it has.
@@ -265,6 +266,7 @@ export default {
       if (this.active) url.searchParams.set("category", this.active);
       else url.searchParams.delete("category");
       url.searchParams.delete("place");
+      url.searchParams.delete("view");
       window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
     },
     labelFor(id) {
