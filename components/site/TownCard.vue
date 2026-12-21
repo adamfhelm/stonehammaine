@@ -24,6 +24,9 @@
       <p class="town-card__drive">
         <SiteIcon name="clock" :size="16" />
         {{ capitalize(town.drive) }} from Stoneham
+        <a class="town-card__go" :href="townDirections" target="_blank" rel="noopener">
+          Get directions<span class="visually-hidden"> to {{ town.name }} (opens {{ apple ? "Apple" : "Google" }} Maps)</span>
+        </a>
       </p>
       <p class="town-card__text">{{ guide.description }}</p>
 
@@ -52,8 +55,8 @@
               <template v-else>{{ item.name }}</template>
             </p>
             <p class="town-card__item-text">{{ item.description }}</p>
-            <a v-if="item.address" class="town-card__directions" :href="directions(item.address)" target="_blank" rel="noopener">
-              {{ item.address }}<span class="visually-hidden"> (map, opens in a new tab)</span>
+            <a v-if="item.address" class="town-card__directions" :href="directions(item)" target="_blank" rel="noopener">
+              {{ item.address }}<span class="visually-hidden"> (directions, opens {{ apple ? "Apple" : "Google" }} Maps)</span>
             </a>
           </div>
         </li>
@@ -77,6 +80,7 @@
 // Card for a nearby town's map pin: photo, drive time, description and a "Don't miss" list.
 // Content lives in content/towns.json under the town's `guide`. Photos from Wikimedia Commons
 // need their credit (author, license, source link) shown, which `credit` on each photo provides.
+import { directionsUrl, prefersAppleMaps } from "~/utils/directions";
 import SiteIcon from "./SiteIcon.vue";
 import { mediaUrl } from "~/utils/content";
 
@@ -84,9 +88,19 @@ export default {
   name: "TownCard",
   components: { SiteIcon },
   props: { town: { type: Object, required: true } },
+  data() {
+    return { apple: false };
+  },
+  mounted() {
+    this.apple = prefersAppleMaps();
+  },
   computed: {
     guide() {
       return this.town.guide;
+    },
+    // To the town itself: "Bethel, ME" finds the town center.
+    townDirections() {
+      return directionsUrl({ name: this.town.name, address: "ME" }, this.apple);
     },
     credits() {
       const town = this.guide.credit ? [{ ...this.guide.credit, subject: this.town.name }] : [];
@@ -108,7 +122,9 @@ export default {
       });
     },
     capitalize: (s) => s.charAt(0).toUpperCase() + s.slice(1),
-    directions: (address) => `https://www.openstreetmap.org/search?query=${encodeURIComponent(address)}`,
+    directions(item) {
+      return directionsUrl(item, this.apple);
+    },
   },
 };
 </script>
@@ -176,11 +192,18 @@ export default {
 }
 .town-card .town-card__drive {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 6px;
   margin: 0 0 8px;
   font: 600 14px/1.4 var(--font-sans);
   color: var(--ink);
+}
+.town-card .town-card__go {
+  margin-left: auto;
+  font-weight: 600;
+  color: var(--green);
+  white-space: nowrap;
 }
 .town-card .town-card__drive .site-icon {
   color: var(--green);
