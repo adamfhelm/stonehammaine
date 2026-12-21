@@ -1,30 +1,30 @@
 [
   {
-    "title": "Things to Do",
-    "lines": ["Things", "to Do"],
-    "href": "/explore?category=hiking&view=map",
-    "image": "/images/placeholders/kayak-lake.svg",
-    "imageAlt": "Person in a red life vest kayaking on a calm lake below a forested hill"
+    "title": "Activate",
+    "lines": ["Activate"],
+    "href": "/things-to-do",
+    "image": "media/pictures/lakes/keewaydin-kayak-bow-900.jpg",
+    "imageAlt": "The bow of a yellow kayak gliding over glassy water as evening mist drifts along the wooded shore of Keewaydin Lake"
   },
   {
-    "title": "Where to Stay",
-    "lines": ["Where", "to Stay"],
-    "href": "/explore?category=lodging&view=map",
+    "title": "Rest and Unwind",
+    "lines": ["Rest and", "Unwind"],
+    "href": "/eat-stay/lodging",
     "image": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
     "imageAlt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
   },
   {
-    "title": "Explore Landmarks",
-    "lines": ["Explore", "Landmarks"],
-    "href": "/explore?category=scenic&view=map",
-    "image": "/images/placeholders/summit-view.svg",
-    "imageAlt": "View from a rocky mountain summit over forested ridges"
+    "title": "Explore & Engage",
+    "lines": ["Explore &", "Engage"],
+    "href": "/explore/landmarks",
+    "image": "media/pictures/stories/basin-pond-foliage-card-900.jpg",
+    "imageAlt": "Basin Pond in peak foliage: red, orange and gold hillsides and granite cliffs reflected in the water under a blue sky"
   },
   {
     "title": "Local Businesses",
     "lines": ["Local", "Businesses"],
-    "href": "/explore?category=shops&view=map",
-    "image": "/images/placeholders/ajs-everything.svg",
-    "imageAlt": "Illustration of a rustic general store with “AJ’s Everything” on its sign, warmly lit windows and flower boxes"
+    "href": "/local-businesses",
+    "image": "media/pictures/shops/harvest-gold/garden-dog-sculpture-card-900.jpg",
+    "imageAlt": "A rust-colored steel dog sculpture on the lawn at Harvest Gold Gallery in Center Lovell, with Kezar Lake and the White Mountains beyond"
   }
 ]
