@@ -82,9 +82,12 @@ export default {
   position: absolute;
   left: 24px;
   right: 72px;
-  bottom: 22px;
-  font: 700 clamp(1.45rem, 2.2vw, 1.95rem) / 1.12 var(--font-serif);
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  bottom: 24px;
+  /* Upscale: the display serif in widely spaced capitals, like the hero's eyebrow. */
+  font: 600 clamp(1.3rem, 1.85vw, 1.7rem) / 1.15 var(--font-display);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 .feature-card__title span {
   display: block;

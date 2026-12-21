@@ -4,7 +4,7 @@
     "href": "/explore",
     "children": [
       { "label": "Start exploring", "href": "/explore?category=scenic" },
-      { "label": "Landmarks", "href": "/explore/landmarks" },
+      { "label": "Places to See", "href": "/explore/landmarks" },
       { "label": "Scenic Spots", "href": "/explore/scenic-spots" },
       { "label": "Getting Here", "href": "/explore/getting-here" }
     ]

@@ -6,19 +6,65 @@
   "ogImage": "/images/og-image.png",
   "mediaBaseUrl": "https://stonehammaine-images.us-iad-18.linodeobjects.com",
   "hero": {
-    "titleLines": ["Discover", "Stoneham, Maine"],
+    "eyebrow": "Stoneham, Maine",
+    "title": "Be alive in the western Maine foothills",
     "subtitle": "Secluded lakes, mountain trails and starlit skies, just three hours from Boston. Your bespoke Maine\u00a0escape.",
-    "image": "media/pictures/cover-lake-boathouse-2400.jpg",
-    "imageSrcset": [
-      { "src": "media/pictures/cover-lake-boathouse-1200.jpg", "width": 1200 },
-      { "src": "media/pictures/cover-lake-boathouse-1800.jpg", "width": 1800 },
-      { "src": "media/pictures/cover-lake-boathouse-2400.jpg", "width": 2400 }
-    ],
-    "imageWidth": 2400,
-    "imageHeight": 1800,
-    "imageAlt": "Calm lake reflecting forested hills under a clear blue sky, with a small boathouse among the trees on the shore",
-    "primaryCta": { "label": "Start exploring", "href": "/explore?category=scenic" },
-    "videoCta": "Watch the Video"
+    "interval": 3500,
+    "fade": 700,
+    "slides": [
+      {
+        "image": "media/pictures/cover-lake-boathouse-2400.jpg",
+        "srcset": [
+          { "src": "media/pictures/cover-lake-boathouse-1200.jpg", "width": 1200 },
+          { "src": "media/pictures/cover-lake-boathouse-1800.jpg", "width": 1800 },
+          { "src": "media/pictures/cover-lake-boathouse-2400.jpg", "width": 2400 }
+        ],
+        "width": 2400,
+        "height": 1800,
+        "position": "50% 42%",
+        "mobilePosition": "78% 50%",
+        "alt": "Calm lake reflecting forested hills under a clear blue sky, with a small boathouse among the trees on the shore"
+      },
+      {
+        "image": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg",
+        "srcset": [
+          { "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-900.jpg", "width": 900 },
+          { "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg", "width": 1600 }
+        ],
+        "width": 1600,
+        "height": 900,
+        "position": "50% 55%",
+        "mobilePosition": "62% 50%",
+        "caption": "Virginia Lake, Stoneham",
+        "alt": "Virginia Lake on a still autumn evening, reflecting low mountains in fall color"
+      },
+      {
+        "image": "media/pictures/stories/rattlesnake-pool-falls-1600.jpg",
+        "srcset": [
+          { "src": "media/pictures/stories/rattlesnake-pool-falls-640.jpg", "width": 480 },
+          { "src": "media/pictures/stories/rattlesnake-pool-falls-1600.jpg", "width": 1200 }
+        ],
+        "width": 1200,
+        "height": 1600,
+        "position": "50% 48%",
+        "mobilePosition": "55% 45%",
+        "caption": "Rattlesnake Pool, Stoneham",
+        "alt": "Rattlesnake Pool: clear emerald-green water below a small waterfall, between smooth granite ledges and tall trees"
+      },
+      {
+        "image": "media/pictures/stories/eastman-hill-autumn-1600.jpg",
+        "srcset": [
+          { "src": "media/pictures/stories/eastman-hill-autumn-640.jpg", "width": 640 },
+          { "src": "media/pictures/stories/eastman-hill-autumn-1600.jpg", "width": 1600 }
+        ],
+        "width": 1600,
+        "height": 1200,
+        "position": "50% 62%",
+        "mobilePosition": "70% 55%",
+        "caption": "Eastman Hill, Lovell",
+        "alt": "Late-autumn view from Eastman Hill in Lovell: a big maple, an old stone wall and an open field, with morning fog in the valley and the White Mountains on the horizon"
+      }
+    ]
   },
   "videoUrl": "media/video/welcome.mp4",
   "videoPoster": "media/video/welcome-poster.jpg",

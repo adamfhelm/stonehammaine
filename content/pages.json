@@ -1,6 +1,7 @@
 {
   "/explore": {
     "title": "Adventure awaits in Stoneham and the majestic Western Maine Foothills",
+    "shortTitle": "Explore",
     "complete": true,
     "intro": "Mountains, lakes and quiet back roads at the edge of the White Mountain National Forest, about 30 minutes from Bethel, Fryeburg, Norway and Bridgton. Pick a category to see places on the map.",
     "map": {
@@ -12,13 +13,15 @@
     "children": ["/explore/landmarks", "/explore/scenic-spots", "/explore/getting-here"]
   },
   "/explore/landmarks": {
-    "title": "Landmarks",
+    "focus": { "categories": ["hiking", "lakes", "scenic"], "toggle": true },
+    "title": "Places to See",
     "parent": "/explore",
     "complete": true,
     "intro": "Summits, trails, lakes and viewpoints in and around Stoneham.",
-    "listings": [{ "source": "landmarks" }]
+    "listings": [{ "source": "landmarks", "heading": "Summits, trails, lakes and viewpoints" }]
   },
   "/explore/scenic-spots": {
+    "focus": { "categories": ["scenic"] },
     "title": "Scenic Spots",
     "parent": "/explore",
     "complete": true,
@@ -31,11 +34,13 @@
     "intro": "Directions, road conditions and seasonal travel tips will go here."
   },
   "/things-to-do": {
+    "focus": { "categories": ["hiking", "lakes", "winter", "events"] },
     "title": "Things to Do",
     "intro": "Hike, paddle, fish, snowshoe, and explore the nearby White Mountain National Forest in every season.",
     "children": ["/things-to-do/hiking-trails", "/things-to-do/lakes-paddling", "/things-to-do/winter", "/events"]
   },
   "/things-to-do/hiking-trails": {
+    "focus": { "categories": ["hiking"] },
     "title": "Hiking & Trails",
     "parent": "/things-to-do",
     "complete": true,
@@ -44,6 +49,7 @@
     "listings": [{ "source": "landmarks", "categories": ["trail", "summit"] }]
   },
   "/things-to-do/lakes-paddling": {
+    "focus": { "categories": ["lakes"] },
     "title": "Lakes & Paddling",
     "parent": "/things-to-do",
     "intro": "Quiet lakes for canoeing, kayaking, swimming and fishing.",
@@ -51,6 +57,7 @@
     "listings": [{ "source": "landmarks", "categories": ["lake"], "heading": "Lakes" }]
   },
   "/things-to-do/winter": {
+    "focus": { "categories": ["winter"] },
     "title": "Winter Activities",
     "parent": "/things-to-do",
     "intro": "Snowshoeing, cross-country skiing, ice fishing and snowmobiling.",
@@ -126,6 +133,7 @@
     "children": ["/eat-stay/dining", "/eat-stay/lodging"]
   },
   "/eat-stay/dining": {
+    "focus": { "categories": ["dining"] },
     "title": "Dining",
     "parent": "/eat-stay",
     "complete": true,
@@ -133,6 +141,7 @@
     "listings": [{ "source": "businesses", "categories": ["dining"] }]
   },
   "/eat-stay/lodging": {
+    "focus": { "categories": ["lodging"] },
     "title": "Lodging",
     "parent": "/eat-stay",
     "intro": "Stay by the lake, with the mountains of western Maine outside the door.",
@@ -140,12 +149,14 @@
     "listings": [{ "source": "businesses", "categories": ["lodging"], "heading": "Where to stay" }]
   },
   "/local-businesses": {
+    "focus": { "categories": ["lodging", "dining", "shops"] },
     "title": "Local Businesses",
     "intro": "Shops, restaurants, lodging and services run by local people.",
     "children": ["/local-businesses/shops", "/eat-stay/dining", "/eat-stay/lodging"],
-    "listings": [{ "source": "businesses" }]
+    "listings": [{ "source": "businesses", "heading": "Shops, dining and lodging" }]
   },
   "/local-businesses/shops": {
+    "focus": { "categories": ["shops"] },
     "title": "Local Shops",
     "parent": "/local-businesses",
     "intro": "General stores, galleries and makers.",

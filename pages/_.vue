@@ -31,7 +31,8 @@
           </a>
         </p>
 
-        <section v-if="children.length" class="section-block" aria-labelledby="explore-more">
+        <!-- A topic page (page.focus) with its own listings leaves these out: they only repeat them. -->
+        <section v-if="children.length && !(page.focus && listingGroups.length)" class="section-block" aria-labelledby="explore-more">
           <h2 id="explore-more" class="section-block__title">In this section</h2>
           <ul class="child-links">
             <li v-for="child in children" :key="child.path">
@@ -74,19 +75,78 @@
           <p v-else class="empty">No upcoming events are listed yet.</p>
         </section>
 
+        <!-- Cards / map switch (page.focus.toggle): two toggle buttons, the choice kept in ?view=map.
+             The cards stay in the page while the map shows, so search engines still see them. -->
+        <div v-if="toggleable" class="view-bar">
+          <p class="view-bar__count">
+            <template v-if="view === 'map'">{{ mapCount }} {{ mapCount === 1 ? "place" : "places" }} on the map</template>
+            <template v-else>{{ cardCount }} {{ cardCount === 1 ? "place" : "places" }}</template>
+          </p>
+          <div class="view-switch" role="group" aria-label="View as">
+            <button type="button" class="view-switch__btn" :aria-pressed="String(view === 'cards')" @click="setView('cards')">
+              <SiteIcon name="layout-grid" :size="18" :stroke-width="2" />
+              Cards
+            </button>
+            <button type="button" class="view-switch__btn" :aria-pressed="String(view === 'map')" @click="setView('map')">
+              <SiteIcon name="map" :size="18" :stroke-width="2" />
+              Map
+            </button>
+          </div>
+          <p class="visually-hidden" aria-live="polite">{{ viewAnnouncement }}</p>
+        </div>
+
         <section
           v-for="(group, gi) in listingGroups"
+          v-show="!toggleable || view === 'cards'"
           :key="gi"
           class="section-block"
           :aria-labelledby="'listings-' + gi"
         >
           <h2 :id="'listings-' + gi" class="section-block__title">{{ group.heading }}</h2>
-          <FeaturedListing v-for="item in group.featured" :key="item.id" :item="item" />
           <ul v-if="group.items.length" class="listing-grid">
             <li v-for="item in group.items" :key="item.id"><ListingCard :item="item" /></li>
           </ul>
-          <p v-else-if="!group.featured.length" class="empty">Nothing listed here yet.</p>
+          <p v-else class="empty">Nothing listed here yet.</p>
         </section>
+
+        <!-- Topic pages: the businesses and places come first, then a map of only this topic's pins. -->
+        <section
+          v-if="page.focus && (!toggleable || view === 'map')"
+          class="section-block"
+          :class="{ 'section-block--map-view': toggleable }"
+          aria-labelledby="focus-map-heading"
+        >
+          <h2 id="focus-map-heading" class="section-block__title" :class="{ 'visually-hidden': toggleable }">
+            {{ page.focus.heading || "On the map" }}
+          </h2>
+          <FocusMap :categories="page.focus.categories" :label="`Topographic map: ${page.title}`" />
+        </section>
+      </div>
+      <PhotoViewer :photo="photo" @close="photo = null" />
+    </template>
+
+    <!-- A business with a page of its own (utils/content.js businessPath): only that business. -->
+    <template v-else-if="business">
+      <header class="section-page__head section-page__head--detail">
+        <div class="section-page__wrap">
+          <nav aria-label="Breadcrumb" class="breadcrumb">
+            <ol>
+              <li><NuxtLink to="/">Home</NuxtLink></li>
+              <li v-for="crumb in breadcrumbs" :key="crumb.path">
+                <SiteIcon name="chevron-right" :size="14" />
+                <NuxtLink :to="crumb.path">{{ crumb.title }}</NuxtLink>
+              </li>
+              <li>
+                <SiteIcon name="chevron-right" :size="14" />
+                <span aria-current="page">{{ business.name }}</span>
+              </li>
+            </ol>
+          </nav>
+          <h1 id="business-title" class="section-page__title">{{ business.name }}</h1>
+        </div>
+      </header>
+      <div class="section-page__wrap">
+        <BusinessDetail :item="business" title-id="business-title" :back-to="breadcrumbs[breadcrumbs.length - 1]" @enlarge="photo = $event" />
       </div>
       <PhotoViewer :photo="photo" @close="photo = null" />
     </template>
@@ -110,25 +170,34 @@
 import SiteIcon from "~/components/site/SiteIcon.vue";
 import SiteLink from "~/components/site/SiteLink.vue";
 import ListingCard from "~/components/site/ListingCard.vue";
-import FeaturedListing from "~/components/site/FeaturedListing.vue";
+import BusinessDetail from "~/components/site/BusinessDetail.vue";
 import ExploreMap from "~/components/site/ExploreMap.vue";
+import FocusMap from "~/components/site/FocusMap.vue";
 import EventCard from "~/components/site/EventCard.vue";
 import PhotoViewer from "~/components/site/PhotoViewer.vue";
-import { site, pages, navigation, events, contactHref, getPage, mediaUrl, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
+import { site, pages, navigation, events, contactHref, getPage, getBusiness, mediaUrl, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
+import { placesFor } from "~/utils/map-places";
 
 const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
 
 export default {
   name: "SectionPage",
-  components: { SiteIcon, SiteLink, ListingCard, FeaturedListing, ExploreMap, EventCard, PhotoViewer },
+  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, FocusMap, EventCard, PhotoViewer },
   layout: "site",
   asyncData({ route, res }) {
-    if (process.server && res && !getPage(route.path)) res.statusCode = 404;
+    if (process.server && res && !getPage(route.path) && !getBusiness(route.path)) res.statusCode = 404;
     return {};
   },
   data() {
-    return { photo: null };
+    return { photo: null, view: this.$route.query.view === "map" ? "map" : "cards", viewAnnouncement: "" };
+  },
+  watch: {
+    // Another page, or a link with ?view= while here: take the view from the address.
+    $route(to) {
+      this.view = to.query.view === "map" ? "map" : "cards";
+      this.viewAnnouncement = "";
+    },
   },
   computed: {
     path() {
@@ -137,11 +206,17 @@ export default {
     page() {
       return getPage(this.path);
     },
+    // Only when there's no page at this path: a business's own page (/eat-stay/lodging/meadowbrook).
+    business() {
+      return this.page ? null : getBusiness(this.path);
+    },
     breadcrumbs() {
       const crumbs = [];
-      let p = this.path;
+      // A business's trail is its listing page's, then the business itself (added in the template).
+      let p = this.business ? this.path.replace(/\/[^/]+$/, "") : this.path;
       while (p && pages[p]) {
-        crumbs.unshift({ path: p, title: pages[p].title });
+        // shortTitle (pages.json): a page whose heading is a long headline gets a short name here.
+        crumbs.unshift({ path: p, title: pages[p].shortTitle || pages[p].title });
         p = pages[p].parent;
       }
       return crumbs;
@@ -153,16 +228,22 @@ export default {
       const list = upcomingEvents(events, this.page.events || {});
       return this.page.hideSamples ? list.filter((e) => !e.placeholder) : list;
     },
+    toggleable() {
+      return !!(this.page && this.page.focus && this.page.focus.toggle);
+    },
+    cardCount() {
+      return this.listingGroups.reduce((n, g) => n + g.items.length, 0);
+    },
+    mapCount() {
+      return this.toggleable ? placesFor(this.page.focus.categories).length : 0;
+    },
     listingGroups() {
       return (this.page.listings || []).map((l) => {
-        // A featured listing gets its full photo layout on its own page and a normal card elsewhere.
-        const isFeatured = (i) => i.featured && i.detailsHref === this.path;
         // hideSamples (pages.json) leaves out listings marked "Sample" on that page.
         const all = listingsFor(l).filter((i) => !(this.page.hideSamples && i.placeholder));
         return {
           heading: l.heading || SOURCE_HEADINGS[l.source] || "Listings",
-          featured: all.filter(isFeatured),
-          items: all.filter((i) => !isFeatured(i)),
+          items: all,
         };
       });
     },
@@ -171,6 +252,17 @@ export default {
     },
   },
   methods: {
+    // Switch between the cards and the map, keeping the choice in the address so it can be shared
+    // and survives a reload. history.replaceState, not the router, which would scroll to the top.
+    setView(view) {
+      if (view === this.view) return;
+      this.view = view;
+      this.viewAnnouncement = view === "map" ? "Showing the map." : "Showing the cards.";
+      const url = new URL(window.location.href);
+      if (view === "map") url.searchParams.set("view", "map");
+      else url.searchParams.delete("view");
+      window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+    },
     contactHref,
     mediaUrl,
     // Open an activity's photos large, starting at photo i.
@@ -184,11 +276,18 @@ export default {
     },
   },
   head() {
+    if (this.business) {
+      const b = this.business;
+      const lead = b.photos && b.photos.length ? b.photos[0].srcset[b.photos[0].srcset.length - 1].src : b.photo;
+      const head = seoHead({ title: b.name, description: b.description, path: this.path, image: lead });
+      head.script = [{ hid: "ld-page", type: "application/ld+json", json: [localBusinessJsonLd(b, site.url)] }];
+      return head;
+    }
     if (!this.page) return { title: `Page not found | ${site.name}`, meta: [{ hid: "robots", name: "robots", content: "noindex" }] };
     const head = seoHead({ title: this.page.title, description: this.page.intro, path: this.path });
     const ld = [
       ...this.listingGroups
-        .flatMap((g) => [...g.featured, ...g.items])
+        .flatMap((g) => g.items)
         .filter((i) => !i.placeholder && ["shop", "dining", "lodging", "outfitter"].includes(i.category))
         .map((i) => localBusinessJsonLd(i, site.url)),
       ...(this.page.events ? this.eventList.filter((e) => !e.placeholder).map((e) => eventJsonLd(e, site.url)) : []),
@@ -240,6 +339,9 @@ export default {
   font: italic 400 clamp(1.05rem, 1.5vw, 1.25rem) / 1.55 var(--font-serif);
   color: var(--ink-soft);
 }
+.section-page__head--detail {
+  padding-bottom: 24px;
+}
 .section-page__head--compact {
   padding: 22px 0 18px;
 }
@@ -257,6 +359,70 @@ export default {
 }
 .section-block {
   margin-bottom: 44px;
+}
+/* ---- cards / map view switch ---- */
+.view-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-bottom: 22px;
+}
+.view-bar__count {
+  margin: 0;
+  color: var(--ink-soft);
+  font: 600 16px/1.3 var(--font-sans);
+}
+.view-switch {
+  display: inline-flex;
+  padding: 4px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: #fff;
+}
+.view-switch__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px; /* comfortable touch target */
+  padding: 0 20px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--green);
+  font: 600 16px/1 var(--font-sans);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.view-switch__btn:hover {
+  background: var(--green-tint);
+}
+.view-switch__btn[aria-pressed="true"] {
+  background: var(--green);
+  color: #fff;
+}
+.view-switch__btn:focus-visible {
+  outline: 3px solid var(--gold, #e0a526);
+  outline-offset: 2px;
+}
+@media (max-width: 600px) {
+  .view-switch {
+    flex: 1 1 100%;
+  }
+  .view-switch__btn {
+    flex: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .view-switch__btn {
+    transition: none;
+  }
+}
+/* The map view gets the room the cards had. */
+.section-block--map-view .focus-map .landmark-map__canvas {
+  height: clamp(440px, 72vh, 720px);
 }
 .section-block__title {
   margin: 0 0 18px;
@@ -308,6 +474,13 @@ export default {
   list-style: none;
   margin: 0;
   padding: 0;
+}
+/* Cards in a row are the same height, with "View details" lined up along the bottom. */
+.listing-grid > li {
+  display: flex;
+}
+.listing-grid > li > .listing {
+  flex: 1;
 }
 .event-list {
   display: grid;

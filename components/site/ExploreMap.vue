@@ -102,8 +102,7 @@
 
 <script>
 // Explore page: intro with town links, category filters, topographic map and the list of places shown.
-// Pins come from content/map-places.json; event pins (with eventId) take their date from
-// content/events.json and disappear once the event is over. Towns come from the page's map.towns.
+// The pins for a category come from utils/map-places.js. Towns come from content/towns.json.
 import SiteIcon from "./SiteIcon.vue";
 import SampleTag from "./SampleTag.vue";
 import LandmarkMap from "./LandmarkMap.vue";
@@ -112,10 +111,7 @@ import TownCard from "./TownCard.vue";
 import PhotoViewer from "./PhotoViewer.vue";
 import towns from "~/content/towns.json";
 import categories from "~/content/categories.json";
-import places from "~/content/map-places.json";
-import stories from "~/content/photo-stories.json";
-import { events } from "~/utils/content";
-import { upcomingEvents } from "~/utils/events";
+import { placesFor } from "~/utils/map-places";
 
 const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
@@ -146,28 +142,8 @@ export default {
         .filter(Boolean)
         .map((text) => ({ text, town: towns.find((t) => t.name === text) }));
     },
-    allPlaces() {
-      const upcoming = new Map(upcomingEvents(events).map((e) => [e.id, e]));
-      return places
-        .map((p) => (p.eventId ? { ...p, event: upcoming.get(p.eventId) } : p))
-        .filter((p) => !p.eventId || p.event);
-    },
     visible() {
-      if (!this.active) return [];
-      // Photo stories (content/photo-stories.json): a spot shows under a button when any of its
-      // photos is tagged with that category, and its card swipes through just those photos.
-      const storyPins = stories
-        .map((s) => ({ s, photos: s.photos.filter((ph) => ph.categories.includes(this.active)) }))
-        .filter(({ photos }) => photos.length)
-        .map(({ s, photos }) => ({
-          id: `story:${s.id}`,
-          category: this.active,
-          name: s.title,
-          description: s.story || "Story coming soon.",
-          coordinates: s.coordinates,
-          photos,
-        }));
-      return [...storyPins, ...this.allPlaces.filter((p) => p.category === this.active)];
+      return placesFor([this.active]);
     },
     selected() {
       return this.visible.find((p) => p.id === this.selectedId) || null;
@@ -203,7 +179,8 @@ export default {
     if (id && this.visible.some((p) => p.id === id)) this.selectedId = id;
   },
   mounted() {
-    // Wait for the router's scroll-to-top after a page change, then bring the map into view.
+    // Arriving from a listing: wait for the router's scroll-to-top after the page change, then
+    // bring the map into view.
     if (this.selectedId) {
       this.scrollTimer = setTimeout(() => {
         this.bringMapIntoView();

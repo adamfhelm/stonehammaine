@@ -12,6 +12,32 @@
         <a :href="osmLink" target="_blank" rel="noopener">Open the area on OpenStreetMap<span class="visually-hidden"> (opens in a new tab)</span></a>.
       </p>
     </div>
+    <!-- Hover preview for a pin (mouse and trackpad only): moved into the map container on mount.
+         Keyboard and screen-reader users open the full card from the pin itself, so it's hidden from them. -->
+    <div>
+    <div ref="previewHost" class="map-preview-host" aria-hidden="true">
+      <transition name="map-preview-pop">
+        <button
+          v-if="preview"
+          :key="preview.id"
+          type="button"
+          tabindex="-1"
+          class="map-preview"
+          :class="{ 'map-preview--below': preview.below }"
+          :style="{ left: preview.x + 'px', top: preview.y + 'px' }"
+          @mouseenter="cancelHide"
+          @mouseleave="hidePreviewSoon"
+          @click="openPreview"
+        >
+          <img v-if="preview.image" class="map-preview__image" :src="preview.image" alt="" width="64" height="64" decoding="async" />
+          <span class="map-preview__text">
+            <strong class="map-preview__name">{{ preview.name }}</strong>
+            <span class="map-preview__more">Click for details</span>
+          </span>
+        </button>
+      </transition>
+    </div>
+    </div>
     <!-- The selected place's card (slot) is rendered here by Vue, then moved into the Leaflet popup. -->
     <div hidden>
       <div ref="cardHost" class="landmark-map__card"><slot /></div>
@@ -36,6 +62,7 @@ import "leaflet/dist/leaflet.css";
 // in the default slot, which is shown in a popup above the pin.
 import { ICONS } from "./icons";
 import categories from "~/content/categories.json";
+import { mediaUrl } from "~/utils/content";
 
 const ICON_FOR = Object.fromEntries(categories.map((c) => [c.id, c.icon]));
 
@@ -80,7 +107,7 @@ export default {
     hideHelp: { type: Boolean, default: false }, // the parent shows the help text itself
   },
   data() {
-    return { failed: false };
+    return { failed: false, preview: null };
   },
   created() {
     // Not reactive: animation bookkeeping only.
@@ -100,6 +127,7 @@ export default {
       this.drawPins();
     },
     selectedId(id, old) {
+      this.hidePreview();
       this.showSelected();
       // Closing a town's card (×, Esc, or a click on the map) rolls the map back to the lake.
       if (!id && old && old.startsWith("town:")) this.rollBack();
@@ -149,6 +177,18 @@ export default {
       if (marker && marker.getElement()) marker.getElement().focus();
     });
 
+    // Esc also closes the card when focus has dropped back to the page (e.g. after a pin was clicked
+    // and the pins were redrawn). The photo viewer handles its own Esc and stops it first.
+    this.onDocKeydown = (e) => {
+      if (e.key !== "Escape" || !this.selectedId || e.defaultPrevented) return;
+      if (document.activeElement && document.activeElement !== document.body) return;
+      e.preventDefault();
+      const marker = this.markers.get(this.selectedId);
+      this.$emit("select", null);
+      if (marker && marker.getElement()) marker.getElement().focus({ preventScroll: true });
+    };
+    document.addEventListener("keydown", this.onDocKeydown);
+
     this.map = map;
     this.pinLayer = L.layerGroup().addTo(map);
     this.markers = new Map();
@@ -158,6 +198,11 @@ export default {
       minWidth: 240,
       offset: [0, -40],
       autoPan: false, // fitSelected() pans so both the card and its pin are in view
+      // Leaflet would close the card on any click in the map, a click on a pin included. That
+      // close and the pin's own "select" then cancel out, leaving the card shut while the pin still
+      // counts as chosen, so the next click on it did nothing. Clicks on the map itself (not a pin
+      // or a card) close it below instead.
+      closeOnClick: false,
     });
     // Closing the popup (×, Esc, clicking the map) clears the selection in the parent.
     map.on("popupclose", (e) => {
@@ -166,9 +211,19 @@ export default {
     this.tourLayer = L.layerGroup().addTo(map);
     // Pins that would overlap at the new zoom are grouped again.
     map.on("zoomend", () => this.cluster());
-    // After a town tour, a click on the map itself (not a pin, label or card) rolls back to the lake.
+    // The hover preview: only where there's a real pointer that can hover (not touch screens, where
+    // a tap already opens the card). It goes away whenever the map moves or the selection changes.
+    this.canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    container.appendChild(this.$refs.previewHost);
+    // Its clicks (and drags) belong to it, not to the map underneath, which would close the card.
+    L.DomEvent.disableClickPropagation(this.$refs.previewHost);
+    L.DomEvent.disableScrollPropagation(this.$refs.previewHost);
+    map.on("movestart zoomstart click", () => this.hidePreview());
+    // A click on the map itself (not a pin, label or card) closes the open card; with none open,
+    // after a town tour, it rolls back to the lake.
     map.on("click", () => {
-      if (this.tourShown && !this.selectedId) this.rollBack();
+      if (this.selectedId) this.$emit("select", null);
+      else if (this.tourShown) this.rollBack();
     });
     // Dragging the map by hand stops a running town animation.
     map.on("dragstart", () => {
@@ -177,11 +232,56 @@ export default {
     this.drawPins();
   },
   beforeDestroy() {
+    clearTimeout(this.previewTimer);
+    document.removeEventListener("keydown", this.onDocKeydown);
     if (this.map) this.map.remove();
   },
   methods: {
+    // A pin (or town label) was chosen. Choosing the pin that's already selected makes sure its card
+    // is showing, rather than asking the parent for a selection it already has (which changes nothing).
+    choose(id) {
+      if (id === this.selectedId) this.showSelected();
+      else this.$emit("select", id);
+    },
+    // ---- hover preview ----
+    showPreview(place, marker) {
+      if (!this.canHover || place.id === this.selectedId) return;
+      clearTimeout(this.previewTimer);
+      const size = this.map.getSize();
+      const pt = this.map.latLngToContainerPoint(marker.getLatLng());
+      const W = 236; // preview width (CSS), for keeping it inside the map
+      const H = 92; // its height, about
+      const below = pt.y - 52 - H < 8; // no room above the pin: show it underneath
+      const photo = (place.photos && place.photos[0] && place.photos[0].src) || place.photo;
+      this.preview = {
+        id: place.id,
+        name: place.name,
+        image: photo ? mediaUrl(photo) : null,
+        x: Math.min(Math.max(pt.x, W / 2 + 8), size.x - W / 2 - 8),
+        y: below ? pt.y + 6 : pt.y - 50,
+        below,
+      };
+    },
+    // A short grace period, so the pointer can travel from the pin onto the preview.
+    hidePreviewSoon() {
+      clearTimeout(this.previewTimer);
+      this.previewTimer = setTimeout(() => (this.preview = null), 180);
+    },
+    cancelHide() {
+      clearTimeout(this.previewTimer);
+    },
+    hidePreview() {
+      clearTimeout(this.previewTimer);
+      this.preview = null;
+    },
+    openPreview() {
+      const id = this.preview && this.preview.id;
+      this.hidePreview();
+      if (id) this.choose(id);
+    },
     drawPins() {
       if (!this.pinLayer) return;
+      this.hidePreview();
       const L = this.L;
       this.map.closePopup(this.popup);
       this.pinLayer.clearLayers();
@@ -195,7 +295,9 @@ export default {
           keyboard: true,
           riseOnHover: true,
         });
-        marker.on("click", () => this.$emit("select", place.id));
+        marker.on("click", () => this.choose(place.id));
+        marker.on("mouseover", () => this.showPreview(place, marker));
+        marker.on("mouseout", () => this.hidePreviewSoon());
         marker.on("add", () => {
           const el = marker.getElement();
           el.setAttribute("role", "button");
@@ -204,7 +306,7 @@ export default {
           el.addEventListener("keydown", (e) => {
             if (e.key === "Enter" || e.key === " ") {
               e.preventDefault();
-              this.$emit("select", place.id);
+              this.choose(place.id);
             }
           });
         });
@@ -266,7 +368,19 @@ export default {
     },
     showSelected() {
       if (!this.map) return;
+      // cluster() draws the pins afresh, which takes away the pin that had focus (a clicked or
+      // keyboard-chosen one); put focus back on the chosen pin so Esc and Tab carry on from there.
+      const container = this.map.getContainer();
+      const active = document.activeElement;
+      const hadFocus = container.contains(active);
+      const focusedId = [...this.markers].find(([, m]) => m.getElement() === active);
       this.cluster();
+      if (hadFocus && !container.contains(document.activeElement)) {
+        const id = (focusedId && focusedId[0]) || this.selectedId;
+        const marker = id && this.markers.get(id);
+        const el = marker && marker.getElement();
+        (el || container).focus({ preventScroll: true });
+      }
       for (const [id, m] of this.markers) {
         const el = m.getElement();
         if (el) el.classList.toggle("map-pin--active", id === this.selectedId);
@@ -374,7 +488,7 @@ export default {
         interactive: clickable,
       });
       if (clickable) {
-        pin.on("click", () => this.$emit("select", pinId));
+        pin.on("click", () => this.choose(pinId));
         pin.on("add", () => {
           const el = pin.getElement();
           el.setAttribute("role", "button");
@@ -382,7 +496,7 @@ export default {
           el.addEventListener("keydown", (e) => {
             if (e.key === "Enter" || e.key === " ") {
               e.preventDefault();
-              this.$emit("select", pinId);
+              this.choose(pinId);
             }
           });
         });
@@ -403,7 +517,7 @@ export default {
         label.classList.add("map-label--clickable");
         L.DomEvent.on(label, "click", (e) => {
           L.DomEvent.stop(e);
-          this.$emit("select", pinId);
+          this.choose(pinId);
         });
       }
       this.tourShown = { from, to, line, townPin: pin };
@@ -561,7 +675,19 @@ export default {
   outline: 3px solid #e0a526;
   outline-offset: 2px;
 }
+/* Hover: the pin lifts with a little spring. */
+.map-pin__shape,
+.map-pin__icon {
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.map-pin:hover .map-pin__shape {
+  transform: translateY(-6px) scale(1.12);
+}
+.map-pin:hover .map-pin__icon {
+  transform: translateY(-6px) scale(1.12);
+}
 .map-pin__shape {
+  transform-origin: 18px 46px;
   position: absolute;
   inset: 0;
   width: 36px;
@@ -572,6 +698,7 @@ export default {
   filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.35));
 }
 .map-pin__icon {
+  transform-origin: 10px 38px; /* the pin's tip, measured from the icon's own box */
   position: absolute;
   top: 8px;
   left: 8px;
@@ -649,6 +776,93 @@ export default {
   .map-pin--town {
     animation: none;
   }
+  .map-pin__shape,
+  .map-pin__icon,
+  .map-preview-pop-enter-active,
+  .map-preview-pop-leave-active {
+    transition: none;
+  }
+}
+/* ---- hover preview ---- */
+.map-preview-host {
+  position: absolute;
+  inset: 0;
+  z-index: 650; /* above the pins (600), below the open card (700) */
+  pointer-events: none;
+}
+.map-preview {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 236px;
+  padding: 8px 12px 8px 8px;
+  border: 0;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(20, 28, 22, 0.28);
+  color: var(--ink);
+  text-align: left;
+  pointer-events: auto;
+  cursor: pointer;
+  transform: translate(-50%, -100%);
+}
+.map-preview--below {
+  transform: translate(-50%, 0);
+}
+/* A small pointer toward the pin. */
+.map-preview::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 12px;
+  height: 12px;
+  background: #fff;
+  transform: translateX(-50%) rotate(45deg);
+}
+.map-preview--below::after {
+  top: -6px;
+  bottom: auto;
+}
+.map-preview:hover {
+  box-shadow: 0 12px 32px rgba(20, 28, 22, 0.34);
+}
+.map-preview:hover .map-preview__more {
+  text-decoration: underline;
+}
+.map-preview__image {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: #e9e6df;
+}
+.map-preview__text {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+.map-preview__name {
+  font: 700 15px/1.25 var(--font-serif);
+}
+.map-preview__more {
+  font: 600 13px/1.2 var(--font-sans);
+  color: var(--green);
+}
+.map-preview-pop-enter-active {
+  transition: opacity 0.16s ease, translate 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.map-preview-pop-leave-active {
+  transition: opacity 0.14s ease;
+}
+.map-preview-pop-enter,
+.map-preview-pop-leave-to {
+  opacity: 0;
+}
+.map-preview-pop-enter {
+  translate: 0 8px;
 }
 .map-card-popup .leaflet-popup-content-wrapper {
   padding: 0;

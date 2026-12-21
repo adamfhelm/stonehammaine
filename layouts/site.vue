@@ -52,6 +52,8 @@ html.no-scroll body {
   --radius-lg: 14px;
   --max-wide: 1320px;
   --font-serif: "Merriweather", Georgia, "Times New Roman", serif;
+  /* Headline display face (home page hero). */
+  --font-display: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
   --font-sans: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   min-height: 100vh;

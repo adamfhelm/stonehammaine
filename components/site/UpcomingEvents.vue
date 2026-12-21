@@ -57,7 +57,8 @@ export default {
   align-items: center;
   gap: 14px;
   margin: 0;
-  font: 700 clamp(1.45rem, 2vw, 1.75rem) / 1.2 var(--font-serif);
+  font: 600 clamp(1.75rem, 2.5vw, 2.2rem) / 1.15 var(--font-display);
+  letter-spacing: 0.04em;
   color: var(--ink);
 }
 .upcoming__title .site-icon {

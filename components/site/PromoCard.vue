@@ -53,7 +53,9 @@ export default {
 }
 .promo__title {
   margin: 0 0 14px;
-  font: 700 clamp(1.45rem, 2.1vw, 1.85rem) / 1.2 var(--font-serif);
+  font: 600 clamp(1.75rem, 2.6vw, 2.3rem) / 1.15 var(--font-display);
+  letter-spacing: 0.04em;
+  text-wrap: balance; /* "Outdoor Adventures / Year-Round", not a break at the hyphen */
   color: var(--ink);
 }
 .promo__text {
