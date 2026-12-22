@@ -9,8 +9,6 @@
 
     <v-sheet max-width="400" class="mx-auto pa-4" elevation="3">
       <!-- Image at the top -->
-      <v-img src="/findfans-text.png" height="115" contain class="mb-4"></v-img>
-
       <!-- Reset Password Form -->
       <v-form @submit.prevent="onSubmit">
         <v-text-field
