@@ -62,6 +62,9 @@ import "leaflet/dist/leaflet.css";
 // in the default slot, which is shown in a popup above the pin.
 import { ICONS } from "./icons";
 import categories from "~/content/categories.json";
+import stoneham from "~/content/stoneham.json";
+import townBoundaries from "~/content/town-boundaries.json";
+import { directionsUrl, prefersAppleMaps } from "~/utils/directions";
 import { mediaUrl } from "~/utils/content";
 
 const ICON_FOR = Object.fromEntries(categories.map((c) => [c.id, c.icon]));
@@ -92,6 +95,13 @@ function pinHtml(category, iconName) {
     'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + icon + "</svg>"
   );
 }
+// A line icon on its own (the village marker and the "Center on Stoneham" button).
+function pinIcon(name) {
+  return (
+    '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" ' +
+    'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' + ICONS[name] + "</svg>"
+  );
+}
 const USGS_TOPO = "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}";
 const ATTRIBUTION =
   'Map: <a href="https://www.usgs.gov/programs/national-geospatial-program/national-map" target="_blank" rel="noopener">USGS The National Map</a>';
@@ -110,6 +120,8 @@ export default {
     // how much of the map's bottom edge those cards cover.
     highlightId: { type: String, default: null },
     noPopup: { type: Boolean, default: false },
+    // Outline the nearby towns (content/town-boundaries.json): the Explore map, whose towns are a day trip away.
+    townOutlines: { type: Boolean, default: false },
     padBottom: { type: Number, default: 0 },
   },
   data() {
@@ -167,6 +179,7 @@ export default {
     });
     map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
     L.tileLayer(USGS_TOPO, { maxNativeZoom: 16, maxZoom: 17, attribution: ATTRIBUTION }).addTo(map);
+    this.drawStoneham(map);
 
     const container = map.getContainer();
     const wheelOn = () => map.scrollWheelZoom.enable();
@@ -223,6 +236,14 @@ export default {
     this.tourLayer = L.layerGroup().addTo(map);
     // Pins that would overlap at the new zoom are grouped again.
     map.on("zoomend", () => this.cluster());
+    // The nearby towns' names only show from about zoom 9.5 in (see .map-zoom-ok).
+    const zoomOk = () => {
+      map.getContainer().classList.toggle("map-zoom-ok", map.getZoom() >= 9.5);
+      // Zoomed out, the village marker would sit on Stoneham's name: lift the name clear of it.
+      map.getContainer().classList.toggle("map-zoom-far", map.getZoom() < 11.5);
+    };
+    map.on("zoomend", zoomOk);
+    zoomOk();
     // Which places are in view after every move or zoom, for lists that follow the map.
     map.on("moveend", () => this.reportView());
     // The hover preview: only where there's a real pointer that can hover (not touch screens, where
@@ -256,6 +277,123 @@ export default {
     choose(id) {
       if (id === this.selectedId) this.showSelected();
       else this.$emit("select", id);
+    },
+    // ---- Stoneham, the reference point on every map ----
+    // The town's outline (lightly shaded, with its name), a marker at the village on Route 5, and a
+    // control that brings the whole town back into view. None of them are places to choose: clicks on
+    // the outline go through to the map.
+    drawStoneham(map) {
+      const L = this.L;
+      const pane = map.createPane("stoneham");
+      pane.style.zIndex = 350; // above the map tiles, below routes (400) and pins (600)
+      pane.style.pointerEvents = "none";
+      this.townOutline = L.polygon(stoneham.boundary, {
+        pane: "stoneham",
+        interactive: false,
+        color: "#2f5233",
+        weight: 2.5,
+        opacity: 0.75,
+        dashArray: "8 6",
+        fillColor: "#2f5233",
+        fillOpacity: 0.07,
+      }).addTo(map);
+      L.marker([stoneham.labelAt.lat, stoneham.labelAt.lng], {
+        pane: "stoneham",
+        interactive: false,
+        keyboard: false,
+        icon: L.divIcon({ className: "map-town-name", html: "<span>Stoneham</span>", iconSize: [160, 24], iconAnchor: [80, 12] }),
+      }).addTo(map);
+      const village = L.marker([stoneham.center.lat, stoneham.center.lng], {
+        keyboard: true,
+        zIndexOffset: -500, // place pins stay on top of it
+        icon: L.divIcon({ className: "map-village", html: `<span class="map-village__dot">${pinIcon("home")}</span>`, iconSize: [30, 30], iconAnchor: [15, 15] }),
+      });
+      village.bindTooltip(stoneham.center.label, { direction: "top", offset: [0, -14] });
+      // Choosing it opens a small card for the Town Office, with its page on the town's website.
+      const c = stoneham.center;
+      const card = L.DomUtil.create("div", "map-village-card");
+      card.innerHTML =
+        `<p class="map-village-card__kind">Town center</p>` +
+        `<h3 class="map-village-card__name"></h3>` +
+        `<p class="map-village-card__address"></p>` +
+        `<p class="map-village-card__links">` +
+        `<a class="map-village-card__site" target="_blank" rel="noopener"></a>` +
+        `<a class="map-village-card__dir" target="_blank" rel="noopener">Get directions<span class="visually-hidden"> to the Stoneham Town Office (opens in a new tab)</span></a></p>`;
+      card.querySelector(".map-village-card__name").textContent = c.name;
+      card.querySelector(".map-village-card__address").textContent = c.address;
+      const site = card.querySelector(".map-village-card__site");
+      site.href = c.website;
+      site.innerHTML = `${pinIcon("globe")}<span></span><span class="visually-hidden"> (opens in a new tab)</span>`;
+      site.querySelector("span").textContent = c.websiteLabel;
+      const dir = card.querySelector(".map-village-card__dir");
+      dir.href = directionsUrl({ name: c.name, address: "22 Butters Hill Rd, Stoneham, ME 04231", coordinates: c }, prefersAppleMaps());
+      dir.insertAdjacentHTML("afterbegin", pinIcon("navigation"));
+      village.bindPopup(card, { className: "map-village-popup", offset: [0, -10], maxWidth: 260, minWidth: 220 });
+      village.on("popupopen", () => village.closeTooltip());
+      village.on("add", () => {
+        const el = village.getElement();
+        el.setAttribute("role", "button");
+        el.setAttribute("aria-label", `${c.label}: show the Town Office`);
+      });
+      village.addTo(map);
+
+      const control = L.control({ position: "topleft" });
+      control.onAdd = () => {
+        const bar = L.DomUtil.create("div", "leaflet-bar map-home-control");
+        const button = L.DomUtil.create("button", "", bar);
+        button.type = "button";
+        button.title = "Center on Stoneham";
+        button.setAttribute("aria-label", "Center the map on Stoneham");
+        button.innerHTML = pinIcon("home");
+        L.DomEvent.disableClickPropagation(bar);
+        L.DomEvent.on(button, "click", () => this.centerOnStoneham());
+        return bar;
+      };
+      control.addTo(map);
+      if (this.townOutlines) this.drawNeighbors(map);
+    },
+    // The day-trip towns: a fainter outline than Stoneham's, with the name in the same spaced capitals.
+    // Their names hide while a town tour is showing, since the tour's pin names the town already.
+    drawNeighbors(map) {
+      const L = this.L;
+      for (const [id, town] of Object.entries(townBoundaries.towns)) {
+        L.polygon(town.boundary, {
+          pane: "stoneham",
+          interactive: false,
+          color: "#3d5540",
+          weight: 2.25,
+          opacity: 0.85,
+          dashArray: "6 6",
+          fillColor: "#3d5540",
+          fillOpacity: 0.05,
+        }).addTo(map);
+        const name = id.charAt(0).toUpperCase() + id.slice(1);
+        L.marker([town.labelAt.lat, town.labelAt.lng], {
+          pane: "stoneham",
+          interactive: false,
+          keyboard: false,
+          icon: L.divIcon({ className: "map-town-name map-town-name--neighbor", html: `<span>${name}</span>`, iconSize: [160, 22], iconAnchor: [80, 11] }),
+        }).addTo(map);
+      }
+    },
+    touring(on) {
+      if (this.map) this.map.getContainer().classList.toggle("is-touring", on);
+    },
+    // The whole town in view (keeping clear of cards along the bottom).
+    centerOnStoneham() {
+      if (!this.map || !this.townOutline) return;
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      this.map.flyToBounds(this.townOutline.getBounds(), {
+        paddingTopLeft: [30, 30],
+        paddingBottomRight: [30, 30 + this.padBottom],
+        duration: reduce ? 0 : 0.6,
+        animate: !reduce,
+      });
+    },
+    // Fitting the map to its pins always keeps the village in the frame, so every view shows where the
+    // places are in relation to Stoneham.
+    boundsWithStoneham(latLngs) {
+      return this.L.latLngBounds([...latLngs, [stoneham.center.lat, stoneham.center.lng]]);
     },
     // ---- hover preview ----
     showPreview(place, marker) {
@@ -305,7 +443,7 @@ export default {
         const { lat, lng } = place.coordinates || {};
         if (typeof lat !== "number" || typeof lng !== "number") continue;
         const marker = L.marker([lat, lng], {
-          icon: L.divIcon({ className: "map-pin", html: pinHtml(place.category), iconSize: [36, 46], iconAnchor: [18, 45] }),
+          icon: L.divIcon({ className: "map-pin", html: pinHtml(place.category, place.icon), iconSize: [36, 46], iconAnchor: [18, 45] }),
           keyboard: true,
           riseOnHover: true,
         });
@@ -338,11 +476,17 @@ export default {
       if (!this.map.getSize().x) {
         this.map.setView([this.center.lat, this.center.lng], this.zoom, { animate: false });
       } else if (this.markers.size) {
-        const bounds = L.latLngBounds([...this.markers.values()].map((m) => m.getLatLng()));
+        const bounds = this.boundsWithStoneham([...this.markers.values()].map((m) => m.getLatLng()));
         this.map.flyToBounds(bounds, { padding: [70, 70], maxZoom: 13, duration: 0.6 });
+      } else if (this.townOutline) {
+        // No pins: show the whole town (straight away the first time, then with a short glide).
+        const town = this.townOutline.getBounds();
+        if (this.drawnOnce) this.map.flyToBounds(town, { padding: [40, 40], duration: 0.6 });
+        else this.map.fitBounds(town, { padding: [40, 40], animate: false });
       } else {
         this.map.flyTo([this.center.lat, this.center.lng], this.zoom, { duration: 0.6 });
       }
+      this.drawnOnce = true;
       this.showSelected();
     },
     // Pins closer than a pin's width on screen would sit on top of each other, and a tap would
@@ -485,6 +629,7 @@ export default {
       this.map.closePopup(this.popup);
       this.forgetTownPins();
       this.tourLayer.clearLayers();
+      this.touring(true);
       map.stop();
       const startPin = L.marker(from, {
         icon: L.divIcon({ className: "map-home", html: "<span></span>", iconSize: [18, 18], iconAnchor: [9, 9] }),
@@ -607,6 +752,7 @@ export default {
       const { from, to, line, townPin } = shown;
       const home = () => {
         this.tourLayer.clearLayers();
+        this.touring(false);
         this.$emit("tourend");
       };
       this.map.closePopup(this.popup);
@@ -648,6 +794,7 @@ export default {
       this.tourShown = null;
       this.forgetTownPins();
       if (this.tourLayer) this.tourLayer.clearLayers();
+      this.touring(false);
     },
     forgetTownPins() {
       if (!this.markers) return;
@@ -672,7 +819,7 @@ export default {
     // Fit every pin in view, clear of the cards along the bottom.
     fitAll() {
       if (!this.map || !this.markers || !this.markers.size) return;
-      const bounds = this.L.latLngBounds([...this.markers.values()].map((m) => m.getLatLng()));
+      const bounds = this.boundsWithStoneham([...this.markers.values()].map((m) => m.getLatLng()));
       this.map.fitBounds(bounds, { paddingTopLeft: [50, 60], paddingBottomRight: [50, 50 + this.padBottom], maxZoom: 13, animate: false });
     },
     // Re-measure the popup after its card's image loads, so it pans fully into view.
@@ -726,6 +873,120 @@ export default {
   cursor: pointer;
 }
 /* Several places close together: one round pin with a count. */
+/* ---- Stoneham: town outline label, village marker, "Center on Stoneham" ---- */
+.map-town-name {
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.map-town-name span {
+  color: #1f3824;
+  font: 600 19px/1 var(--font-display, Georgia, serif);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-shadow: 0 0 3px #fff, 0 0 8px #fff, 0 0 14px rgba(255, 255, 255, 0.9);
+}
+.map-town-name--neighbor span {
+  color: #3d5540;
+  font-size: 15px;
+  letter-spacing: 0.28em;
+}
+.map-zoom-far .map-town-name:not(.map-town-name--neighbor) span {
+  display: inline-block;
+  transform: translateY(-20px);
+}
+.is-touring .map-town-name--neighbor {
+  visibility: hidden;
+}
+/* Names would crowd each other when zoomed far out. */
+.leaflet-container:not(.map-zoom-ok) .map-town-name--neighbor {
+  visibility: hidden;
+}
+.map-village {
+  display: grid;
+  place-items: center;
+}
+.map-village__dot {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 2px solid #e0a526;
+  border-radius: 50%;
+  background: #fff;
+  color: #1f3824;
+  box-shadow: 0 0 0 4px rgba(31, 56, 36, 0.18), 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+.map-village__dot svg {
+  width: 16px;
+  height: 16px;
+}
+.map-village {
+  cursor: pointer;
+}
+.map-village:focus-visible {
+  outline: none;
+}
+.map-village:focus-visible .map-village__dot {
+  outline: 3px solid #e0a526;
+  outline-offset: 2px;
+}
+.map-village-popup .leaflet-popup-content {
+  margin: 14px 16px;
+}
+.map-village-card__kind {
+  margin: 0 0 2px;
+  color: var(--green);
+  font: 700 11px/1.2 var(--font-sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.map-village-card__name {
+  margin: 0 0 4px;
+  font: 700 16px/1.25 var(--font-serif);
+}
+.map-village-card__address {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+  font: 400 14px/1.4 var(--font-sans);
+}
+.map-village-card__links {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+}
+.map-village-card__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--green);
+  font: 600 14px/1.3 var(--font-sans);
+}
+.map-village-card__links svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+.map-home-control button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: #fff;
+  color: #1f3824;
+  cursor: pointer;
+}
+.map-home-control button:hover {
+  background: #f4f4f4;
+}
+.map-home-control button:focus-visible {
+  outline: 3px solid #e0a526;
+  outline-offset: 1px;
+}
 .map-cluster {
   display: grid;
   place-items: center;

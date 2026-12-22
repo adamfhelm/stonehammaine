@@ -1,5 +1,5 @@
 <template>
-  <!-- A topic page's places, shown as a list and on a map (Places to See, Rest and Unwind, Local
+  <!-- A topic page's places, shown as a list and on a map (Places to See, Rest & Unwind, Local
        Businesses and the rest). The items come from the page (utils/map-places.js).
        Computers (1024px and up): the list on the left, the map fixed beside it while the list scrolls;
        pointing at a card lights up its pin, and choosing a pin lights up and scrolls to its card.
@@ -35,6 +35,7 @@
             class="place-card__image"
             :src="mediaUrl(item.photo)"
             :alt="item.photoAlt || ''"
+            :style="item.photoPosition ? { objectPosition: item.photoPosition } : null"
             width="640"
             height="480"
             loading="lazy"
@@ -65,9 +66,9 @@
                 <SiteIcon name="navigation" :size="17" :stroke-width="2" />
                 Directions<span class="visually-hidden"> to {{ item.name }} (opens in a new tab)</span>
               </a>
-              <a v-if="!mappable(item) && item.website" :href="item.website" class="place-card__dir" target="_blank" rel="noopener">
+              <a v-if="item.website && (!mappable(item) || item.websiteLabel)" :href="item.website" class="place-card__dir" target="_blank" rel="noopener">
                 <SiteIcon name="globe" :size="17" :stroke-width="2" />
-                Website<span class="visually-hidden"> for {{ item.name }} (opens in a new tab)</span>
+                {{ item.websiteShort || "Website" }}<span class="visually-hidden">: {{ item.websiteLabel || "website" }} for {{ item.name }} (opens in a new tab)</span>
               </a>
             </div>
           </div>
@@ -113,7 +114,7 @@
           :class="{ 'is-selected': selectedId === item.id }"
         >
           <button type="button" class="strip-card__main" :aria-pressed="String(selectedId === item.id)" @click="pickStrip(item.id)">
-            <img v-if="item.photo" class="strip-card__image" :src="mediaUrl(item.photo)" alt="" width="84" height="84" loading="lazy" decoding="async" />
+            <img v-if="item.photo" class="strip-card__image" :src="mediaUrl(item.photo)" :style="item.photoPosition ? { objectPosition: item.photoPosition } : null" alt="" width="84" height="84" loading="lazy" decoding="async" />
             <span class="strip-card__text">
               <span class="strip-card__kind">{{ item.kindLabel }}</span>
               <strong class="strip-card__name">{{ item.name }}</strong>

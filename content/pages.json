@@ -3,7 +3,7 @@
     "title": "Adventure awaits in Stoneham and the majestic Western Maine Foothills",
     "shortTitle": "Explore",
     "complete": true,
-    "intro": "Mountains, lakes and quiet back roads at the edge of the White Mountain National Forest, about 30 minutes from Bethel, Fryeburg, Norway and Bridgton. Pick a category to see places on the map.",
+    "intro": "Mountains, lakes and quiet back roads at the edge of the White Mountain National Forest. Lovell is 20 minutes south, and Bethel, Fryeburg, Norway and Bridgton are each about 30 minutes away, for easy day trips. Pick a category to see places on the map.",
     "map": {
       "center": { "lat": 44.2838, "lng": -70.8621 },
       "zoom": 12,
@@ -18,7 +18,7 @@
     "parent": "/explore",
     "complete": true,
     "intro": "Summits, trails, lakes and viewpoints in and around Stoneham.",
-    "listings": [{ "source": "landmarks" }]
+    "listings": [{ "source": "landmarks", "exclude": ["speckled-mountain", "ledge-hike"] }]
   },
   "/explore/scenic-spots": {
     "focus": { "categories": ["scenic"] },
@@ -34,9 +34,191 @@
     "intro": "Directions, road conditions and seasonal travel tips will go here."
   },
   "/things-to-do": {
-    "focus": { "categories": ["hiking", "lakes", "winter", "events"] },
+    "focus": { "categories": ["hiking", "lakes", "winter", "events"], "heading": "All places on the map" },
     "title": "Things to Do",
-    "intro": "Hike, paddle, fish, snowshoe, and explore the nearby White Mountain National Forest in every season.",
+    "intro": "Hike, paddle, swim, ski and snowshoe at the edge of the White Mountain National Forest. Here is what each season has to offer.",
+    "seasons": [
+      {
+        "id": "spring",
+        "title": "Spring",
+        "months": [
+          3,
+          4,
+          5
+        ],
+        "range": "March to May",
+        "text": "The ice goes out, the brooks run high and the woods turn green. Get on the lakes as soon as they open, walk the lower trails while the leaves come in, and lend a hand at the spring trail clean-up.",
+        "cards": [
+          {
+            "story": "kezar-lake",
+            "photo": "kezar-beach",
+            "title": "Kezar Lake beaches"
+          },
+          {
+            "story": "horseshoe-pond",
+            "title": "Horseshoe Pond"
+          },
+          {
+            "story": "grafton-forest",
+            "title": "Grafton Notch forest trails"
+          },
+          { "story": "ledge-hike", "photo": "ledge-hike-trail", "title": "Albany Mountain" }
+        ],
+        "links": [
+          {
+            "label": "Lakes & Paddling",
+            "href": "/things-to-do/lakes-paddling"
+          },
+          {
+            "label": "Hiking & Trails",
+            "href": "/things-to-do/hiking-trails"
+          }
+        ]
+      },
+      {
+        "id": "summer",
+        "title": "Summer",
+        "months": [
+          6,
+          7,
+          8
+        ],
+        "range": "June to August",
+        "text": "Long days on the water and in the woods. Swim, paddle and fish the lakes, cool off below the falls at Rattlesnake Pool, and hike to open granite ledges with views across the White Mountains.",
+        "cards": [
+          {
+            "story": "keewaydin-north-shore",
+            "photo": "keewaydin-summer-clouds",
+            "title": "Keewaydin Lake"
+          },
+          {
+            "story": "rattlesnake-pool"
+          },
+          {
+            "story": "kezar-lake",
+            "photo": "kezar-evening-canoe",
+            "title": "Paddling Kezar Lake"
+          },
+          {
+            "story": "evans-notch",
+            "photo": "notch-waterfall",
+            "title": "Evans Notch waterfall"
+          }
+        ],
+        "links": [
+          {
+            "label": "Lakes & Paddling",
+            "href": "/things-to-do/lakes-paddling"
+          },
+          {
+            "label": "Hiking & Trails",
+            "href": "/things-to-do/hiking-trails"
+          }
+        ]
+      },
+      {
+        "id": "fall",
+        "title": "Fall",
+        "months": [
+          9,
+          10,
+          11
+        ],
+        "range": "September to November",
+        "text": "From late September into October the hills turn red, orange and gold. It's the best time of year for summit views, quiet paddles on still water and back-road drives through the foliage.",
+        "cards": [
+          {
+            "story": "speckled-mountain",
+            "photo": "speckled-mountain-autumn"
+          },
+          {
+            "story": "basin-pond"
+          },
+          {
+            "story": "long-mountain",
+            "title": "Long Mountain"
+          },
+          {
+            "story": "keewaydin-dusk"
+          }
+        ],
+        "links": [
+          {
+            "label": "Hiking & Trails",
+            "href": "/things-to-do/hiking-trails"
+          },
+          {
+            "label": "Scenic Spots",
+            "href": "/explore/scenic-spots"
+          }
+        ]
+      },
+      {
+        "id": "winter",
+        "title": "Winter",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "range": "December to February",
+        "text": "Snow settles in and the lakes freeze over. Snowshoe to frozen ponds and winter views, drill a hole for ice fishing on Keewaydin Lake, ski the Nordic trails or the big mountains nearby, and ride the groomed snowmobile trails through town.",
+        "cards": [
+          {
+            "title": "Snowshoeing & winter hikes",
+            "href": "/things-to-do/winter#snowshoeing",
+            "image": {
+              "src": "media/pictures/stories/snowshoe-frozen-pond-640.jpg",
+              "alt": "A snowshoer with poles on a frozen pond below forested hills"
+            }
+          },
+          {
+            "title": "Ice fishing",
+            "href": "/things-to-do/winter#ice-fishing",
+            "image": {
+              "src": "media/pictures/stories/keewaydin-ice-fishing-sun-640.jpg",
+              "alt": "Three people ice fishing on frozen Keewaydin Lake under a bright winter sun"
+            }
+          },
+          {
+            "title": "Nordic skiing",
+            "href": "/things-to-do/winter#nordic-skiing",
+            "image": {
+              "src": "media/pictures/stories/winter-ski-trail-forest-640.jpg",
+              "alt": "A smiling Nordic skier on a snowy trail through the White Mountain National Forest",
+              "position": "50% 12%"
+            }
+          },
+          {
+            "title": "Alpine skiing",
+            "href": "/things-to-do/winter#alpine-skiing",
+            "image": {
+              "src": "media/pictures/winter/sunday-river-chairlift-640.jpg",
+              "alt": "Riding a Sunday River chairlift over snowy trails, with the valley and mountains beyond"
+            }
+          },
+          {
+            "title": "Snowmobiling",
+            "href": "/things-to-do/winter#snowmobiling",
+            "image": {
+              "src": "media/pictures/winter/snowmobile-trail-ledges-640.jpg",
+              "alt": "A freshly groomed snowmobile trail through spruce and birch toward a ledgy hill",
+              "position": "50% 60%"
+            }
+          }
+        ],
+        "links": [
+          {
+            "label": "Winter Activities and winter stays",
+            "href": "/things-to-do/winter"
+          },
+          {
+            "label": "Events",
+            "href": "/events"
+          }
+        ]
+      }
+    ],
     "children": ["/things-to-do/hiking-trails", "/things-to-do/lakes-paddling", "/things-to-do/winter", "/events"]
   },
   "/things-to-do/hiking-trails": {
@@ -54,17 +236,58 @@
     "parent": "/things-to-do",
     "intro": "Quiet lakes for canoeing, kayaking, swimming and fishing.",
     "complete": true,
-    "listings": [{ "source": "landmarks", "categories": ["lake"], "heading": "Lakes" }]
+    "listings": [
+      { "source": "landmarks", "categories": ["lake"], "heading": "Lakes" },
+      { "source": "businesses", "categories": ["outfitter"], "heading": "Canoe and kayak rentals" }
+    ]
   },
   "/things-to-do/winter": {
     "focus": { "categories": ["winter"] },
     "title": "Winter Activities",
     "parent": "/things-to-do",
-    "intro": "Snowshoeing, cross-country skiing, ice fishing and snowmobiling.",
+    "intro": "Snowshoeing and winter hikes, ice fishing, Nordic and alpine skiing, and snowmobiling, plus places to stay warm.",
     "complete": true,
     "hideSamples": true,
     "events": { "categories": ["winter"] },
     "activities": [
+      {
+        "id": "snowshoeing",
+        "title": "Snowshoeing & winter hikes",
+        "text": "Strap on snowshoes and head across a frozen pond, along snowy woods roads in the White Mountain National Forest, or up to open ledges like Lord Hill, where the views go for miles on a clear winter day. Bring traction for icy spots, and start early: the sun sets before 4:30 in December.",
+        "photos": [
+          {
+            "src": "media/pictures/stories/snowshoe-frozen-pond-640.jpg",
+            "large": "media/pictures/stories/snowshoe-frozen-pond-1600.jpg",
+            "alt": "A snowshoer with poles on a frozen pond below forested hills"
+          },
+          {
+            "src": "media/pictures/stories/lord-hill-winter-view-900.jpg",
+            "large": "media/pictures/stories/lord-hill-winter-view-1600.jpg",
+            "alt": "Winter view from the ledges of Lord Hill: frozen, snow-covered Horseshoe Pond curving through dark evergreen forest, with the White Mountains on the horizon under a blue sky"
+          },
+          {
+            "src": "media/pictures/winter/winter-hike-selfie-640.jpg",
+            "large": "media/pictures/winter/winter-hike-selfie-1600.jpg",
+            "alt": "Two hikers in winter hats and sunglasses smiling among bare birch trees under a deep blue sky"
+          },
+          {
+            "src": "media/pictures/winter/winter-marsh-sunset-640.jpg",
+            "large": "media/pictures/winter/winter-marsh-sunset-1600.jpg",
+            "alt": "A pink and gold winter sunset over a red-brush marsh and snowy hills",
+            "position": "50% 40%"
+          },
+          {
+            "src": "media/pictures/winter/winter-woods-walk-640.jpg",
+            "large": "media/pictures/winter/winter-woods-walk-1600.jpg",
+            "alt": "A hiker walking a sunlit snowy trail between tall bare trees"
+          },
+          {
+            "src": "media/pictures/stories/frozen-marsh-mountains-640.jpg",
+            "large": "media/pictures/stories/frozen-marsh-mountains-1600.jpg",
+            "alt": "A frozen pond edged with pines and brown marsh grass, mountains beyond"
+          }
+        ]
+      },
       {
         "id": "ice-fishing",
         "title": "Ice fishing",
@@ -79,18 +302,25 @@
             "src": "media/pictures/stories/keewaydin-ice-fishing-auger-640.jpg",
             "large": "media/pictures/stories/keewaydin-ice-fishing-auger-1600.jpg",
             "alt": "Children drilling an ice-fishing hole with a hand auger on the frozen lake"
+          },
+          {
+            "src": "media/pictures/stories/keewaydin-winter-dock-dusk-640.jpg",
+            "large": "media/pictures/stories/keewaydin-winter-dock-dusk-1600.jpg",
+            "alt": "A snowy path to the frozen lake at dusk at Meadowbrook, past a snow-covered picnic table, with kayaks stored by the trees"
           }
         ]
       },
       {
-        "id": "cross-country-skiing",
-        "title": "Cross-country skiing",
+        "id": "nordic-skiing",
+        "title": "Nordic skiing",
         "text": "Quiet woods roads and trails around Keewaydin Lake and into the White Mountain National Forest wind through tall pines and birches, with mountain views along the way. After a fresh snowfall, it is some of the most peaceful skiing in western Maine.",
+        "video": {"src": "media/videos/nordic-skiing-frozen-lake.mp4", "poster": "media/videos/nordic-skiing-frozen-lake-poster.jpg", "title": "Nordic skiing across frozen Keewaydin Lake on a bluebird winter day", "label": "Watch the video", "duration": "0:21"},
         "photos": [
           {
             "src": "media/pictures/stories/winter-ski-trail-forest-640.jpg",
             "large": "media/pictures/stories/winter-ski-trail-forest-1600.jpg",
-            "alt": "A smiling cross-country skier on a snowy trail through the White Mountain National Forest"
+            "position": "50% 12%",
+            "alt": "A smiling Nordic skier on a snowy trail through the White Mountain National Forest"
           },
           {
             "src": "media/pictures/stories/ski-trail-woods-640.jpg",
@@ -110,14 +340,136 @@
           {
             "src": "media/pictures/stories/ski-trail-skis-640.jpg",
             "large": "media/pictures/stories/ski-trail-skis-1600.jpg",
-            "alt": "Looking down at cross-country skis on a groomed trail"
+            "alt": "Looking down at Nordic skis on a groomed trail"
           },
           {
             "src": "media/pictures/meadowbrook/cross-country-skis-900.jpg",
             "large": "media/pictures/meadowbrook/cross-country-skis-1600.jpg",
-            "alt": "Red cross-country skis and poles standing in deep snow among birch trees"
+            "alt": "Red Nordic skis and poles standing in deep snow among birch trees"
           }
         ]
+      },
+      {
+        "id": "alpine-skiing",
+        "title": "Alpine skiing",
+        "text": "Three ski areas are within about 35 to 40 minutes of Stoneham village, from big-mountain days to small, laid-back hills. Ski in the morning and be back at the lake by afternoon.",
+        "cards": [
+          {
+            "id": "pleasant-mountain",
+            "name": "Pleasant Mountain",
+            "kindLabel": "Bridgton",
+            "photo": "media/pictures/winter/pleasant-mountain-moose-pond-640.jpg",
+            "photoAlt": "Pleasant Mountain's ski trails reflected in still Moose Pond",
+            "photoCredit": {
+              "author": "Stevage",
+              "license": "CC BY-SA 3.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+              "source": "https://commons.wikimedia.org/wiki/File:Shawnee_Peak_Stevage.jpg"
+            },
+            "description": "Maine's oldest major ski area, first opened in 1938, rising above Moose Pond. It has night skiing under the lights six nights a week.",
+            "website": "https://www.pleasantmountain.com",
+            "websiteLabel": "pleasantmountain.com"
+          },
+          {
+            "id": "sunday-river",
+            "name": "Sunday River",
+            "kindLabel": "Newry, near Bethel",
+            "photo": "media/pictures/winter/sunday-river-chairlift-640.jpg",
+            "photoAlt": "Riding a Sunday River chairlift over snowy trails, with the valley and mountains beyond under a blue sky",
+            "description": "One of New England's biggest ski resorts, with eight connected peaks and terrain for every level.",
+            "website": "https://www.sundayriver.com",
+            "websiteLabel": "sundayriver.com"
+          },
+          {
+            "id": "mt-abram",
+            "name": "Mt. Abram",
+            "kindLabel": "Greenwood, near Bethel",
+            "photo": "media/pictures/winter/mt-abram-glade-640.jpg",
+            "photoAlt": "A skier carving through deep powder between snow-covered trees in a glade at Mt. Abram",
+            "photoCredit": {
+              "author": "Almtk",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "source": "https://commons.wikimedia.org/wiki/File:Glade_Skiing_at_Mt._Abram.jpg"
+            },
+            "description": "A friendly, laid-back mountain five miles from Bethel, with glades and classic New England trails. Open Thursday through Sunday.",
+            "website": "https://www.mtabram.com",
+            "websiteLabel": "mtabram.com"
+          }
+        ],
+        "photos": [
+          {
+            "src": "media/pictures/winter/sunday-river-selfie-640.jpg",
+            "large": "media/pictures/winter/sunday-river-selfie-1600.jpg",
+            "alt": "A smiling skier in goggles and a helmet at the top of a run at Sunday River, other skiers on the slope behind",
+            "position": "50% 30%"
+          },
+          {
+            "src": "media/pictures/winter/sunday-river-lift-640.jpg",
+            "large": "media/pictures/winter/sunday-river-lift-1600.jpg",
+            "alt": "A red Sunday River chairlift climbing above a groomed trail through bare hardwoods"
+          },
+          {
+            "src": "media/pictures/winter/sunday-river-clouds-640.jpg",
+            "large": "media/pictures/winter/sunday-river-clouds-1600.jpg",
+            "alt": "Looking out from the top of a Sunday River trail over the valley under a long bank of clouds"
+          }
+        ]
+      },
+      {
+        "id": "snowmobiling",
+        "title": "Snowmobiling",
+        "text": "Groomed snowmobile trails wind through Stoneham's woods, kept up by the volunteer Stoneham Knight Riders club and linked to the trail network across western Maine. Check the club's trail report before you ride, and register your sled in Maine. No snowmobile? Rentals and guided tours run out of Fryeburg.",
+        "photos": [
+          {
+            "src": "media/pictures/winter/snowmobile-trail-ledges-640.jpg",
+            "large": "media/pictures/winter/snowmobile-trail-ledges-1600.jpg",
+            "alt": "A freshly groomed snowmobile trail through spruce and birch toward a ledgy hill under a blue sky",
+            "position": "50% 60%"
+          },
+          {
+            "src": "media/pictures/winter/snowmobile-trail-birches-640.jpg",
+            "large": "media/pictures/winter/snowmobile-trail-birches-1600.jpg",
+            "alt": "A groomed snowmobile trail curving through tall birches and long winter shadows",
+            "position": "50% 60%"
+          },
+          {
+            "src": "media/pictures/winter/snowmobile-trail-shadows-640.jpg",
+            "large": "media/pictures/winter/snowmobile-trail-shadows-1600.jpg",
+            "alt": "Sun through bare hardwoods casting long shadows across a groomed snowmobile trail",
+            "position": "50% 60%"
+          }
+        ]
+      },
+      {
+        "id": "winter-stays",
+        "title": "Winter stays",
+        "text": "Places in Stoneham that stay open through the winter, close to the ski trails, snowshoe routes and frozen lakes.",
+        "cards": [
+          {
+            "id": "in-the-trees",
+            "name": "In The Trees",
+            "category": "winter",
+            "kindLabel": "Treehouse stays",
+            "description": "Treehouses on 56 wooded acres on Route 5 in Stoneham, at the edge of the White Mountain National Forest. Two stay open all winter, so you can ski, snowshoe or ride all day and come back to a hot tub and a fire.",
+            "details": [
+              "The Grand Oak sleeps 8, with two bedrooms, two baths and a full kitchen.",
+              "The Spruce Suite is made for two and sleeps up to 4.",
+              "Heat, an antique fireplace and a covered private hot tub, open all winter.",
+              "Plowed, lit parking for snowmobiles and trailers.",
+              "All-wheel or four-wheel drive recommended in deep winter."
+            ],
+            "address": "859 Maine Street (Route 5), Stoneham",
+            "phone": "207-200-1415",
+            "website": "https://inthetreesmaine.com/winter",
+            "websiteLabel": "Winter stays at In The Trees"
+          },
+          {
+            "business": "meadowbrook"
+          }
+        ],
+        "source": "In The Trees details are from its website, December 2026. Check with them before you book.",
+        "photos": []
       }
     ]
   },

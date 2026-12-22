@@ -32,7 +32,9 @@
         </p>
 
         <!-- A topic page (page.focus) with its own listings leaves these out: they only repeat them. -->
-        <section v-if="children.length && !(page.focus && listingGroups.length)" class="section-block" aria-labelledby="explore-more">
+        <SeasonGuide v-if="page.seasons" :seasons="page.seasons" />
+
+        <section v-if="children.length && !page.seasons && !(page.focus && listingGroups.length)" class="section-block" aria-labelledby="explore-more">
           <h2 id="explore-more" class="section-block__title">In this section</h2>
           <ul class="child-links">
             <li v-for="child in children" :key="child.path">
@@ -57,10 +59,28 @@
         >
           <h2 :id="activity.id + '-heading'" class="section-block__title">{{ activity.title }}</h2>
           <p class="activity__text">{{ activity.text }}</p>
-          <ul class="activity__photos">
+          <VideoButton v-if="activity.video" class="activity__video" :video="activity.video" />
+          <ul v-if="activity.cards && activity.cards.length" class="listing-grid activity__cards">
+            <li v-for="card in activityCards(activity)" :key="card.id"><ListingCard :item="card" /></li>
+          </ul>
+          <ul v-if="activity.details && activity.details.length" class="activity__details">
+            <li v-for="(line, i) in activity.details" :key="i">{{ line }}</li>
+          </ul>
+          <p v-if="activity.link || activity.contact" class="activity__links">
+            <a v-if="activity.link" :href="activity.link.href" target="_blank" rel="noopener">
+              <SiteIcon name="globe" :size="18" :stroke-width="2" />
+              {{ activity.link.label }}<span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+            <a v-if="activity.contact" :href="'tel:+1' + activity.contact.replace(/\D/g, '')">
+              <SiteIcon name="phone" :size="18" :stroke-width="2" />
+              {{ activity.contact }}
+            </a>
+          </p>
+          <p v-if="activity.source" class="activity__source">{{ activity.source }}</p>
+          <ul v-if="activity.photos && activity.photos.length" class="activity__photos">
             <li v-for="(photo, i) in activity.photos" :key="photo.src">
               <button type="button" class="activity__photo" :aria-label="'Enlarge photo: ' + photo.alt" @click="enlarge(activity, i, $event.currentTarget)">
-                <img :src="mediaUrl(photo.src)" :alt="photo.alt" width="640" height="480" loading="lazy" decoding="async" />
+                <img :src="mediaUrl(photo.src)" :alt="photo.alt" :style="photo.position ? { objectPosition: photo.position } : null" width="640" height="480" loading="lazy" decoding="async" />
               </button>
             </li>
           </ul>
@@ -151,7 +171,9 @@ import ExploreMap from "~/components/site/ExploreMap.vue";
 import PlacesExplorer from "~/components/site/PlacesExplorer.vue";
 import EventCard from "~/components/site/EventCard.vue";
 import PhotoViewer from "~/components/site/PhotoViewer.vue";
-import { site, pages, navigation, events, contactHref, getPage, getBusiness, mediaUrl, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
+import SeasonGuide from "~/components/site/SeasonGuide.vue";
+import VideoButton from "~/components/site/VideoButton.vue";
+import { site, pages, navigation, events, businesses, contactHref, getPage, getBusiness, mediaUrl, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 import { listingPlace, mapPlace, placesFor } from "~/utils/map-places";
 
@@ -159,7 +181,7 @@ const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
 
 export default {
   name: "SectionPage",
-  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, PlacesExplorer, EventCard, PhotoViewer },
+  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, PlacesExplorer, EventCard, PhotoViewer, SeasonGuide, VideoButton },
   layout: "site",
   asyncData({ route, res }) {
     if (process.server && res && !getPage(route.path) && !getBusiness(route.path)) res.statusCode = 404;
@@ -201,7 +223,8 @@ export default {
     explorerItems() {
       if (!this.page || !this.page.focus) return [];
       const listings = this.page.listings || [];
-      if (!listings.length) return placesFor(this.page.focus.categories).map(mapPlace);
+      // Pins marked exploreOnly show on the Explore map only (e.g. a stay that has its own card on the page).
+      if (!listings.length) return placesFor(this.page.focus.categories).filter((p) => !p.exploreOnly).map(mapPlace);
       const seen = new Set();
       const out = [];
       listings.forEach((l, i) => {
@@ -215,7 +238,7 @@ export default {
     },
     // On pages with other sections (Things to Do's links, Winter's activities) the places get a heading.
     placesHeadingShown() {
-      return !!(this.children.length || (this.page.activities || []).length || this.page.events);
+      return !!(this.children.length || this.page.seasons || (this.page.activities || []).length || this.page.events);
     },
     listingGroups() {
       return (this.page.listings || []).map((l) => {
@@ -234,6 +257,12 @@ export default {
   methods: {
     contactHref,
     mediaUrl,
+    // An activity's cards: a business by id ({ business: "meadowbrook" }) or a card written out in full.
+    activityCards(activity) {
+      return (activity.cards || [])
+        .map((c) => (c.business ? businesses.find((b) => b.id === c.business) : c))
+        .filter(Boolean);
+    },
     // Open an activity's photos large, starting at photo i.
     enlarge(activity, i, returnTo) {
       this.photo = {
@@ -409,11 +438,54 @@ export default {
     padding-right: 16px;
   }
 }
+.activity__video {
+  margin: 0 0 18px;
+}
+/* A link to a section (#nordic-skiing) stops below the sticky site header. */
+.activity {
+  scroll-margin-top: 96px;
+}
 .activity__text {
   max-width: 68ch;
   margin: 0 0 18px;
   font: 400 18px/1.6 var(--font-sans);
   color: var(--ink-soft);
+}
+.activity__cards {
+  max-width: 920px;
+  margin-bottom: 14px;
+}
+.activity__details {
+  max-width: 68ch;
+  margin: 0 0 18px;
+  padding-left: 1.2em;
+  font: 400 17px/1.6 var(--font-sans);
+  color: var(--ink-soft);
+}
+.activity__details li + li {
+  margin-top: 6px;
+}
+.activity__details li::marker {
+  color: var(--green);
+}
+.activity__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 0 0 8px;
+}
+.activity__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--green);
+  font: 600 17px/1.4 var(--font-sans);
+}
+.activity__source {
+  max-width: 68ch;
+  margin: 0 0 18px;
+  color: var(--ink-soft);
+  font: italic 400 14px/1.5 var(--font-sans);
 }
 .activity__photos {
   display: grid;

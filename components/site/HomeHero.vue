@@ -1,5 +1,5 @@
 <template>
-  <!-- Home page hero: a slow crossfade between landscape photos (content/site.json hero.slides),
+  <!-- Home page hero: a slow crossfade between landscape photos (content/site.json hero.carousels: one set for spring to fall, one for winter),
        with the headline fixed on top so it never moves while the photos change.
        Carousel best practice: it holds while the pointer is on its controls, on keyboard focus or in a
        hidden tab, has a pause button,
@@ -61,7 +61,7 @@
         type="button"
         class="hero__pause"
         :aria-label="paused ? 'Play the slideshow' : 'Pause the slideshow'"
-        @click="paused = !paused"
+        @click="togglePlay"
       >
         <SiteIcon :name="paused ? 'play' : 'pause'" :size="14" :stroke-width="2.5" />
       </button>
@@ -85,7 +85,7 @@
 
 <script>
 import SiteIcon from "./SiteIcon.vue";
-import { mediaUrl, mediaSrcset } from "~/utils/content";
+import { mediaUrl, mediaSrcset, heroCarousel } from "~/utils/content";
 
 export default {
   name: "HomeHero",
@@ -101,13 +101,23 @@ export default {
       paused: false,
       hovering: false,
       focused: false,
+      // Pressing Play resumes at once, even though the pointer and focus are still on the button.
+      // Each is ignored only until it leaves: hovering the controls again, or focusing them again
+      // later, pauses the slideshow as usual.
+      ignoreHover: false,
+      ignoreFocus: false,
       hidden: false,
       motion: false, // false until we know the visitor hasn't asked for reduced motion
+      // Which season's slideshow: chosen by the month in Maine, and checked again in the browser.
+      carouselId: heroCarousel(this.hero).id,
     };
   },
   computed: {
+    carousel() {
+      return (this.hero.carousels || []).find((c) => c.id === this.carouselId) || heroCarousel(this.hero);
+    },
     slides() {
-      return this.hero.slides || [];
+      return this.carousel.slides || [];
     },
     interval() {
       return this.hero.interval || 5000;
@@ -118,7 +128,8 @@ export default {
     },
     // Advancing on its own right now?
     running() {
-      return this.motion && this.ready && !this.paused && !this.hovering && !this.focused && !this.hidden && this.slides.length > 1;
+      const held = (this.hovering && !this.ignoreHover) || (this.focused && !this.ignoreFocus);
+      return this.motion && this.ready && !this.paused && !held && !this.hidden && this.slides.length > 1;
     },
   },
   watch: {
@@ -127,6 +138,12 @@ export default {
         clearTimeout(this.timer);
         if (on) this.schedule();
       },
+    },
+    hovering(on) {
+      if (!on) this.ignoreHover = false;
+    },
+    focused(on) {
+      if (!on) this.ignoreFocus = false;
     },
     index(now, before) {
       if (before !== now && !this.leaving.includes(before)) this.leaving.push(before);
@@ -138,6 +155,13 @@ export default {
     },
   },
   mounted() {
+    // A page served just before a new season starts switches to the new slideshow.
+    const now = heroCarousel(this.hero).id;
+    if (now !== this.carouselId) {
+      this.index = 0;
+      this.leaving = [];
+      this.carouselId = now;
+    }
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
     this.motion = !reduce.matches;
     this.paused = reduce.matches; // the button then offers "Play" for anyone who wants it
@@ -154,9 +178,26 @@ export default {
   methods: {
     mediaUrl,
     mediaSrcset,
+    togglePlay() {
+      this.paused = !this.paused;
+      this.ignoreHover = !this.paused && this.hovering;
+      this.ignoreFocus = !this.paused && this.focused;
+    },
     schedule() {
       clearTimeout(this.timer);
-      this.timer = setTimeout(() => this.go(this.index + 1), this.interval);
+      this.timer = setTimeout(() => this.advance(), this.interval);
+    },
+    // Move on only once the next photo has arrived, so a slow connection never fades to a
+    // half-loaded picture; check again shortly if it hasn't.
+    advance() {
+      const next = (this.index + 1) % this.slides.length;
+      const slide = this.$el.querySelectorAll(".hero__slide")[next];
+      const img = slide && slide.querySelector(".hero__image");
+      if (img && !(img.complete && img.naturalWidth)) {
+        this.timer = setTimeout(() => this.running && this.advance(), 300);
+        return;
+      }
+      this.go(this.index + 1);
     },
     go(i) {
       const n = this.slides.length;

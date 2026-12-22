@@ -41,6 +41,7 @@
         :label="config.label"
         :places="visible"
         :selected-id="selectedId"
+        town-outlines
         hide-help
         @select="selectedId = $event"
         @tourend="announcement = `Map back at ${config.start.name}.`"
@@ -57,7 +58,7 @@
           ref="card"
           :key="selected.id"
           :place="selected"
-          :category-label="labelFor(selected.category)"
+          :category-label="selected.kindLabel || labelFor(selected.category)"
           @resize="$refs.map && $refs.map.refresh()"
           @enlarge="photo = $event"
         />

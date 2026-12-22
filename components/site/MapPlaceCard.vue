@@ -24,6 +24,7 @@
           <img
             :src="mediaUrl(p.src)"
             :alt="p.alt"
+            :style="p.position ? { objectPosition: p.position } : null"
             width="640"
             height="480"
             :loading="i === 0 ? 'eager' : 'lazy'"
@@ -63,6 +64,9 @@
         {{ longDate(place.event.date) }}<template v-if="place.event.time"> • {{ place.event.time }}</template>
       </p>
       <p class="map-card__text">{{ place.description }}</p>
+      <ul v-if="place.details && place.details.length" class="map-card__facts">
+        <li v-for="(line, i) in place.details" :key="i">{{ line }}</li>
+      </ul>
       <ul v-if="place.address || place.href || place.website || directions" class="map-card__details">
         <li v-if="place.address">
           <SiteIcon name="map-pin" :size="16" />
@@ -77,15 +81,20 @@
             </small>
           </span>
         </li>
+        <li v-if="place.phone">
+          <SiteIcon name="phone" :size="16" />
+          <a :href="'tel:+1' + place.phone.replace(/\D/g, '')">{{ place.phone }}</a>
+        </li>
         <li v-if="place.website">
           <SiteIcon name="globe" :size="16" />
-          <a :href="place.website" target="_blank" rel="noopener">Visit website<span class="visually-hidden"> of {{ place.name }} (opens in a new tab)</span></a>
+          <a :href="place.website" target="_blank" rel="noopener">{{ place.websiteLabel || "Visit website" }}<span class="visually-hidden"> for {{ place.name }} (opens in a new tab)</span></a>
         </li>
         <li v-if="place.href">
           <SiteIcon name="arrow-right" :size="16" />
           <NuxtLink :to="place.href">More details<span class="visually-hidden"> about {{ place.name }}</span></NuxtLink>
         </li>
       </ul>
+      <p v-if="place.note" class="map-card__source">{{ place.note }}</p>
       <p v-if="credits.length" class="map-card__credits">
         Photos:
         <template v-for="(c, i) in credits">
@@ -285,6 +294,20 @@ export default {
   margin: 0 0 10px;
   font: 400 14.5px/1.45 var(--font-sans);
   color: var(--ink-soft);
+}
+.map-card .map-card__facts {
+  margin: 0 0 10px;
+  padding-left: 1.1em;
+  font: 400 13.5px/1.45 var(--font-sans);
+  color: var(--ink-soft);
+}
+.map-card .map-card__facts li + li {
+  margin-top: 4px;
+}
+.map-card .map-card__source {
+  margin: 8px 0 0;
+  color: var(--ink-soft);
+  font: italic 400 12.5px/1.4 var(--font-sans);
 }
 .map-card .map-card__details {
   list-style: none;

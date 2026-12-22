@@ -15,7 +15,7 @@ import FeatureCards from "~/components/site/FeatureCards.vue";
 import UpcomingEvents from "~/components/site/UpcomingEvents.vue";
 import PromoCard from "~/components/site/PromoCard.vue";
 import features from "~/content/features.json";
-import { site, events, seoHead, mediaUrl, mediaSrcset } from "~/utils/content";
+import { site, events, seoHead, mediaUrl, mediaSrcset, heroCarousel } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 
 export default {
@@ -44,8 +44,8 @@ export default {
       ...this.upcoming.filter((e) => !e.placeholder).map((e) => eventJsonLd(e, site.url)),
     ];
     head.script = [{ hid: "ld-home", type: "application/ld+json", json: ld }];
-    // Only the first slide is needed straight away; the carousel loads the rest after the page.
-    const first = site.hero.slides[0];
+    // Only the first slide of this season's slideshow is needed straight away; the rest load later.
+    const first = heroCarousel(site.hero).slides[0];
     const preload = { hid: "preload-hero", rel: "preload", as: "image", href: mediaUrl(first.image), fetchpriority: "high" };
     if (first.srcset) {
       preload.imagesrcset = mediaSrcset(first.srcset);

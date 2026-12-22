@@ -7,6 +7,7 @@
 // photos is tagged with it, and its card swipes through just those photos.
 import places from "~/content/map-places.json";
 import stories from "~/content/photo-stories.json";
+import landmarks from "~/content/landmarks.json";
 import categories from "~/content/categories.json";
 import { events, CATEGORY_LABELS, businessPath } from "~/utils/content";
 import { upcomingEvents } from "~/utils/events";
@@ -32,8 +33,18 @@ export function placesFor(categoryIds) {
       description: s.story || "Story coming soon.",
       coordinates: s.coordinates,
       photos,
+      // A story for a landmark shares its links and where directions lead.
+      ...landmarkLinks(s.id),
     }));
   return [...storyPins, ...allPlaces().filter((p) => ids.includes(p.category))];
+}
+
+function landmarkLinks(id) {
+  const l = landmarks.find((x) => x.id === id);
+  if (!l) return {};
+  const out = {};
+  for (const k of ["website", "websiteLabel", "directionsTo"]) if (l[k]) out[k] = l[k];
+  return out;
 }
 
 // Topic pages (PlacesExplorer): each listed place as one item for both the list and the map, so a
@@ -72,9 +83,10 @@ export function mapPlace(place) {
   const cat = categories.find((c) => c.id === place.category);
   return {
     ...place,
-    kindLabel: cat ? cat.label : "Place",
+    kindLabel: place.kindLabel || (cat ? cat.label : "Place"),
     photo: place.photo || (first && first.src),
     photoAlt: place.photoAlt || (first && first.alt),
+    photoPosition: place.photoPosition || (first && first.position),
     detailPath: place.href && place.href.startsWith("/") ? place.href : null,
   };
 }
