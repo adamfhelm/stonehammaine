@@ -9,27 +9,20 @@
     "eyebrow": "Stoneham, Maine",
     "title": "Be alive in the western Maine foothills",
     "subtitle": "Secluded lakes, mountain trails and starlit skies, just three hours from Boston. Your bespoke Maine\u00a0escape.",
-    "interval": 3500,
-    "fade": 700,
+    "interval": 4000,
+    "fade": 900,
     "slides": [
-      {
-        "image": "media/pictures/cover-lake-boathouse-2400.jpg",
-        "srcset": [
-          { "src": "media/pictures/cover-lake-boathouse-1200.jpg", "width": 1200 },
-          { "src": "media/pictures/cover-lake-boathouse-1800.jpg", "width": 1800 },
-          { "src": "media/pictures/cover-lake-boathouse-2400.jpg", "width": 2400 }
-        ],
-        "width": 2400,
-        "height": 1800,
-        "position": "50% 42%",
-        "mobilePosition": "78% 50%",
-        "alt": "Calm lake reflecting forested hills under a clear blue sky, with a small boathouse among the trees on the shore"
-      },
       {
         "image": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg",
         "srcset": [
-          { "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-900.jpg", "width": 900 },
-          { "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg", "width": 1600 }
+          {
+            "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-900.jpg",
+            "width": 900
+          },
+          {
+            "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg",
+            "width": 1600
+          }
         ],
         "width": 1600,
         "height": 900,
@@ -39,10 +32,39 @@
         "alt": "Virginia Lake on a still autumn evening, reflecting low mountains in fall color"
       },
       {
+        "image": "media/pictures/lakes/keewaydin-kayak-clouds-2400.jpg",
+        "srcset": [
+          {
+            "src": "media/pictures/lakes/keewaydin-kayak-clouds-1200.jpg",
+            "width": 1200
+          },
+          {
+            "src": "media/pictures/lakes/keewaydin-kayak-clouds-1800.jpg",
+            "width": 1800
+          },
+          {
+            "src": "media/pictures/lakes/keewaydin-kayak-clouds-2400.jpg",
+            "width": 2400
+          }
+        ],
+        "width": 2400,
+        "height": 1800,
+        "position": "50% 100%",
+        "mobilePosition": "78% 100%",
+        "caption": "Keewaydin Lake, Stoneham",
+        "alt": "The yellow bow of a kayak gliding across Keewaydin Lake, with wooded hills and summer clouds mirrored in the still water"
+      },
+      {
         "image": "media/pictures/stories/rattlesnake-pool-falls-1600.jpg",
         "srcset": [
-          { "src": "media/pictures/stories/rattlesnake-pool-falls-640.jpg", "width": 480 },
-          { "src": "media/pictures/stories/rattlesnake-pool-falls-1600.jpg", "width": 1200 }
+          {
+            "src": "media/pictures/stories/rattlesnake-pool-falls-640.jpg",
+            "width": 480
+          },
+          {
+            "src": "media/pictures/stories/rattlesnake-pool-falls-1600.jpg",
+            "width": 1200
+          }
         ],
         "width": 1200,
         "height": 1600,
@@ -54,8 +76,14 @@
       {
         "image": "media/pictures/stories/eastman-hill-autumn-1600.jpg",
         "srcset": [
-          { "src": "media/pictures/stories/eastman-hill-autumn-640.jpg", "width": 640 },
-          { "src": "media/pictures/stories/eastman-hill-autumn-1600.jpg", "width": 1600 }
+          {
+            "src": "media/pictures/stories/eastman-hill-autumn-640.jpg",
+            "width": 640
+          },
+          {
+            "src": "media/pictures/stories/eastman-hill-autumn-1600.jpg",
+            "width": 1600
+          }
         ],
         "width": 1600,
         "height": 1200,
