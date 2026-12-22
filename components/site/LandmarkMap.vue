@@ -105,6 +105,12 @@ export default {
     places: { type: Array, default: () => [] },
     selectedId: { type: String, default: null },
     hideHelp: { type: Boolean, default: false }, // the parent shows the help text itself
+    // Linked lists (PlacesExplorer): the pin to highlight while its card is pointed at, whether the
+    // chosen place gets the card on the map or is shown elsewhere (the swipe cards on phones), and
+    // how much of the map's bottom edge those cards cover.
+    highlightId: { type: String, default: null },
+    noPopup: { type: Boolean, default: false },
+    padBottom: { type: Number, default: 0 },
   },
   data() {
     return { failed: false, preview: null };
@@ -125,6 +131,12 @@ export default {
   watch: {
     places() {
       this.drawPins();
+    },
+    highlightId() {
+      this.paintPins();
+    },
+    noPopup() {
+      this.showSelected();
     },
     selectedId(id, old) {
       this.hidePreview();
@@ -211,6 +223,8 @@ export default {
     this.tourLayer = L.layerGroup().addTo(map);
     // Pins that would overlap at the new zoom are grouped again.
     map.on("zoomend", () => this.cluster());
+    // Which places are in view after every move or zoom, for lists that follow the map.
+    map.on("moveend", () => this.reportView());
     // The hover preview: only where there's a real pointer that can hover (not touch screens, where
     // a tap already opens the card). It goes away whenever the map moves or the selection changes.
     this.canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
@@ -296,8 +310,14 @@ export default {
           riseOnHover: true,
         });
         marker.on("click", () => this.choose(place.id));
-        marker.on("mouseover", () => this.showPreview(place, marker));
-        marker.on("mouseout", () => this.hidePreviewSoon());
+        marker.on("mouseover", () => {
+          this.showPreview(place, marker);
+          this.$emit("hover", place.id);
+        });
+        marker.on("mouseout", () => {
+          this.hidePreviewSoon();
+          this.$emit("hover", null);
+        });
         marker.on("add", () => {
           const el = marker.getElement();
           el.setAttribute("role", "button");
@@ -314,7 +334,10 @@ export default {
         this.placeMarkers.push({ id: place.id, name: place.name, marker });
       }
       this.cluster();
-      if (this.markers.size) {
+      // A hidden map (the list view on phones) has no size to fit to: fitAll() runs once it shows.
+      if (!this.map.getSize().x) {
+        this.map.setView([this.center.lat, this.center.lng], this.zoom, { animate: false });
+      } else if (this.markers.size) {
         const bounds = L.latLngBounds([...this.markers.values()].map((m) => m.getLatLng()));
         this.map.flyToBounds(bounds, { padding: [70, 70], maxZoom: 13, duration: 0.6 });
       } else {
@@ -332,6 +355,7 @@ export default {
       this.pinLayer.clearLayers();
       const NEAR = 30;
       const groups = [];
+      this.clusterPins = [];
       for (const item of this.placeMarkers) {
         const point = map.latLngToLayerPoint(item.marker.getLatLng());
         const group = item.id !== this.selectedId && groups.find((g) => !g.selected && g.point.distanceTo(point) < NEAR);
@@ -364,6 +388,24 @@ export default {
           });
         });
         pin.addTo(this.pinLayer);
+        this.clusterPins.push({ ids: group.items.map((i) => i.id), pin });
+      }
+      this.paintPins();
+    },
+    // Pins are drawn afresh on every cluster(), so their states go back on each time: the chosen
+    // pin, and the highlighted one (or the numbered pin holding it).
+    paintPins() {
+      if (!this.markers) return;
+      for (const [id, m] of this.markers) {
+        const el = m.getElement();
+        if (!el) continue;
+        el.classList.toggle("map-pin--active", id === this.selectedId);
+        el.classList.toggle("map-pin--hot", id === this.highlightId);
+        m.setZIndexOffset(id === this.highlightId || id === this.selectedId ? 1000 : 0);
+      }
+      for (const { ids, pin } of this.clusterPins || []) {
+        const el = pin.getElement();
+        if (el) el.classList.toggle("map-cluster--hot", ids.includes(this.highlightId));
       }
     },
     showSelected() {
@@ -393,6 +435,12 @@ export default {
       const marker = this.selectedId && this.markers.get(this.selectedId);
       if (!marker) {
         this.map.closePopup(this.popup);
+        return;
+      }
+      // The place's card is shown outside the map: just bring its pin into the open part of the map.
+      if (this.noPopup) {
+        this.map.closePopup(this.popup);
+        this.map.panInside(marker.getLatLng(), { paddingTopLeft: [40, 60], paddingBottomRight: [40, 40 + this.padBottom] });
         return;
       }
       // Wait for Vue to render the new card into the slot before showing it.
@@ -605,6 +653,28 @@ export default {
       if (!this.markers) return;
       for (const id of [...this.markers.keys()]) if (id.startsWith("town:")) this.markers.delete(id);
     },
+    // The places whose pins are in the open part of the map (not under cards along the bottom).
+    // A hidden map has no size, so it reports nothing rather than "no places".
+    reportView() {
+      if (!this.map || !this.placeMarkers) return;
+      const size = this.map.getSize();
+      if (!size.x || !size.y) return;
+      const bounds = this.L.latLngBounds(
+        this.map.containerPointToLatLng([0, Math.max(0, size.y - this.padBottom)]),
+        this.map.containerPointToLatLng([size.x, 0])
+      );
+      this.$emit("inview", this.placeMarkers.filter(({ marker }) => bounds.contains(marker.getLatLng())).map(({ id }) => id));
+    },
+    // The map was hidden or changed size (switching views): measure it again.
+    resize() {
+      if (this.map) this.map.invalidateSize({ animate: false });
+    },
+    // Fit every pin in view, clear of the cards along the bottom.
+    fitAll() {
+      if (!this.map || !this.markers || !this.markers.size) return;
+      const bounds = this.L.latLngBounds([...this.markers.values()].map((m) => m.getLatLng()));
+      this.map.fitBounds(bounds, { paddingTopLeft: [50, 60], paddingBottomRight: [50, 50 + this.padBottom], maxZoom: 13, animate: false });
+    },
     // Re-measure the popup after its card's image loads, so it pans fully into view.
     refresh() {
       if (this.popup && this.map && this.map.hasLayer(this.popup)) {
@@ -671,6 +741,12 @@ export default {
   background: #1e3a22;
   border-color: #e0a526;
 }
+.map-cluster--hot {
+  background: #1e3a22;
+  border-color: #e0a526;
+  /* A ring, not a transform: Leaflet positions the pin with transform. */
+  box-shadow: 0 0 0 4px rgba(224, 165, 38, 0.45), 0 2px 8px rgba(0, 0, 0, 0.35);
+}
 .map-cluster:focus-visible {
   outline: 3px solid #e0a526;
   outline-offset: 2px;
@@ -680,10 +756,17 @@ export default {
 .map-pin__icon {
   transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
-.map-pin:hover .map-pin__shape {
+.map-pin:hover .map-pin__shape,
+.map-pin--hot .map-pin__shape {
   transform: translateY(-6px) scale(1.12);
 }
-.map-pin:hover .map-pin__icon {
+.map-pin--hot .map-pin__shape {
+  fill: #1e3a22;
+  stroke: #e0a526;
+  stroke-width: 3;
+}
+.map-pin:hover .map-pin__icon,
+.map-pin--hot .map-pin__icon {
   transform: translateY(-6px) scale(1.12);
 }
 .map-pin__shape {

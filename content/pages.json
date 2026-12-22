@@ -13,12 +13,12 @@
     "children": ["/explore/landmarks", "/explore/scenic-spots", "/explore/getting-here"]
   },
   "/explore/landmarks": {
-    "focus": { "categories": ["hiking", "lakes", "scenic"], "toggle": true },
+    "focus": { "categories": ["hiking", "lakes", "scenic"] },
     "title": "Places to See",
     "parent": "/explore",
     "complete": true,
     "intro": "Summits, trails, lakes and viewpoints in and around Stoneham.",
-    "listings": [{ "source": "landmarks", "heading": "Summits, trails, lakes and viewpoints" }]
+    "listings": [{ "source": "landmarks" }]
   },
   "/explore/scenic-spots": {
     "focus": { "categories": ["scenic"] },
