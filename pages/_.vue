@@ -75,29 +75,9 @@
           <p v-else class="empty">No upcoming events are listed yet.</p>
         </section>
 
-        <!-- Cards / map switch (page.focus.toggle): two toggle buttons, the choice kept in ?view=map.
-             The cards stay in the page while the map shows, so search engines still see them. -->
-        <div v-if="toggleable" class="view-bar">
-          <p class="view-bar__count">
-            <template v-if="view === 'map'">{{ mapCount }} {{ mapCount === 1 ? "place" : "places" }} on the map</template>
-            <template v-else>{{ cardCount }} {{ cardCount === 1 ? "place" : "places" }}</template>
-          </p>
-          <div class="view-switch" role="group" aria-label="View as">
-            <button type="button" class="view-switch__btn" :aria-pressed="String(view === 'cards')" @click="setView('cards')">
-              <SiteIcon name="layout-grid" :size="18" :stroke-width="2" />
-              Cards
-            </button>
-            <button type="button" class="view-switch__btn" :aria-pressed="String(view === 'map')" @click="setView('map')">
-              <SiteIcon name="map" :size="18" :stroke-width="2" />
-              Map
-            </button>
-          </div>
-          <p class="visually-hidden" aria-live="polite">{{ viewAnnouncement }}</p>
-        </div>
 
         <section
-          v-for="(group, gi) in listingGroups"
-          v-show="!toggleable || view === 'cards'"
+          v-for="(group, gi) in page.focus ? [] : listingGroups"
           :key="gi"
           class="section-block"
           :aria-labelledby="'listings-' + gi"
@@ -109,17 +89,13 @@
           <p v-else class="empty">Nothing listed here yet.</p>
         </section>
 
-        <!-- Topic pages: the businesses and places come first, then a map of only this topic's pins. -->
-        <section
-          v-if="page.focus && (!toggleable || view === 'map')"
-          class="section-block"
-          :class="{ 'section-block--map-view': toggleable }"
-          aria-labelledby="focus-map-heading"
-        >
-          <h2 id="focus-map-heading" class="section-block__title" :class="{ 'visually-hidden': toggleable }">
-            {{ page.focus.heading || "On the map" }}
+        <!-- Topic pages (page.focus): their places as a list and a map together (PlacesExplorer): side by
+             side on computers; on phones a list with a floating Map button, and swipe cards over the map. -->
+        <section v-if="page.focus" class="section-block" aria-labelledby="places-heading">
+          <h2 id="places-heading" class="section-block__title" :class="{ 'visually-hidden': !placesHeadingShown }">
+            {{ page.focus.heading || "Places on the map" }}
           </h2>
-          <FocusMap :categories="page.focus.categories" :label="`Topographic map: ${page.title}`" />
+          <PlacesExplorer :items="explorerItems" :label="`Topographic map: ${page.title}`" />
         </section>
       </div>
       <PhotoViewer :photo="photo" @close="photo = null" />
@@ -172,32 +148,25 @@ import SiteLink from "~/components/site/SiteLink.vue";
 import ListingCard from "~/components/site/ListingCard.vue";
 import BusinessDetail from "~/components/site/BusinessDetail.vue";
 import ExploreMap from "~/components/site/ExploreMap.vue";
-import FocusMap from "~/components/site/FocusMap.vue";
+import PlacesExplorer from "~/components/site/PlacesExplorer.vue";
 import EventCard from "~/components/site/EventCard.vue";
 import PhotoViewer from "~/components/site/PhotoViewer.vue";
 import { site, pages, navigation, events, contactHref, getPage, getBusiness, mediaUrl, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
-import { placesFor } from "~/utils/map-places";
+import { listingPlace, mapPlace, placesFor } from "~/utils/map-places";
 
 const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
 
 export default {
   name: "SectionPage",
-  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, FocusMap, EventCard, PhotoViewer },
+  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, PlacesExplorer, EventCard, PhotoViewer },
   layout: "site",
   asyncData({ route, res }) {
     if (process.server && res && !getPage(route.path) && !getBusiness(route.path)) res.statusCode = 404;
     return {};
   },
   data() {
-    return { photo: null, view: this.$route.query.view === "map" ? "map" : "cards", viewAnnouncement: "" };
-  },
-  watch: {
-    // Another page, or a link with ?view= while here: take the view from the address.
-    $route(to) {
-      this.view = to.query.view === "map" ? "map" : "cards";
-      this.viewAnnouncement = "";
-    },
+    return { photo: null };
   },
   computed: {
     path() {
@@ -228,14 +197,25 @@ export default {
       const list = upcomingEvents(events, this.page.events || {});
       return this.page.hideSamples ? list.filter((e) => !e.placeholder) : list;
     },
-    toggleable() {
-      return !!(this.page && this.page.focus && this.page.focus.toggle);
+    // A topic page's places: its listings (each once), or without listings its map pins.
+    explorerItems() {
+      if (!this.page || !this.page.focus) return [];
+      const listings = this.page.listings || [];
+      if (!listings.length) return placesFor(this.page.focus.categories).map(mapPlace);
+      const seen = new Set();
+      const out = [];
+      listings.forEach((l, i) => {
+        for (const item of this.listingGroups[i].items) {
+          if (seen.has(item.id)) continue;
+          seen.add(item.id);
+          out.push(listingPlace(item, l.source));
+        }
+      });
+      return out;
     },
-    cardCount() {
-      return this.listingGroups.reduce((n, g) => n + g.items.length, 0);
-    },
-    mapCount() {
-      return this.toggleable ? placesFor(this.page.focus.categories).length : 0;
+    // On pages with other sections (Things to Do's links, Winter's activities) the places get a heading.
+    placesHeadingShown() {
+      return !!(this.children.length || (this.page.activities || []).length || this.page.events);
     },
     listingGroups() {
       return (this.page.listings || []).map((l) => {
@@ -252,17 +232,6 @@ export default {
     },
   },
   methods: {
-    // Switch between the cards and the map, keeping the choice in the address so it can be shared
-    // and survives a reload. history.replaceState, not the router, which would scroll to the top.
-    setView(view) {
-      if (view === this.view) return;
-      this.view = view;
-      this.viewAnnouncement = view === "map" ? "Showing the map." : "Showing the cards.";
-      const url = new URL(window.location.href);
-      if (view === "map") url.searchParams.set("view", "map");
-      else url.searchParams.delete("view");
-      window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
-    },
     contactHref,
     mediaUrl,
     // Open an activity's photos large, starting at photo i.
@@ -359,70 +328,6 @@ export default {
 }
 .section-block {
   margin-bottom: 44px;
-}
-/* ---- cards / map view switch ---- */
-.view-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 20px;
-  margin-bottom: 22px;
-}
-.view-bar__count {
-  margin: 0;
-  color: var(--ink-soft);
-  font: 600 16px/1.3 var(--font-sans);
-}
-.view-switch {
-  display: inline-flex;
-  padding: 4px;
-  border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  background: #fff;
-}
-.view-switch__btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 44px; /* comfortable touch target */
-  padding: 0 20px;
-  border: 0;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--green);
-  font: 600 16px/1 var(--font-sans);
-  cursor: pointer;
-  transition: background-color 0.15s ease, color 0.15s ease;
-}
-.view-switch__btn:hover {
-  background: var(--green-tint);
-}
-.view-switch__btn[aria-pressed="true"] {
-  background: var(--green);
-  color: #fff;
-}
-.view-switch__btn:focus-visible {
-  outline: 3px solid var(--gold, #e0a526);
-  outline-offset: 2px;
-}
-@media (max-width: 600px) {
-  .view-switch {
-    flex: 1 1 100%;
-  }
-  .view-switch__btn {
-    flex: 1;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .view-switch__btn {
-    transition: none;
-  }
-}
-/* The map view gets the room the cards had. */
-.section-block--map-view .focus-map .landmark-map__canvas {
-  height: clamp(440px, 72vh, 720px);
 }
 .section-block__title {
   margin: 0 0 18px;

@@ -7,7 +7,8 @@
 // photos is tagged with it, and its card swipes through just those photos.
 import places from "~/content/map-places.json";
 import stories from "~/content/photo-stories.json";
-import { events } from "~/utils/content";
+import categories from "~/content/categories.json";
+import { events, CATEGORY_LABELS, businessPath } from "~/utils/content";
 import { upcomingEvents } from "~/utils/events";
 
 export function allPlaces() {
@@ -33,4 +34,47 @@ export function placesFor(categoryIds) {
       photos,
     }));
   return [...storyPins, ...allPlaces().filter((p) => ids.includes(p.category))];
+}
+
+// Topic pages (PlacesExplorer): each listed place as one item for both the list and the map, so a
+// card and its pin are always the same thing.
+//  - A landmark (content/landmarks.json) gets the photos of its photo story (same id) for its map card.
+//  - A business (content/businesses.json) gets the photos and pin of its map place (same id).
+//  - Pages without listings (Things to Do, Winter) use their map pins as the list.
+const LANDMARK_PIN = { summit: "hiking", trail: "hiking", lake: "lakes", scenic: "scenic" };
+const BUSINESS_PIN = { lodging: "lodging", dining: "dining", shop: "shops", outfitter: "lakes" };
+
+export function listingPlace(item, source) {
+  if (source === "landmarks") {
+    const story = stories.find((s) => s.id === item.id);
+    return {
+      ...item,
+      kindLabel: CATEGORY_LABELS[item.category] || "Place",
+      category: LANDMARK_PIN[item.category] || "scenic", // the pin's icon
+      photos: story ? story.photos : item.photo ? [{ src: item.photo, alt: item.photoAlt || item.name }] : [],
+    };
+  }
+  const pin = places.find((p) => p.id === item.id);
+  const detailPath = businessPath(item);
+  return {
+    ...item,
+    kindLabel: CATEGORY_LABELS[item.category] || "Place",
+    category: (pin && pin.category) || BUSINESS_PIN[item.category] || "shops",
+    coordinates: item.coordinates || (pin && pin.coordinates),
+    photos: pin && pin.photos && pin.photos.length ? pin.photos : item.photo ? [{ src: item.photo, alt: item.photoAlt || item.name }] : [],
+    detailPath,
+    href: detailPath || (pin && pin.href),
+  };
+}
+
+export function mapPlace(place) {
+  const first = (place.photos || [])[0];
+  const cat = categories.find((c) => c.id === place.category);
+  return {
+    ...place,
+    kindLabel: cat ? cat.label : "Place",
+    photo: place.photo || (first && first.src),
+    photoAlt: place.photoAlt || (first && first.alt),
+    detailPath: place.href && place.href.startsWith("/") ? place.href : null,
+  };
 }
