@@ -137,6 +137,75 @@
     "coordinates": {
       "lat": 44.2136,
       "lng": -70.5423
+    },
+    "guide": {
+      "description": "A lakeside mill town with one of Maine's best small downtowns: a brick Main Street of shops and the restored Norway Opera House, with Lake Pennesseewassee and miles of farm trails just outside town.",
+      "photo": "media/pictures/towns/norway/lake-pennesseewassee-800.jpg",
+      "photoLarge": "media/pictures/towns/norway/lake-pennesseewassee-2000.jpg",
+      "photoAlt": "Lake Pennesseewassee in Norway on a summer day: calm water, a swim float by a wooded point and forested hills under big clouds",
+      "credit": {
+        "author": "Ernest McGray, Jr.",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Pennesseewassee,_Norway,_Maine_(14733924896).jpg"
+      },
+      "highlights": [
+        {
+          "id": "woods-maine-shop",
+          "name": "The Woods Maine Shop",
+          "description": "Maine-inspired gifts and apparel for camp, lake and home, in a big space in the historic Norway Opera House.",
+          "address": "400 Main St, Norway, ME",
+          "website": "https://thewoodsmaineshop.com",
+          "photo": "media/pictures/towns/norway/opera-house-320.jpg",
+          "photoAlt": "The Norway Opera House, a tall red-brick building with a clock tower on Main Street",
+          "credit": {
+            "author": "Magicpiano",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:NorwayME_OperaHouse.jpg"
+          }
+        },
+        {
+          "id": "norway-brewing",
+          "name": "Norway Brewing Company",
+          "description": "A downtown brewpub with its own beers on tap and a full menu, just off Route 26.",
+          "address": "237 Main St, Norway, ME",
+          "website": "https://www.norwaybrewing.com",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "roberts-farm-preserve",
+          "name": "Roberts Farm Preserve",
+          "description": "Western Foothills Land Trust's old farm above Norway Lake, with miles of trails for hiking, groomed Nordic skiing and snowshoeing, and trails into downtown.",
+          "address": "Roberts Rd, Norway, ME",
+          "website": "https://www.wfltmaine.org",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "fiber-and-vine",
+          "name": "Fiber & Vine",
+          "description": "A yarn shop and wine shop in one, also in the Norway Opera House, with free wine tastings on First Fridays.",
+          "address": "402 Main St, Norway, ME",
+          "website": "https://www.fiberandvine.com",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "handmade-maine",
+          "name": "Handmade Maine",
+          "description": "A Main Street gift shop with work from more than 140 Maine artisans: pottery, jewelry, art, home goods, and bath and body products made in the shop.",
+          "address": "414 Main St, Norway, ME",
+          "website": "https://shophandmademaine.com",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        }
+      ]
     }
   },
   {
@@ -146,6 +215,148 @@
     "coordinates": {
       "lat": 44.0544,
       "lng": -70.7089
+    },
+    "guide": {
+      "description": "A lively lake town on Highland and Long Lakes, at the foot of Pleasant Mountain, with shops, pubs and good dinners along Main Street.",
+      "photo": "media/pictures/towns/bridgton/bridgton-main-street-800.jpg",
+      "photoLarge": "media/pictures/towns/bridgton/bridgton-main-street-2000.jpg",
+      "photoAlt": "Downtown Bridgton on a sunny summer day: white clapboard storefronts with awnings at a Main Street corner",
+      "credit": {
+        "author": "Dougtone",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bridgton,_Maine_June_2013_-_01.jpg"
+      },
+      "highlights": [
+        {
+          "id": "pleasant-mountain",
+          "name": "Pleasant Mountain",
+          "description": "Maine's oldest major ski area, opened in 1938, with night skiing six nights a week, and hiking trails to the summit in summer and fall.",
+          "address": "119 Mountain Rd, Bridgton, ME",
+          "website": "https://www.pleasantmountain.com",
+          "photo": "media/pictures/towns/bridgton/pleasant-mountain-320.jpg",
+          "photoAlt": "Pleasant Mountain's ski trails reflected in still Moose Pond",
+          "credit": {
+            "author": "Stevage",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "source": "https://commons.wikimedia.org/wiki/File:Shawnee_Peak_Stevage.jpg"
+          }
+        },
+        {
+          "id": "renys",
+          "name": "Renys",
+          "description": "\"A Maine Adventure\": the family-owned Maine department store, with outdoor clothing, footwear, gifts and Maine-made food.",
+          "address": "151 Main St, Bridgton, ME",
+          "website": "https://www.renys.com/bridgton",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "the-last-chair",
+          "name": "The Last Chair",
+          "description": "A ski-themed gastropub, formerly Standard Gastropub, with more than 200 craft beers and après-ski food, barbecue and burgers.",
+          "address": "233 Main St, Bridgton, ME",
+          "website": "https://thelastchair.com",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "queens-head",
+          "name": "Queen's Head Pub",
+          "description": "Upscale pub food, 22 taps of Maine craft beer, whiskey and cocktails, with live music and outdoor seating.",
+          "address": "1 Portland Rd, Bridgton, ME",
+          "website": null,
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "pondicherry-house",
+          "name": "Pondicherry House",
+          "description": "Modern American cooking from a wood-fired kitchen and bar, made with local and seasonal ingredients.",
+          "address": "2 Cottage St, Bridgton, ME",
+          "website": "https://www.pondicherryhouse.com",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "rhinestone-room",
+          "name": "The Rhinestone Room",
+          "description": "A small lounge for craft cocktails, mocktails and beer, with live music some nights. Closed Sunday and Monday.",
+          "address": "18B Depot St, Bridgton, ME",
+          "website": "https://www.therhinestoneroom.com",
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "lovell",
+    "name": "Lovell",
+    "drive": "about 20 minutes",
+    "coordinates": {
+      "lat": 44.127,
+      "lng": -70.892
+    },
+    "guide": {
+      "description": "Stoneham's neighbor to the south, along Kezar Lake, with farm stands, galleries and Greater Lovell Land Trust trails, and views across the water to the White Mountains.",
+      "photo": "media/pictures/stories/eastman-hill-autumn-640.jpg",
+      "photoLarge": "media/pictures/stories/eastman-hill-autumn-1600.jpg",
+      "photoAlt": "Late-autumn view from Eastman Hill in Lovell: a big maple, an old stone wall and an open field, with morning fog in the valley and the White Mountains on the horizon",
+      "credit": null,
+      "highlights": [
+        {
+          "id": "fly-away-farm",
+          "name": "Fly Away Farm",
+          "description": "A family farm on Route 5 with an indoor farm stand: meats, eggs, in-season produce, flowers, baked goods and maple syrup, grown with organic practices. Call ahead: (207) 446-7352.",
+          "address": "993 1/2 Main St, Center Lovell, ME",
+          "website": null,
+          "photo": "",
+          "photoAlt": "",
+          "credit": null
+        },
+        {
+          "id": "harvest-gold-gallery",
+          "name": "Harvest Gold Gallery",
+          "description": "Fine American crafts, original art and jewelry made on the premises, in seven rooms looking over Kezar Lake.",
+          "address": "1082 Main St, Center Lovell, ME",
+          "website": "https://www.harvestgoldgallery.com",
+          "photo": "media/pictures/shops/harvest-gold/garden-dog-sculpture-640.jpg",
+          "photoAlt": "A rust-colored steel dog sculpture on the lawn at Harvest Gold Gallery, with Kezar Lake beyond",
+          "credit": null
+        },
+        {
+          "id": "lord-hill",
+          "name": "Lord Hill and Horseshoe Pond",
+          "description": "A Greater Lovell Land Trust hike to open ledges with views over Horseshoe Pond to the White Mountains. Trailhead off Foxboro Road.",
+          "address": "Horseshoe Pond Rd, Lovell, ME",
+          "website": "https://www.gllt.org/hikingtrails",
+          "photo": "media/pictures/stories/lord-hill-winter-view-900.jpg",
+          "photoAlt": "Frozen Horseshoe Pond curving through evergreen forest, seen from the ledges of Lord Hill",
+          "credit": null
+        },
+        {
+          "id": "lodge-at-pleasant-point",
+          "name": "The Lodge at Pleasant Point",
+          "description": "A historic inn among tall pines on Kezar Lake, with a lakeside dining room. Call ahead for hours.",
+          "address": "Pleasant Point Rd, Lovell, ME",
+          "website": "https://www.thelodgeatpleasantpoint.com",
+          "photo": "media/pictures/dining/pleasant-point/lodge-porch-640.jpg",
+          "photoAlt": "The Lodge at Pleasant Point, a big shingled inn with a wraparound porch among tall pines",
+          "credit": {
+            "author": "Pleasant Point Inn",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "source": "https://www.flickr.com/photos/27089484@N04/2547609523"
+          }
+        }
+      ]
     }
   }
 ]

@@ -69,8 +69,10 @@ export function getBusiness(path) {
   return businesses.find((b) => businessPath(b) === p) || null;
 }
 
-export function listingsFor({ source, categories }) {
-  const list = sources[source] || [];
+export function listingsFor({ source, categories, exclude }) {
+  let list = sources[source] || [];
+  // exclude: ids that belong on another page (e.g. summits listed under Things to Do, not Places to See).
+  if (exclude && exclude.length) list = list.filter((i) => !exclude.includes(i.id));
   return categories && categories.length ? list.filter((i) => categories.includes(i.category)) : list;
 }
 
@@ -121,4 +123,17 @@ export function seoHead({ title, description, path, image }) {
     ],
     link: [{ hid: "canonical", rel: "canonical", href: url }],
   };
+}
+
+// The month (1-12) in Maine right now, whatever time zone the server or visitor is in.
+export function maineMonth(date = new Date()) {
+  const m = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "numeric" }).format(date);
+  return Number(m);
+}
+
+// The home slideshow for this time of year: site.json hero.carousels, each with the months it runs.
+export function heroCarousel(hero, date = new Date()) {
+  const carousels = hero.carousels || [];
+  const month = maineMonth(date);
+  return carousels.find((c) => c.months.includes(month)) || carousels[0] || { id: "default", slides: hero.slides || [] };
 }

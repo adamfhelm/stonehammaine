@@ -9,88 +9,217 @@
     "eyebrow": "Stoneham, Maine",
     "title": "Be alive in the western Maine foothills",
     "subtitle": "Secluded lakes, mountain trails and starlit skies, just three hours from Boston. Your bespoke Maine\u00a0escape.",
-    "interval": 4000,
-    "fade": 900,
-    "slides": [
+    "interval": 2500,
+    "fade": 500,
+    "carousels": [
       {
-        "image": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg",
-        "srcset": [
+        "id": "spring-summer-fall",
+        "months": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "slides": [
           {
-            "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-900.jpg",
-            "width": 900
+            "image": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg",
+            "srcset": [
+              {
+                "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-900.jpg",
+                "width": 900
+              },
+              {
+                "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg",
+                "width": 1600
+              }
+            ],
+            "width": 1600,
+            "height": 900,
+            "position": "50% 55%",
+            "mobilePosition": "62% 50%",
+            "caption": "Virginia Lake, Stoneham",
+            "alt": "Virginia Lake on a still autumn evening, reflecting low mountains in fall color"
           },
           {
-            "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg",
-            "width": 1600
+            "image": "media/pictures/lakes/keewaydin-kayak-clouds-2400.jpg",
+            "srcset": [
+              {
+                "src": "media/pictures/lakes/keewaydin-kayak-clouds-1200.jpg",
+                "width": 1200
+              },
+              {
+                "src": "media/pictures/lakes/keewaydin-kayak-clouds-1800.jpg",
+                "width": 1800
+              },
+              {
+                "src": "media/pictures/lakes/keewaydin-kayak-clouds-2400.jpg",
+                "width": 2400
+              }
+            ],
+            "width": 2400,
+            "height": 1800,
+            "position": "50% 100%",
+            "mobilePosition": "78% 100%",
+            "caption": "Keewaydin Lake, Stoneham",
+            "alt": "The yellow bow of a kayak gliding across Keewaydin Lake, with wooded hills and summer clouds mirrored in the still water"
+          },
+          {
+            "image": "media/pictures/stories/rattlesnake-pool-falls-1600.jpg",
+            "srcset": [
+              {
+                "src": "media/pictures/stories/rattlesnake-pool-falls-640.jpg",
+                "width": 480
+              },
+              {
+                "src": "media/pictures/stories/rattlesnake-pool-falls-1600.jpg",
+                "width": 1200
+              }
+            ],
+            "width": 1200,
+            "height": 1600,
+            "position": "50% 48%",
+            "mobilePosition": "55% 45%",
+            "caption": "Rattlesnake Pool, Stoneham",
+            "alt": "Rattlesnake Pool: clear emerald-green water below a small waterfall, between smooth granite ledges and tall trees"
+          },
+          {
+            "image": "media/pictures/stories/eastman-hill-autumn-1600.jpg",
+            "srcset": [
+              {
+                "src": "media/pictures/stories/eastman-hill-autumn-640.jpg",
+                "width": 640
+              },
+              {
+                "src": "media/pictures/stories/eastman-hill-autumn-1600.jpg",
+                "width": 1600
+              }
+            ],
+            "width": 1600,
+            "height": 1200,
+            "position": "50% 62%",
+            "mobilePosition": "70% 55%",
+            "caption": "Eastman Hill, Lovell",
+            "alt": "Late-autumn view from Eastman Hill in Lovell: a big maple, an old stone wall and an open field, with morning fog in the valley and the White Mountains on the horizon"
           }
-        ],
-        "width": 1600,
-        "height": 900,
-        "position": "50% 55%",
-        "mobilePosition": "62% 50%",
-        "caption": "Virginia Lake, Stoneham",
-        "alt": "Virginia Lake on a still autumn evening, reflecting low mountains in fall color"
+        ]
       },
       {
-        "image": "media/pictures/lakes/keewaydin-kayak-clouds-2400.jpg",
-        "srcset": [
-          {
-            "src": "media/pictures/lakes/keewaydin-kayak-clouds-1200.jpg",
-            "width": 1200
-          },
-          {
-            "src": "media/pictures/lakes/keewaydin-kayak-clouds-1800.jpg",
-            "width": 1800
-          },
-          {
-            "src": "media/pictures/lakes/keewaydin-kayak-clouds-2400.jpg",
-            "width": 2400
-          }
+        "id": "winter",
+        "months": [
+          12,
+          1,
+          2
         ],
-        "width": 2400,
-        "height": 1800,
-        "position": "50% 100%",
-        "mobilePosition": "78% 100%",
-        "caption": "Keewaydin Lake, Stoneham",
-        "alt": "The yellow bow of a kayak gliding across Keewaydin Lake, with wooded hills and summer clouds mirrored in the still water"
-      },
-      {
-        "image": "media/pictures/stories/rattlesnake-pool-falls-1600.jpg",
-        "srcset": [
+        "slides": [
           {
-            "src": "media/pictures/stories/rattlesnake-pool-falls-640.jpg",
-            "width": 480
+            "image": "media/pictures/winter/nordic-skier-smile-1200.jpg",
+            "srcset": [
+              {
+                "src": "media/pictures/winter/nordic-skier-smile-640.jpg",
+                "width": 640
+              },
+              {
+                "src": "media/pictures/winter/nordic-skier-smile-1200.jpg",
+                "width": 1200
+              }
+            ],
+            "width": 1200,
+            "height": 934,
+            "position": "50% 8%",
+            "mobilePosition": "40% 50%",
+            "caption": "Nordic skiing, White Mountain National Forest",
+            "alt": "A smiling Nordic skier in a blue hat and teal jacket on a snowy trail, snow-laden trees and a trail marker behind her"
           },
           {
-            "src": "media/pictures/stories/rattlesnake-pool-falls-1600.jpg",
-            "width": 1200
-          }
-        ],
-        "width": 1200,
-        "height": 1600,
-        "position": "50% 48%",
-        "mobilePosition": "55% 45%",
-        "caption": "Rattlesnake Pool, Stoneham",
-        "alt": "Rattlesnake Pool: clear emerald-green water below a small waterfall, between smooth granite ledges and tall trees"
-      },
-      {
-        "image": "media/pictures/stories/eastman-hill-autumn-1600.jpg",
-        "srcset": [
-          {
-            "src": "media/pictures/stories/eastman-hill-autumn-640.jpg",
-            "width": 640
+            "image": "media/pictures/stories/lord-hill-winter-view-1600.jpg",
+            "srcset": [
+              {
+                "src": "media/pictures/stories/lord-hill-winter-view-900.jpg",
+                "width": 900
+              },
+              {
+                "src": "media/pictures/stories/lord-hill-winter-view-1600.jpg",
+                "width": 1600
+              }
+            ],
+            "width": 1600,
+            "height": 1200,
+            "position": "50% 45%",
+            "mobilePosition": "70% 50%",
+            "caption": "Lord Hill, Lovell",
+            "alt": "Winter view from the ledges of Lord Hill: frozen, snow-covered Horseshoe Pond curving through dark evergreen forest, with the White Mountains on the horizon"
           },
           {
-            "src": "media/pictures/stories/eastman-hill-autumn-1600.jpg",
-            "width": 1600
+            "image": "media/pictures/meadowbrook/fireside-mantel-1600.jpg",
+            "srcset": [
+              {
+                "src": "media/pictures/meadowbrook/fireside-mantel-900.jpg",
+                "width": 900
+              },
+              {
+                "src": "media/pictures/meadowbrook/fireside-mantel-1600.jpg",
+                "width": 1600
+              },
+              {
+                "src": "media/pictures/meadowbrook/fireside-mantel-2400.jpg",
+                "width": 2400
+              }
+            ],
+            "width": 1600,
+            "height": 2730,
+            "position": "50% 80%",
+            "mobilePosition": "55% 50%",
+            "caption": "Fireside at Meadowbrook, Stoneham",
+            "alt": "A fire glowing in Meadowbrook's wood stove below a rough wooden mantel and a gold-framed winter painting, with work gloves on a stack of firewood"
+          },
+          {
+            "image": "media/pictures/winter/keewaydin-ice-slide-2400.jpg",
+            "srcset": [
+              {
+                "src": "media/pictures/winter/keewaydin-ice-slide-640.jpg",
+                "width": 640
+              },
+              {
+                "src": "media/pictures/winter/keewaydin-ice-slide-1600.jpg",
+                "width": 1600
+              },
+              {
+                "src": "media/pictures/winter/keewaydin-ice-slide-2400.jpg",
+                "width": 2400
+              }
+            ],
+            "width": 2400,
+            "height": 1800,
+            "position": "50% 12%",
+            "mobilePosition": "50% 50%",
+            "caption": "On the ice, Keewaydin Lake",
+            "alt": "A man in a winter hat and dark snow gear sliding across frozen, snow-covered Keewaydin Lake on a sunny day, wooded hills along the shore"
+          },
+          {
+            "image": "media/pictures/stories/keewaydin-winter-dock-dusk-1600.jpg",
+            "srcset": [
+              {
+                "src": "media/pictures/stories/keewaydin-winter-dock-dusk-640.jpg",
+                "width": 640
+              },
+              {
+                "src": "media/pictures/stories/keewaydin-winter-dock-dusk-1600.jpg",
+                "width": 1600
+              }
+            ],
+            "width": 1600,
+            "height": 1200,
+            "position": "50% 55%",
+            "mobilePosition": "58% 50%",
+            "caption": "Meadowbrook, Keewaydin Lake, Stoneham",
+            "alt": "A shoveled path through deep snow at Meadowbrook to the frozen shore of Keewaydin Lake at dusk, past a snow-covered picnic table, with kayaks stored under the trees and a pink sky over the far hills"
           }
-        ],
-        "width": 1600,
-        "height": 1200,
-        "position": "50% 62%",
-        "mobilePosition": "70% 55%",
-        "caption": "Eastman Hill, Lovell",
-        "alt": "Late-autumn view from Eastman Hill in Lovell: a big maple, an old stone wall and an open field, with morning fog in the valley and the White Mountains on the horizon"
+        ]
       }
     ]
   },
@@ -101,7 +230,7 @@
     {
       "url": "media/video/ski-trail.mp4",
       "poster": "media/video/ski-trail-poster.jpg",
-      "title": "Cross-country skiing"
+      "title": "Nordic skiing"
     }
   ],
   "promo": {

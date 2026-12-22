@@ -9,7 +9,7 @@
     "address": "White Mountain National Forest, Stoneham, ME",
     "website": "",
     "phone": "",
-    "coordinates": { "lat": 44.2707, "lng": -70.8635 }
+    "coordinates": { "lat": 44.2642, "lng": -70.8643 }
   },
   {
     "id": "kezar-lake",
@@ -27,7 +27,7 @@
     "id": "keewaydin-north-shore",
     "name": "Keewaydin Lake, north end",
     "category": "lake",
-    "description": "The quiet north end of Keewaydin Lake: loons on foggy summer mornings, and ice fishing, skating and cross-country skiing once it freezes.",
+    "description": "The quiet north end of Keewaydin Lake: loons on foggy summer mornings, and ice fishing, skating and Nordic skiing once it freezes.",
     "photo": "media/pictures/stories/keewaydin-fog-loon-640.jpg",
     "photoAlt": "A loon swimming on Keewaydin Lake on a still, foggy morning",
     "address": "Stoneham, ME",
@@ -165,9 +165,36 @@
     "address": "Stone House Trail, Stow, ME (White Mountain National Forest)",
     "website": "",
     "phone": "",
-    "coordinates": {
-      "lat": 44.2561,
-      "lng": -70.9758
-    }
+    "coordinates": { "lat": 44.2561, "lng": -70.9758 }
+  },
+  {
+    "id": "lord-hill",
+    "name": "Lord Hill",
+    "category": "summit",
+    "description": "Lord Hill rises in the White Mountain National Forest at Stoneham's southern edge, above Horseshoe Pond. Open granite ledges near the top look down on the pond curving through the valley, with the White Mountains beyond. It's especially striking in winter, when the pond is frozen white. The trailhead is off Foxboro Road in Lovell, and the trail is part of the Greater Lovell Land Trust (GLLT) trail system.",
+    "photo": "media/pictures/stories/lord-hill-winter-view-900.jpg",
+    "photoAlt": "Winter view from the ledges of Lord Hill: frozen, snow-covered Horseshoe Pond curving through dark evergreen forest, with the White Mountains on the horizon under a blue sky",
+    "address": "Trailhead off Foxboro Road, on Horseshoe Pond Road, Lovell, ME",
+    "website": "https://www.gllt.org/hikingtrails",
+    "websiteLabel": "GLLT trails and directions",
+    "websiteShort": "GLLT trails",
+    "directionsTo": "Horseshoe Pond Road, Lovell, ME 04051",
+    "phone": "",
+    "coordinates": { "lat": 44.2244, "lng": -70.9529 }
+  },
+  {
+    "id": "horseshoe-pond",
+    "name": "Horseshoe Pond",
+    "category": "lake",
+    "description": "A quiet, horseshoe-shaped pond ringed by forest, just below Lord Hill in Lovell. Calm water for a paddle or a sit on the shore, and from Lord Hill's ledges you can see its whole curve. The trailhead is off Foxboro Road, on Horseshoe Pond Road, and the trails are part of the Greater Lovell Land Trust (GLLT) trail system.",
+    "photo": "media/pictures/lakes/horseshoe-pond/horseshoe-pond-shore-900.jpg",
+    "photoAlt": "Horseshoe Pond from its north shore under grey clouds: rippled dark water, a low forested shoreline, and an overhanging branch",
+    "address": "Trailhead off Foxboro Road, on Horseshoe Pond Road, Lovell, ME",
+    "website": "https://www.gllt.org/hikingtrails",
+    "websiteLabel": "GLLT trails and directions",
+    "websiteShort": "GLLT trails",
+    "directionsTo": "Horseshoe Pond Road, Lovell, ME 04051",
+    "phone": "",
+    "coordinates": { "lat": 44.2325, "lng": -70.9421 }
   }
 ]

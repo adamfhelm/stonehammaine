@@ -120,7 +120,7 @@
     "id": "meadowbrook",
     "category": "lodging",
     "name": "Meadowbrook",
-    "description": "Boutique lakeside chalet with four seasons of guided recreational opportunity in the beautiful mountains of western Maine. Miles of cross-country skiing, hiking, paddle boarding, and more.",
+    "description": "Boutique lakeside chalet with four seasons of guided recreational opportunity in the beautiful mountains of western Maine. Miles of Nordic skiing, hiking, paddle boarding, and more.",
     "address": "North end of Keewaydin Lake, Stoneham",
     "coordinates": {
       "lat": 44.2709,
@@ -181,7 +181,7 @@
         "name": "cross-country-skis",
         "src": "media/pictures/meadowbrook/cross-country-skis-900.jpg",
         "large": "media/pictures/meadowbrook/cross-country-skis-1600.jpg",
-        "alt": "Red cross-country skis and poles standing in deep snow among birch trees"
+        "alt": "Red Nordic skis and poles standing in deep snow among birch trees"
       },
       {
         "name": "ski-trail-mountain",
@@ -444,5 +444,34 @@
     "href": "/events#winter-trail-day",
     "eventId": "winter-trail-day",
     "address": "Trailhead parking area"
+  },
+  {
+    "id": "in-the-trees",
+    "category": "winter",
+    "icon": "bed",
+    "kindLabel": "Winter lodging",
+    "exploreOnly": true,
+    "name": "In The Trees",
+    "description": "Treehouse stays on 56 wooded acres at the edge of the White Mountain National Forest, on Route 5 in Stoneham. Two treehouses stay open all winter, so you can ski, snowshoe or ride all day and come back to a hot tub and a fire.",
+    "details": [
+      "The Grand Oak sleeps 8: two queen bedrooms, a loft, two full baths, a full kitchen, a washer and dryer, and a sunken soaking tub.",
+      "The Spruce Suite is made for two and sleeps up to 4: a queen loft, a futon, a kitchenette, and a private deck and grill.",
+      "Both have heat, a covered private hot tub open all winter, an antique fireplace, a firepit, an espresso and coffee bar, and basic Wi-Fi.",
+      "Plowed, lit parking for snowmobiles and trailers at each treehouse. Club trails, including the Stoneham Knight Riders', run through the surrounding towns; sled rentals are in Fryeburg.",
+      "Pleasant Mountain (night skiing) is about 24 minutes away, Sunday River about 25, and Mt. Abram is in Greenwood. Bethel has Nordic trails.",
+      "The last stretch is a maintained dirt road: all-wheel or four-wheel drive is recommended in deep winter.",
+      "Check-in 3 pm, check-out 10 am; free cancellation until 14 days before arrival.",
+      "The four off-grid stays are open May through October only."
+    ],
+    "note": "Details from In The Trees' website, December 2026. Check with them before you book.",
+    "address": "859 Maine Street, Stoneham, ME 04231",
+    "phone": "207-200-1415",
+    "website": "https://inthetreesmaine.com/winter",
+    "websiteLabel": "Winter stays at In The Trees",
+    "websiteShort": "Winter stays",
+    "coordinates": {
+      "lat": 44.25941,
+      "lng": -70.84716
+    }
   }
 ]

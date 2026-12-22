@@ -84,7 +84,7 @@
         "name": "keewaydin-winter-dock-dusk",
         "src": "media/pictures/stories/keewaydin-winter-dock-dusk-640.jpg",
         "large": "media/pictures/stories/keewaydin-winter-dock-dusk-1600.jpg",
-        "alt": "A snowy path to the frozen lake at dusk, with kayaks stored by the trees",
+        "alt": "A snowy path to the frozen lake at dusk at Meadowbrook, past a snow-covered picnic table, with kayaks stored by the trees",
         "taken": "2023-03",
         "categories": [
           "winter"
@@ -136,7 +136,7 @@
         "name": "ski-trail-skis",
         "src": "media/pictures/stories/ski-trail-skis-640.jpg",
         "large": "media/pictures/stories/ski-trail-skis-1600.jpg",
-        "alt": "Looking down at cross-country skis on a groomed trail",
+        "alt": "Looking down at Nordic skis on a groomed trail",
         "taken": "2023-01",
         "categories": [
           "winter"
@@ -149,8 +149,8 @@
     "title": "Virginia Lake",
     "story": "A lake entirely within the White Mountain National Forest, about a mile west of Keewaydin Lake, with a nice hidden beach. Great for paddling, kayaking and fishing, and especially beautiful on a still autumn evening.",
     "coordinates": {
-      "lat": 44.2707,
-      "lng": -70.8635
+      "lat": 44.2642,
+      "lng": -70.8643
     },
     "photos": [
       {
@@ -210,7 +210,8 @@
         "name": "winter-ski-trail-forest",
         "src": "media/pictures/stories/winter-ski-trail-forest-640.jpg",
         "large": "media/pictures/stories/winter-ski-trail-forest-1600.jpg",
-        "alt": "A smiling cross-country skier on a snowy trail through the White Mountain National Forest, snow-laden trees and a trail marker behind her",
+        "position": "50% 12%",
+        "alt": "A smiling Nordic skier on a snowy trail through the White Mountain National Forest, snow-laden trees and a trail marker behind her",
         "taken": "2024-12",
         "categories": [
           "winter"
@@ -537,6 +538,50 @@
         "large": "media/pictures/stories/kezar-lake-view-1600.jpg",
         "alt": "Calm blue water on Kezar Lake with a line of mountains on the far shore",
         "taken": "2023-05",
+        "categories": [
+          "lakes",
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lord-hill",
+    "title": "Lord Hill",
+    "story": "Lord Hill rises in the White Mountain National Forest at Stoneham's southern edge, above Horseshoe Pond. Open granite ledges near the top look down on the pond curving through the valley, with the White Mountains beyond. It's especially striking in winter, when the pond is frozen white. The trailhead is off Foxboro Road in Lovell, and the trail is part of the Greater Lovell Land Trust (GLLT) trail system.",
+    "coordinates": {
+      "lat": 44.2244,
+      "lng": -70.9529
+    },
+    "photos": [
+      {
+        "name": "lord-hill-winter-view",
+        "src": "media/pictures/stories/lord-hill-winter-view-900.jpg",
+        "large": "media/pictures/stories/lord-hill-winter-view-1600.jpg",
+        "alt": "Winter view from the ledges of Lord Hill: frozen, snow-covered Horseshoe Pond curving through dark evergreen forest, with the White Mountains on the horizon under a blue sky",
+        "taken": "2022-02",
+        "categories": [
+          "hiking",
+          "scenic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "horseshoe-pond",
+    "title": "Horseshoe Pond",
+    "story": "A quiet, horseshoe-shaped pond ringed by forest, just below Lord Hill in Lovell. Calm water for a paddle or a sit on the shore, and from Lord Hill's ledges you can see its whole curve. The trailhead is off Foxboro Road, on Horseshoe Pond Road, and the trails are part of the Greater Lovell Land Trust (GLLT) trail system.",
+    "coordinates": {
+      "lat": 44.2325,
+      "lng": -70.9421
+    },
+    "photos": [
+      {
+        "name": "horseshoe-pond-shore",
+        "src": "media/pictures/lakes/horseshoe-pond/horseshoe-pond-shore-900.jpg",
+        "large": "media/pictures/lakes/horseshoe-pond/horseshoe-pond-shore-1600.jpg",
+        "alt": "Horseshoe Pond from its north shore under grey clouds: rippled dark water, a low forested shoreline, and an overhanging branch",
+        "taken": "2021-09",
         "categories": [
           "lakes",
           "scenic"

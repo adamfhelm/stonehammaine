@@ -11,6 +11,9 @@
         <SampleTag v-if="item.placeholder" />
       </h3>
       <p class="listing__text">{{ item.description }}</p>
+      <ul v-if="item.details && item.details.length" class="listing__facts">
+        <li v-for="(line, i) in item.details" :key="i">{{ line }}</li>
+      </ul>
       <p v-if="detailPath" class="listing__more" aria-hidden="true">
         View details
         <SiteIcon name="arrow-right" :size="18" :stroke-width="2.25" />
@@ -34,7 +37,7 @@
         <li v-if="item.website">
           <SiteIcon name="globe" :size="18" />
           <a :href="item.website" target="_blank" rel="noopener">
-            Website<span class="visually-hidden"> for {{ item.name }} (opens in a new tab)</span>
+            {{ item.websiteLabel || "Website" }}<span class="visually-hidden"> for {{ item.name }} (opens in a new tab)</span>
           </a>
         </li>
       </ul>
@@ -66,7 +69,7 @@ export default {
       return businessPath(this.item);
     },
     categoryLabel() {
-      return CATEGORY_LABELS[this.item.category] || this.item.category;
+      return this.item.kindLabel || CATEGORY_LABELS[this.item.category] || this.item.category;
     },
   },
   methods: { contactHref, mediaUrl },
@@ -109,6 +112,18 @@ export default {
   margin: 0 0 14px;
   font: 400 16px/1.5 var(--font-sans);
   color: var(--ink-soft);
+}
+.listing__facts {
+  margin: 0 0 14px;
+  padding-left: 1.15em;
+  font: 400 15px/1.5 var(--font-sans);
+  color: var(--ink-soft);
+}
+.listing__facts li + li {
+  margin-top: 5px;
+}
+.listing__facts li::marker {
+  color: var(--green);
 }
 .listing__credit {
   margin: 8px 0 0;

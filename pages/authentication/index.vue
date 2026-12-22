@@ -8,9 +8,6 @@
     </v-snackbar>
 
     <v-sheet max-width="400" class="mx-auto pa-4" elevation="3">
-      <!-- Place the image at the top of the login box -->
-      <v-img src="/findfans-text.png" height="115" contain class="mb-4"></v-img>
-
       <!-- Form Fields for Username and Password -->
       <v-form @submit.prevent="onSubmit" v-model="valid" ref="form">
         <v-text-field
