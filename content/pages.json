@@ -569,8 +569,8 @@
   "/explore/events": {
     "title": "Events",
     "parent": "/explore",
-    "intro": "What's coming up in Stoneham. Past events are hidden automatically.",
-    "events": {}
+    "intro": "What's coming up in Stoneham and the towns within half an hour: Bethel, Lovell, Waterford, Norway, Bridgton and Fryeburg.",
+    "events": { "calendar": true }
   },
   "/community": {
     "title": "Community",

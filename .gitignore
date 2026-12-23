@@ -6,3 +6,6 @@ node_modules
 # Media lives in the Linode bucket, not in git (npm run media:upload)
 media/*
 !media/README.md
+
+# Working files from scripts (events collector output)
+.cache/

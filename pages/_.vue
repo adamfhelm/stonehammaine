@@ -104,7 +104,8 @@
         <!-- On a finished page an empty events list is left out rather than shown as "none yet". -->
         <section v-if="page.events && (eventList.length || !page.complete)" class="section-block" aria-labelledby="events-heading">
           <h2 id="events-heading" class="section-block__title">Upcoming events</h2>
-          <ul v-if="eventList.length" class="event-list">
+          <EventsCalendar v-if="page.events.calendar" :events="calendarEvents" />
+          <ul v-else-if="eventList.length" class="event-list">
             <li v-for="event in eventList" :key="event.id"><EventCard :event="event" /></li>
           </ul>
           <p v-else class="empty">No upcoming events are listed yet.</p>
@@ -185,6 +186,7 @@ import BusinessDetail from "~/components/site/BusinessDetail.vue";
 import ExploreMap from "~/components/site/ExploreMap.vue";
 import PlacesExplorer from "~/components/site/PlacesExplorer.vue";
 import EventCard from "~/components/site/EventCard.vue";
+import EventsCalendar from "~/components/site/EventsCalendar.vue";
 import PhotoViewer from "~/components/site/PhotoViewer.vue";
 import SeasonGuide from "~/components/site/SeasonGuide.vue";
 import VideoButton from "~/components/site/VideoButton.vue";
@@ -197,7 +199,7 @@ const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
 
 export default {
   name: "SectionPage",
-  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, PlacesExplorer, EventCard, PhotoViewer, SeasonGuide, VideoButton },
+  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, PlacesExplorer, EventCard, EventsCalendar, PhotoViewer, SeasonGuide, VideoButton },
   layout: "site",
   asyncData({ route, res, redirect }) {
     // Pages that moved when sections were merged (content/redirects.json): send visitors on,
@@ -234,6 +236,11 @@ export default {
     },
     children() {
       return (this.page.children || []).map((p) => ({ path: p, title: pages[p].title, intro: pages[p].intro }));
+    },
+    // The calendar gets every event (it works out the dates itself), samples left out on
+    // pages that hide them.
+    calendarEvents() {
+      return this.page.hideSamples ? events.filter((e) => !e.placeholder) : events;
     },
     eventList() {
       const list = upcomingEvents(events, this.page.events || {});

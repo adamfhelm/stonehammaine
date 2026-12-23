@@ -1,0 +1,129 @@
+{
+  "_about": "Where the events collector (npm run events:collect) looks for upcoming events. Add a business's or organization's events page or calendar feed here; set \"active\": false to pause one. Facebook pages don't belong here: Facebook doesn't allow automated reading. id: short name; business: its id in businesses.json, if it has one; url: the page to start from (a home page is fine: the collector follows links to the site's events page).",
+  "sources": [
+    {
+      "id": "harvest-gold-gallery",
+      "name": "Harvest Gold Gallery",
+      "business": "harvest-gold-gallery",
+      "town": "Lovell",
+      "url": "https://www.harvestgoldgallery.com"
+    },
+    {
+      "id": "lodge-at-pleasant-point",
+      "name": "The Lodge at Pleasant Point",
+      "business": "lodge-at-pleasant-point",
+      "town": "Lovell",
+      "url": "https://www.thelodgeatpleasantpoint.com"
+    },
+    {
+      "id": "waterford-inne",
+      "name": "The Waterford Inne",
+      "business": "waterford-inne-stay",
+      "town": "Waterford",
+      "url": "https://www.thewaterfordinne.com"
+    },
+    {
+      "id": "saco-river-canoe-kayak",
+      "name": "Saco River Canoe & Kayak",
+      "business": "saco-river-canoe-kayak",
+      "town": "Fryeburg",
+      "url": "https://www.sacorivercanoe.com"
+    },
+    {
+      "id": "greater-lovell-land-trust",
+      "name": "Greater Lovell Land Trust",
+      "town": "Lovell",
+      "url": "https://www.gllt.org/calendar-events"
+    },
+    {
+      "id": "kezar-lake-watershed",
+      "name": "Kezar Lake Watershed Association",
+      "town": "Lovell",
+      "url": "https://kezarwatershed.org/events"
+    },
+    {
+      "id": "hobbs-library",
+      "name": "Charlotte Hobbs Memorial Library",
+      "town": "Lovell",
+      "url": "https://www.hobbslibrary.org"
+    },
+    {
+      "id": "bethel-chamber",
+      "name": "Bethel Area Chamber of Commerce",
+      "town": "Bethel",
+      "url": "https://www.bethelmaine.com"
+    },
+    {
+      "id": "norway-library",
+      "name": "Norway Memorial Library",
+      "town": "Norway",
+      "url": "https://norwaymemoriallibrary.org/events/"
+    },
+    {
+      "id": "norway-downtown",
+      "name": "Norway Downtown",
+      "town": "Norway",
+      "url": "https://www.norwaydowntown.org"
+    },
+    {
+      "id": "norway-opera-house",
+      "name": "Norway Opera House",
+      "town": "Norway",
+      "url": "https://www.norwayoperahouse.org"
+    },
+    {
+      "id": "oxford-hills-chamber",
+      "name": "Oxford Hills Chamber of Commerce",
+      "town": "Norway",
+      "url": "https://www.oxfordhillsmaine.com"
+    },
+    {
+      "id": "waterford-library",
+      "name": "Waterford Library",
+      "town": "Waterford",
+      "url": "https://waterfordlibrary.net/events/"
+    },
+    {
+      "id": "bridgton-library",
+      "name": "Bridgton Public Library",
+      "town": "Bridgton",
+      "url": "https://bridgtonlibrary.org"
+    },
+    {
+      "id": "lakes-environmental-association",
+      "name": "Lakes Environmental Association",
+      "town": "Bridgton",
+      "url": "https://mainelakes.org/events-calendar/"
+    },
+    {
+      "id": "magic-lantern",
+      "name": "Magic Lantern",
+      "town": "Bridgton",
+      "url": "https://magiclanternmovies.com"
+    },
+    {
+      "id": "rufus-porter-museum",
+      "name": "Rufus Porter Museum",
+      "town": "Bridgton",
+      "url": "https://www.rufusportermuseum.org"
+    },
+    {
+      "id": "fryeburg-town",
+      "name": "Town of Fryeburg",
+      "town": "Fryeburg",
+      "url": "https://www.fryeburgmaine.org"
+    },
+    {
+      "id": "fryeburg-fair",
+      "name": "Fryeburg Fair",
+      "town": "Fryeburg",
+      "url": "https://www.fryeburgfair.org"
+    },
+    {
+      "id": "maine-lakes-chamber",
+      "name": "Maine Lakes Chamber of Commerce",
+      "town": "Bridgton",
+      "url": "https://mainelakeschamber.org/events/"
+    }
+  ]
+}
