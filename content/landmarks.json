@@ -25,27 +25,16 @@
   },
   {
     "id": "keewaydin-north-shore",
-    "name": "Keewaydin Lake, north end",
+    "name": "Keewaydin Lake",
     "category": "lake",
-    "description": "The quiet north end of Keewaydin Lake: loons on foggy summer mornings, and ice fishing, skating and Nordic skiing once it freezes.",
-    "photo": "media/pictures/stories/keewaydin-fog-loon-640.jpg",
-    "photoAlt": "A loon swimming on Keewaydin Lake on a still, foggy morning",
+    "description": "Stoneham's home lake, ringed by forested hills. Loons call on foggy summer mornings, the water goes glassy at dusk, and once it freezes there's ice fishing, skating and Nordic skiing.",
+    "photo": "media/pictures/stories/keewaydin-dock-float-morning-640.jpg",
+    "photoAlt": "Looking out from the end of the Meadowbrook dock on a September morning: a swim float on sparkling blue water, with mist lifting off the wooded hills across Keewaydin Lake",
+    "gallery": ["keewaydin-dock-float-morning", "keewaydin-summer-clouds", "keewaydin-fog-loon", "keewaydin-fog-float", "keewaydin-dusk-float", "keewaydin-first-snow", "keewaydin-ice-fishing-sun", "keewaydin-ice-fishing-auger", "keewaydin-winter-dock-dusk", "keewaydin-snow-bar"],
     "address": "Stoneham, ME",
     "website": "",
     "phone": "",
     "coordinates": { "lat": 44.2709, "lng": -70.8421 }
-  },
-  {
-    "id": "keewaydin-dusk",
-    "name": "Keewaydin Lake at dusk",
-    "category": "lake",
-    "description": "Keewaydin Lake in the evening, when the water goes still and the surrounding hills are reflected in it.",
-    "photo": "media/pictures/stories/keewaydin-dusk-float-640.jpg",
-    "photoAlt": "Keewaydin Lake at dusk, with a swim float and the hills reflected in calm water",
-    "address": "Stoneham, ME",
-    "website": "",
-    "phone": "",
-    "coordinates": { "lat": 44.2608, "lng": -70.8288 }
   },
   {
     "id": "speckled-mountain",

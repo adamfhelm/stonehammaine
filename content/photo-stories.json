@@ -9,21 +9,21 @@
     },
     "photos": [
       {
-        "name": "keewaydin-summer-clouds",
-        "src": "media/pictures/stories/keewaydin-summer-clouds-640.jpg",
-        "large": "media/pictures/stories/keewaydin-summer-clouds-1600.jpg",
-        "alt": "Keewaydin Lake on a calm summer evening, glassy water reflecting tall white clouds and wooded hills",
-        "taken": "2023-06",
+        "name": "keewaydin-dock-float-morning",
+        "src": "media/pictures/stories/keewaydin-dock-float-morning-640.jpg",
+        "large": "media/pictures/stories/keewaydin-dock-float-morning-1600.jpg",
+        "alt": "Looking out from the end of the Meadowbrook dock on a September morning: a swim float on sparkling blue water, with mist lifting off the wooded hills across Keewaydin Lake",
+        "taken": "2026-09",
         "categories": [
           "lakes"
         ]
       },
       {
-        "name": "keewaydin-dock-float-morning",
-        "src": "media/pictures/stories/keewaydin-dock-float-morning-640.jpg",
-        "large": "media/pictures/stories/keewaydin-dock-float-morning-1600.jpg",
-        "alt": "Looking out from the end of the dock on a September morning: a swim float on sparkling blue water, with mist lifting off the wooded hills across Keewaydin Lake",
-        "taken": "2026-09",
+        "name": "keewaydin-summer-clouds",
+        "src": "media/pictures/stories/keewaydin-summer-clouds-640.jpg",
+        "large": "media/pictures/stories/keewaydin-summer-clouds-1600.jpg",
+        "alt": "Keewaydin Lake on a calm summer evening, glassy water reflecting tall white clouds and wooded hills",
+        "taken": "2023-06",
         "categories": [
           "lakes"
         ]

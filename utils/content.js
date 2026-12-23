@@ -69,8 +69,10 @@ export function getBusiness(path) {
   return businesses.find((b) => businessPath(b) === p) || null;
 }
 
-export function listingsFor({ source, categories, exclude }) {
+export function listingsFor({ source, categories, exclude, only }) {
   let list = sources[source] || [];
+  // only: a hand-picked list of ids, shown in that order (e.g. Places to See's mix of places).
+  if (only && only.length) return only.map((id) => list.find((i) => i.id === id)).filter(Boolean);
   // exclude: ids that belong on another page (e.g. summits listed under Things to Do, not Places to See).
   if (exclude && exclude.length) list = list.filter((i) => !exclude.includes(i.id));
   return categories && categories.length ? list.filter((i) => categories.includes(i.category)) : list;

@@ -224,8 +224,17 @@ export default {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(251, 250, 246, 0.97);
   border-bottom: 1px solid var(--line);
+}
+/* The frosted background sits on a layer behind the header, not on the header itself: a
+   backdrop-filter on .site-header would confine the full-screen mobile menu (position: fixed)
+   to the header's own 66px strip, leaving the menu items hidden under the page. */
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(251, 250, 246, 0.97);
   backdrop-filter: saturate(1.2) blur(6px);
 }
 .site-header__inner {
