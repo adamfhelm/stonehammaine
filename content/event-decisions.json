@@ -1,0 +1,717 @@
+{
+  "_about": "Which collected events go on the site. Written by npm run events:review; read by npm run events:apply. Keys: a series by source and title, a one-off event by date and title.",
+  "decisions": {
+    "2026-12-23|four-days-thanks-sunday-river-veterans-military-da": {
+      "decision": "skip",
+      "title": "Four Days of Thanks at Sunday River - Veterans and Military Day",
+      "decided": "2026-12-23"
+    },
+    "2026-12-23|harvest-gold-gallery-turns-30": {
+      "decision": "keep",
+      "title": "Harvest Gold Gallery Turns 30!",
+      "decided": "2026-12-23"
+    },
+    "2026-12-24|advent-season-rest-amid-busy-ness-christmas-chri": {
+      "decision": "skip",
+      "title": "Advent - A Season of Rest Amid the Busy-ness of Christmas: Christ",
+      "decided": "2026-12-23"
+    },
+    "2026-12-24|baam-the-gem-presents-charlie-brown-christmas-with-heat": {
+      "decision": "keep",
+      "title": "BAAM at The Gem Presents “A Charlie Brown Christmas” with Heather Pierson",
+      "decided": "2026-12-23"
+    },
+    "2026-12-24|harvest-gold-gallery-turns-30": {
+      "decision": "keep",
+      "title": "Harvest Gold Gallery Turns 30!",
+      "decided": "2026-12-23"
+    },
+    "2026-12-24|karaoke-with-peter-g-foggy-goggle": {
+      "decision": "keep",
+      "title": "Karaoke with Peter G at Foggy Goggle!",
+      "decided": "2026-12-23"
+    },
+    "2026-12-24|library-closing-2pm": {
+      "decision": "keep",
+      "title": "Library Closing @ 2pm",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2026-12-25|christmas-camp": {
+      "decision": "keep",
+      "title": "Christmas at Camp",
+      "decided": "2026-12-23"
+    },
+    "2026-12-26|community-xc-ski-days-carter-s-xc-ski-center": {
+      "decision": "keep",
+      "title": "Community XC Ski Days at Carter's XC Ski Center",
+      "decided": "2026-12-23"
+    },
+    "2026-12-26|d-no-the-full-send-live-loose-boots": {
+      "decision": "keep",
+      "title": "D-No and the Full Send LIVE at Loose Boots!",
+      "decided": "2026-12-23"
+    },
+    "2026-12-26|live-music-the-suds": {
+      "decision": "keep",
+      "title": "LIVE Music at the Suds!",
+      "decided": "2026-12-23"
+    },
+    "2026-12-27|luke-johanson-live-loose-boots": {
+      "decision": "keep",
+      "title": "Luke Johanson LIVE at Loose Boots!",
+      "decided": "2026-12-23"
+    },
+    "2026-12-28|jay-larkin-live-loose-boots": {
+      "decision": "keep",
+      "title": "Jay Larkin LIVE at Loose Boots",
+      "decided": "2026-12-23"
+    },
+    "2026-12-29|soccer-clinic-with-coach-joshua-kennison": {
+      "decision": "keep",
+      "title": "Soccer Clinic With Coach Joshua Kennison",
+      "decided": "2026-12-23"
+    },
+    "2026-12-29|xander-nelson-live-loose-boots": {
+      "decision": "keep",
+      "title": "Xander Nelson LIVE at Loose Boots",
+      "decided": "2026-12-23"
+    },
+    "2026-12-30|toby-mcallister-live-loose-boots": {
+      "decision": "keep",
+      "title": "Toby McAllister LIVE at Loose Boots",
+      "decided": "2026-12-23"
+    },
+    "2026-12-31|brady-chapman-the-soldiers-fortune-live-club-bethe": {
+      "decision": "keep",
+      "title": "Brady Chapman and the Soldiers of Fortune LIVE at Club Bethel!",
+      "decided": "2026-12-23"
+    },
+    "2026-12-31|library-closing-2pm": {
+      "decision": "keep",
+      "title": "Library Closing @ 2pm",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2026-12-31|new-year-s-eve-camp": {
+      "decision": "keep",
+      "title": "New Year's Eve at Camp!",
+      "decided": "2026-12-23"
+    },
+    "2026-12-31|new-year-s-eve-foggy-goggle": {
+      "decision": "keep",
+      "title": "New Year's Eve at Foggy Goggle",
+      "decided": "2026-12-23"
+    },
+    "2026-12-31|noon-year-s-eve": {
+      "decision": "keep",
+      "title": "Noon Year’s Eve!",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2026-12-31|ring-in-new-year-with-bethel-resort": {
+      "decision": "keep",
+      "title": "Ring in the New Year With The Bethel Resort",
+      "decided": "2026-12-23"
+    },
+    "2026-12-31|skosh-live-loose-boots": {
+      "decision": "keep",
+      "title": "SKOSH LIVE at Loose Boots",
+      "decided": "2026-12-23"
+    },
+    "2027-01-01|carter-s-last-stand": {
+      "decision": "keep",
+      "title": "Carter's Last Stand",
+      "decided": "2026-12-23"
+    },
+    "2027-01-01|dapper-gents-duo": {
+      "decision": "keep",
+      "title": "Dapper Gents Duo",
+      "decided": "2026-12-23"
+    },
+    "2027-01-01|first-day-hike": {
+      "decision": "keep",
+      "title": "First Day Hike",
+      "decided": "2026-12-23"
+    },
+    "2027-01-02|dudley-do-wrong-cowboy-killers-live-loose-boots": {
+      "decision": "keep",
+      "title": "Dudley Do-Wrong & The Cowboy Killers LIVE at Loose Boots",
+      "decided": "2026-12-23"
+    },
+    "2027-01-02|wall-e-presented-by-maine-mineral-gem-museum": {
+      "decision": "keep",
+      "title": "Wall - E Presented by The Maine Mineral and Gem Museum",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-05|all-booked-up-short-story-club": {
+      "decision": "keep",
+      "title": "All Booked Up: Short Story Club",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-06|qigong-with-heather": {
+      "decision": "keep",
+      "title": "Qigong with Heather",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-07|book-chat": {
+      "decision": "keep",
+      "title": "Book Chat",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-07|online-author-talk-jeff-kinney": {
+      "decision": "keep",
+      "title": "Online Author Talk: Jeff Kinney",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-07|steve-moore-live-loose-boots": {
+      "decision": "keep",
+      "title": "Steve Moore LIVE at Loose Boots!",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-09|reusable-journal-covers": {
+      "decision": "keep",
+      "title": "Reusable Journal Covers",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-12|dep-training-winter-erosion-sediment-control": {
+      "decision": "keep",
+      "title": "DEP Training: Winter Erosion and Sediment Control",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-12|online-author-talk-sean-sherman": {
+      "decision": "keep",
+      "title": "Online Author Talk: Sean Sherman",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-13|cabin-fever-fun": {
+      "decision": "keep",
+      "title": "Cabin Fever Fun",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-13|hobbs-story-swap": {
+      "decision": "keep",
+      "title": "Hobbs Story Swap",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-14|economic-development-strategic-planning-committee-meetin": {
+      "decision": "keep",
+      "title": "Economic Development and Strategic Planning Committee Meeting",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-14|select-board-meeting-public-hearing-ordinance-for-recall": {
+      "decision": "keep",
+      "title": "Select Board Meeting/Public Hearing Ordinance for the Recall of Elected Municipal Officials.",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-14|tea-blending-workshop": {
+      "decision": "keep",
+      "title": "Tea Blending Workshop",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-14|winter-potluck": {
+      "decision": "keep",
+      "title": "Winter Potluck",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-16|blood-on-clocktower-social-deduction-game-for-adults": {
+      "decision": "keep",
+      "title": "Blood on the Clocktower (Social Deduction Game for Adults)",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-16|currents-knowledge-book-club": {
+      "decision": "keep",
+      "title": "Currents of Knowledge Book Club",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-16|martin-luther-king-weekend-sunday-river": {
+      "decision": "keep",
+      "title": "Martin Luther King Weekend at Sunday River",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-16|snow-sculpture-competition": {
+      "decision": "keep",
+      "title": "Snow Sculpture Competition",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-17|wooden-ski-day-carter-s-xc-ski-center": {
+      "decision": "keep",
+      "title": "Wooden Ski Day at Carter's XC Ski Center",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-19|chml-board-meeting": {
+      "decision": "keep",
+      "title": "CHML Board Meeting",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-19|morning-book-club": {
+      "decision": "keep",
+      "title": "Morning Book Club",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-21|business-after-hours-tba": {
+      "decision": "keep",
+      "title": "Business After Hours - TBA",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-21|edible-birdhouses": {
+      "decision": "keep",
+      "title": "Edible Birdhouses",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-21|winter-erosion-sediment-control-training": {
+      "decision": "keep",
+      "title": "Winter Erosion and Sediment Control Training",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-22|a-concert-featuring-duo-envol-afternoon-music-with-flu": {
+      "decision": "keep",
+      "title": "A concert featuring Duo Envol: an afternoon of music with flute & cello",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-22|coaches-vs-cancer": {
+      "decision": "keep",
+      "title": "Coaches vs. Cancer",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-25|golden-leaves-book-club": {
+      "decision": "keep",
+      "title": "Golden Leaves Book Club",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-25|senior-week-sunday-river-resort-music-bingo": {
+      "decision": "keep",
+      "title": "Senior Week at Sunday River Resort - Music Bingo!",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-26|gould-academy-community-event-virtual-estate-planning-with-j": {
+      "decision": "keep",
+      "title": "Gould Academy Community Event: Virtual Estate Planning with Joe Pratt",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-26|legion-committee-meeting": {
+      "decision": "keep",
+      "title": "Legion Committee Meeting",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-26|senior-week-sunday-river-trivia": {
+      "decision": "keep",
+      "title": "Senior Week at Sunday River - Trivia!",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-27|cabin-fever-fun": {
+      "decision": "keep",
+      "title": "Cabin Fever Fun",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-28|online-author-talk-drs-dean-ayesha-sherzai": {
+      "decision": "keep",
+      "title": "Online Author Talk: Drs. Dean and Ayesha Sherzai",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-28|senior-week-sunday-river-steve-moore-live": {
+      "decision": "keep",
+      "title": "Senior Week at Sunday River - Steve Moore LIVE!",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-01-30|customer-savings-event-with-national-grid": {
+      "decision": "keep",
+      "title": "Customer Savings Event with National Grid",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-01|email-basics-class": {
+      "decision": "keep",
+      "title": "Email Basics Class",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-03|jays-crows-ravens-corvids-the-mahoosuc-region-web": {
+      "decision": "keep",
+      "title": "Jays, Crows and Ravens: The Corvids of the Mahoosuc Region Webinar",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-04|online-author-talk-dr-tara-narula": {
+      "decision": "keep",
+      "title": "Online Author Talk: Dr. Tara Narula",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-04|vision-boards": {
+      "decision": "keep",
+      "title": "Vision Boards",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-06|diy-magnet-frames": {
+      "decision": "keep",
+      "title": "DIY Magnet Frames",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-06|field-trip-jays-crows-ravens-corvids-the-mahoosuc-reg": {
+      "decision": "keep",
+      "title": "Field Trip: Jays, Crows & Ravens: the Corvids of the Mahoosuc Region",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-06|winter-festival-concert": {
+      "decision": "keep",
+      "title": "Winter Festival & Concert",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-13|maine-lakes-winter-carnival": {
+      "decision": "keep",
+      "title": "Maine Lakes Winter Carnival",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-16|online-author-talk-dominick-thompson": {
+      "decision": "keep",
+      "title": "Online Author Talk: Dominick Thompson",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-02-20|currents-knowledge-book-club": {
+      "decision": "keep",
+      "title": "Currents of Knowledge Book Club",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-03-10|webinar-wonderful-world-woodpeckers": {
+      "decision": "keep",
+      "title": "Webinar: The Wonderful World of Woodpeckers",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-03-13|backyard-maple-sugaring": {
+      "decision": "keep",
+      "title": "Backyard Maple Sugaring",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-03-28|easter-egg-hunt-sunday-river": {
+      "decision": "keep",
+      "title": "Easter Egg Hunt at Sunday River",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-04-03|the-poetry-presence": {
+      "decision": "keep",
+      "title": "The Poetry of Presence",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "2027-04-10|pond-palooza-sunday-river": {
+      "decision": "keep",
+      "title": "Pond-A-Palooza at Sunday River",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Bethel Area Chamber of Commerce|cabin-fever-reliever-the-andover-congregational-church-ce": {
+      "decision": "keep",
+      "title": "Cabin Fever Reliever at the Andover Congregational Church CEB Building",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|christmas-break-open-gym-from-bethel-rec": {
+      "decision": "skip",
+      "title": "Christmas Break Open Gym from Bethel Rec",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|coffeehouse-conversations-the-bethel-alliance-church": {
+      "decision": "skip",
+      "title": "Coffeehouse Conversations at the Bethel Alliance Church",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|community-pizza-night-loose-boots": {
+      "decision": "keep",
+      "title": "Community Pizza Night at Loose Boots",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|community-writes": {
+      "decision": "keep",
+      "title": "Community Writes!",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Bethel Area Chamber of Commerce|eddy-betty-dinner": {
+      "decision": "keep",
+      "title": "Eddy & Betty Dinner",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|family-multi-sport-open-gym-from-bethel-rec": {
+      "decision": "skip",
+      "title": "Family Multi-Sport Open Gym from Bethel Rec",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|fireworks-sunday-river": {
+      "decision": "keep",
+      "title": "Fireworks at Sunday River",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|fun-with-friends-playgroup": {
+      "decision": "keep",
+      "title": "Fun with Friends Playgroup",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|hoot-night-the-suds": {
+      "decision": "keep",
+      "title": "\"Hoot Night\" at the Suds!",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|knitting-crochet-circle-bethel-library": {
+      "decision": "keep",
+      "title": "Knitting & Crochet Circle at Bethel Library",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|live-music-the-barker-bar": {
+      "decision": "keep",
+      "title": "LIVE MUSIC at the Barker Bar!",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|mixology-sliders": {
+      "decision": "keep",
+      "title": "Mixology at Sliders",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|oxford-county-skiing-history-from-jockey-cap-to-jordan-bowl": {
+      "decision": "keep",
+      "title": "Oxford County Skiing History: From Jockey Cap to Jordan Bowl",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|recovery-ripples-meeting": {
+      "decision": "keep",
+      "title": "Recovery Ripples Meeting",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|rosie-s-boots-beats-line-dance-classes": {
+      "decision": "keep",
+      "title": "Rosie's Boots and Beats Line Dance Classes",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|story-time-the-bethel-library": {
+      "decision": "keep",
+      "title": "Story Time at the Bethel Library",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|supper-club-sunday-river-golf-course": {
+      "decision": "keep",
+      "title": "Supper Club at Sunday RIver Golf Course",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|the-nature-trees-art-exhibit-the-west-paris-library": {
+      "decision": "keep",
+      "title": "\"The Nature of Trees\" Art Exhibit at the West Paris Library",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|trivia-modern-barn": {
+      "decision": "keep",
+      "title": "Trivia at Modern Barn!",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|tyke-open-gym-0-5-years-old": {
+      "decision": "skip",
+      "title": "Tyke Open Gym 0-5 Years Old",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|wagon-rides-by-deepwood-farms-bethel-resort-suites": {
+      "decision": "keep",
+      "title": "Wagon Rides By Deepwood Farms at Bethel Resort & Suites",
+      "decided": "2026-12-23"
+    },
+    "series|Bethel Area Chamber of Commerce|walk-gym-afci-walking-program-gould-academy": {
+      "decision": "skip",
+      "title": "Walk the Gym! AFCI Walking Program at Gould Academy",
+      "decided": "2026-12-23"
+    },
+    "series|Charlotte Hobbs Memorial Library|group-personal-training": {
+      "decision": "keep",
+      "title": "Group Personal Training",
+      "decided": "2026-12-23"
+    },
+    "series|Charlotte Hobbs Memorial Library|homeschool-group": {
+      "decision": "keep",
+      "title": "Homeschool Group",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Charlotte Hobbs Memorial Library|mahjong": {
+      "decision": "keep",
+      "title": "Mahjong",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Charlotte Hobbs Memorial Library|martha-s-knitting-group": {
+      "decision": "keep",
+      "title": "Martha's Knitting Group",
+      "decided": "2026-12-23"
+    },
+    "series|Charlotte Hobbs Memorial Library|slow-stretchy-morning-yoga": {
+      "decision": "keep",
+      "title": "Slow, Stretchy Morning Yoga",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Charlotte Hobbs Memorial Library|storytime": {
+      "decision": "keep",
+      "title": "Storytime",
+      "decided": "2026-12-23"
+    },
+    "series|Charlotte Hobbs Memorial Library|tech-help": {
+      "decision": "keep",
+      "title": "Tech Help",
+      "decided": "2026-12-23"
+    },
+    "series|Charlotte Hobbs Memorial Library|writing-group": {
+      "decision": "keep",
+      "title": "Writing Group",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Greater Lovell Land Trust|homeschool-outing": {
+      "decision": "keep",
+      "title": "Homeschool Outing",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Greater Lovell Land Trust|puddle-ducks": {
+      "decision": "keep",
+      "title": "Puddle Ducks",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Norway Memorial Library|2027-morning-book-club": {
+      "decision": "keep",
+      "title": "2027 Morning Book Club",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Norway Memorial Library|learn-something-new-this-year": {
+      "decision": "keep",
+      "title": "Learn Something New This Year",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Norway Memorial Library|music-movement": {
+      "decision": "keep",
+      "title": "Music & Movement",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Norway Memorial Library|storytime": {
+      "decision": "keep",
+      "title": "Storytime",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Norway Memorial Library|toybox-tuesday": {
+      "decision": "keep",
+      "title": "Toybox Tuesday",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Town of Fryeburg|budget-committee-meeting": {
+      "decision": "keep",
+      "title": "Budget Committee Meeting",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Town of Fryeburg|select-board-meeting": {
+      "decision": "keep",
+      "title": "Select Board Meeting",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Waterford Library|adult-coloring-evening": {
+      "decision": "keep",
+      "title": "Adult Coloring Evening",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Waterford Library|capital-roots-produce-drop-off": {
+      "decision": "keep",
+      "title": "Capital Roots Produce Drop-Off",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Waterford Library|diamond-dot-art-club": {
+      "decision": "keep",
+      "title": "Diamond Dot Art Club",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Waterford Library|drop-in-tech-help": {
+      "decision": "keep",
+      "title": "Drop-In Tech-Help",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Waterford Library|fiber-fanatics-meet-up": {
+      "decision": "keep",
+      "title": "Fiber Fanatics Meet-Up",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Waterford Library|library-board-meeting": {
+      "decision": "keep",
+      "title": "Library Board Meeting",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Waterford Library|toddler-takeover": {
+      "decision": "keep",
+      "title": "Toddler Takeover!",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Waterford Library|waterford-readers-book-club": {
+      "decision": "keep",
+      "title": "Waterford Readers Book Club",
+      "decided": "2026-12-23",
+      "all": true
+    },
+    "series|Waterford Library|weekly-storytime": {
+      "decision": "keep",
+      "title": "Weekly Storytime",
+      "decided": "2026-12-23",
+      "all": true
+    }
+  }
+}

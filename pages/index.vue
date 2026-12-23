@@ -27,7 +27,7 @@ export default {
   },
   computed: {
     upcoming() {
-      return upcomingEvents(events, { limit: 3 });
+      return upcomingEvents(events, { limit: 3, oneOffFirst: true });
     },
   },
   head() {

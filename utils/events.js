@@ -20,15 +20,85 @@ export function todayISO(now = new Date()) {
   }).format(now);
 }
 
-export function upcomingEvents(events, { limit, categories } = {}) {
+// A repeating event is one entry with its schedule ("Every Wednesday") and its dates.
+// It is shown once, under its next date; `startDate` keeps the first one.
+function atNextDate(e, today) {
+  if (!Array.isArray(e.dates) || !e.dates.length) return e;
+  const next = e.dates.find((d) => d >= today);
+  return next ? { ...e, date: next, startDate: e.date } : null;
+}
+
+// `oneOffFirst` (for short lists like the home page's) fills the list with one-time events
+// before repeating ones, so a weekly story time doesn't crowd out the special events.
+export function upcomingEvents(events, { limit, categories, oneOffFirst } = {}) {
   const today = todayISO();
   let list = events
     .filter((e) => (e.endDate || e.date) >= today)
     .filter((e) => !categories || !categories.length || categories.includes(e.category))
-    .slice()
+    .map((e) => atNextDate(e, today))
+    .filter(Boolean)
     .sort((a, b) => a.date.localeCompare(b.date));
+  if (oneOffFirst && limit) {
+    const once = list.filter((e) => !e.schedule);
+    list = once.length >= limit ? once : [...once, ...list.filter((e) => e.schedule)].sort((a, b) => a.date.localeCompare(b.date));
+  }
   if (limit) list = list.slice(0, limit);
   return list;
+}
+
+// The towns the site covers (within about 30 minutes of Stoneham), and the general
+// interests the events collector tags events with (scripts/events/lib.js keeps the same lists).
+export const AREA_TOWNS = ["Stoneham", "Bethel", "Lovell", "Waterford", "Norway", "Bridgton", "Fryeburg"];
+export const INTEREST_NAMES = [
+  "Music & nightlife",
+  "Arts & culture",
+  "Family & kids",
+  "Outdoors & nature",
+  "Food & drink",
+  "Fitness & wellness",
+  "Classes & workshops",
+  "Holidays & festivals",
+  "Community",
+  "Town & meetings",
+];
+
+// Events written by hand have no tags: they're in Stoneham, and winter ones are outdoors.
+export function interestsOf(event) {
+  if (event.interests && event.interests.length) return event.interests;
+  return [event.category === "winter" ? "Outdoors & nature" : "Community"];
+}
+
+export function townOf(event) {
+  return event.town || "Stoneham";
+}
+
+// Minutes after midnight for "6:30 PM – 8:00 PM", for ordering a day's events; untimed last.
+export function startMinutes(time) {
+  const m = /(\d{1,2}):(\d{2})\s*([AP])M/i.exec(time || "");
+  if (!m) return 24 * 60;
+  return (Number(m[1]) % 12) * 60 + Number(m[2]) + (/p/i.test(m[3]) ? 720 : 0);
+}
+
+// Every date an event happens on from `from` on: each date of a series, each day of a
+// multi-day event (up to a month), or its one date.
+export function occurrenceDates(event, from) {
+  if (Array.isArray(event.dates) && event.dates.length) return event.dates.filter((d) => d >= from);
+  const out = [];
+  const [y, m, d] = event.date.split("-").map(Number);
+  const end = event.endDate || event.date;
+  for (let i = 0; i < 31; i++) {
+    const day = new Date(Date.UTC(y, m - 1, d + i)).toISOString().slice(0, 10);
+    if (day > end) break;
+    if (day >= from) out.push(day);
+  }
+  return out;
+}
+
+// "Every Wednesday, through Jun 16"
+export function scheduleText(event) {
+  if (!event.schedule) return "";
+  const p = parts(event.endDate || event.date);
+  return `${event.schedule}, through ${MONTHS[p.m - 1]} ${p.d}`;
 }
 
 export function monthAbbr(iso) {
@@ -57,6 +127,11 @@ export function longDate(iso) {
   });
 }
 
+function placeTown(location) {
+  const last = String(location || "").split(",").pop().replace(/\b(ME|Maine)\b.*$/, "").trim();
+  return last && !/\d/.test(last) ? last : "Stoneham";
+}
+
 export function eventJsonLd(event, siteUrl) {
   return {
     "@context": "https://schema.org",
@@ -71,7 +146,8 @@ export function eventJsonLd(event, siteUrl) {
     location: {
       "@type": "Place",
       name: event.location,
-      address: { "@type": "PostalAddress", addressLocality: "Stoneham", addressRegion: "ME", addressCountry: "US" },
+      // The town is the last part of the location ("Gould Fieldhouse, Church Street, Bethel").
+      address: { "@type": "PostalAddress", addressLocality: event.town || placeTown(event.location), addressRegion: "ME", addressCountry: "US" },
     },
   };
 }

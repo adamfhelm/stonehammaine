@@ -20,7 +20,8 @@
           <p class="upcoming__meta">
             {{ event.summary || event.location }}
             <span aria-hidden="true">•</span>
-            <time :datetime="event.date">{{ shortDate(event.date) }}</time>
+            <template v-if="event.schedule">{{ event.schedule }}</template>
+            <time v-else :datetime="event.date">{{ shortDate(event.date) }}</time>
           </p>
         </div>
       </li>

@@ -22,6 +22,1757 @@
     "description": "Sample event. Replace with real details: local crafts, baked goods and gifts."
   },
   {
+    "id": "the-nature-of-trees-art-exhibit-at-the-west-paris-library-series",
+    "title": "\"The Nature of Trees\" Art Exhibit at the West Paris Library",
+    "date": "2026-12-23",
+    "endDate": "2026-12-30",
+    "time": "1:30 PM – 6:00 PM",
+    "location": "226 Main Street, West Paris",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Paris",
+    "interests": [
+      "Arts & culture",
+      "Outdoors & nature"
+    ],
+    "description": "Now through December 30: Art Exhibit, “The Nature of Trees” by Mick Liimatta, at the West Paris Library. Library open hours are Monday and Friday, 1:30-6 p.m.; Wednesday, 1:30-7 p.m.; Saturday, 10 a.m.-2 p.m.",
+    "host": "West Paris Library",
+    "schedule": "Mondays and Wednesdays",
+    "dates": [
+      "2026-12-23",
+      "2026-12-28",
+      "2026-12-30"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=9FBRGOzBUC8jiIPcop9KaA2"
+    }
+  },
+  {
+    "id": "capital-roots-produce-drop-off-series",
+    "title": "Capital Roots Produce Drop-Off",
+    "date": "2026-12-23",
+    "endDate": "2027-06-16",
+    "time": "10:30 AM – 11:00 AM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Food & drink"
+    ],
+    "description": "Capital Roots’ Squash Hunger program is a food donation initiative that collects and distributes more than 40 tons of fresh produce to our region’s food pantries and shelters each year. The Waterford Library receives its delivery between 10:30 - 11:00 a.m. each Wednesday morning. Since 2004 Capital Roots has involved thousands of community members in […]",
+    "schedule": "Every Wednesday",
+    "dates": [
+      "2026-12-23",
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27",
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24",
+      "2027-03-03",
+      "2027-03-10",
+      "2027-03-17",
+      "2027-03-24",
+      "2027-03-31",
+      "2027-04-07",
+      "2027-04-14",
+      "2027-04-21",
+      "2027-04-28",
+      "2027-05-05",
+      "2027-05-12",
+      "2027-05-19",
+      "2027-05-26",
+      "2027-06-02",
+      "2027-06-09",
+      "2027-06-16"
+    ],
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/capital-roots-produce-drop-off/2026-12-23/"
+    }
+  },
+  {
+    "id": "harvest-gold-gallery-turns-30-2026-12-23",
+    "title": "Harvest Gold Gallery Turns 30!",
+    "date": "2026-12-23",
+    "time": "10:00 AM – 5:00 PM",
+    "location": "1082 Main Street, Center Lovell",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Arts & culture",
+      "Holidays & festivals"
+    ],
+    "description": "Harvest Gold Gallery Gratefully Celebrates 30 Years This Christmas Eve, Bill and Lynda Rudd of Harvest Gold Gallery are celebrating their 30th year at their gallery in Center Lovell, Maine. Waiting until the eve of Christmas Eve so they could help Santa make sure every new treasure was under the tree, they packed up their 2 young children in Fryeburg where business had grown. While others were watching the snowfall and anticipating the coming of Saint Nick, the Rudd family was gathering their tools, both big and small, to transform the old Severance Real Estate store into the award-winning ga…",
+    "host": "Harvest Gold Gallery",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=Q9MuElXZJA1PMtXonRF%7cPw2"
+    }
+  },
+  {
+    "id": "martha-s-knitting-group-series",
+    "title": "Martha's Knitting Group",
+    "date": "2026-12-23",
+    "endDate": "2027-02-24",
+    "time": "1:00 PM – 3:00 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "Join this group of friendly fiber artists as they work on their projects, help others, and visit on a weekly basis. It is a great place to get help, begin a new craft and get ideas for new projects. Wednesdays from 1 p.m. to 3 p.m. in the Study Room.",
+    "schedule": "Every Wednesday",
+    "dates": [
+      "2026-12-23",
+      "2026-12-30",
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27",
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24"
+    ],
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/sjxmc3kpahm95cf-dsda4-dln3r-n7wgr-gcbe4-djy24-eryp5-hzhz6-2l738-yn5am-gbs8l-8wz46-3yyk2-p5gh4-flj77-tapc3-abyrw-67885-rpzpw-r4zcm-m6m57-fksa5-7hjas-s2tap-py6kc-nspbs-j7h6h-c62rg-lfht8-9p748-yr4xg"
+    }
+  },
+  {
+    "id": "oxford-county-skiing-history-from-jockey-cap-to-jordan-bowl-series",
+    "title": "Oxford County Skiing History: From Jockey Cap to Jordan Bowl",
+    "date": "2026-12-23",
+    "endDate": "2026-12-31",
+    "time": "9:00 AM – 3:00 PM",
+    "location": "10 Broad Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Bethel",
+    "interests": [
+      "Arts & culture",
+      "Outdoors & nature"
+    ],
+    "description": "Oxford County Skiing History: From Jockey Cap to Jordan Bowl On view until further notice in the Robinson House On view in the “Western Mountains Gallery,” this colorful exhibit provided by the Maine Ski & Snowboard Museum traces the roots of alpine and Nordic skiing and ski manufacturing at sites located within or near the borders of Oxford County. Through images, artifacts, and vintage film, the display presents the fascinating story of skiing history in the highlands of western Maine.",
+    "host": "Museums of the Bethel Historical Society",
+    "cost": "Donation",
+    "schedule": "Tuesdays, Wednesdays and Thursdays",
+    "dates": [
+      "2026-12-23",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=W94mYSShycAC_fOhHksitw2"
+    }
+  },
+  {
+    "id": "story-time-at-the-bethel-library-series",
+    "title": "Story Time at the Bethel Library",
+    "date": "2026-12-23",
+    "endDate": "2027-06-16",
+    "time": "9:00 AM – 10:00 AM",
+    "location": "6 Broad Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Family & kids"
+    ],
+    "description": "The most significant thing you can do for a child is tell a story. Join us for a volunteer-led story time at the library for children 4 years old and younger.",
+    "host": "Bethel Library",
+    "cost": "Free",
+    "schedule": "Every Wednesday",
+    "dates": [
+      "2026-12-23",
+      "2026-12-30",
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27",
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24",
+      "2027-03-03",
+      "2027-03-10",
+      "2027-03-17",
+      "2027-03-24",
+      "2027-03-31",
+      "2027-04-07",
+      "2027-04-14",
+      "2027-04-21",
+      "2027-04-28",
+      "2027-05-05",
+      "2027-05-12",
+      "2027-05-19",
+      "2027-05-26",
+      "2027-06-02",
+      "2027-06-09",
+      "2027-06-16"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=TGT1QKA0sAlc75lzDknLGw2"
+    }
+  },
+  {
+    "id": "trivia-at-modern-barn-series",
+    "title": "Trivia at Modern Barn!",
+    "date": "2026-12-23",
+    "endDate": "2027-06-16",
+    "time": "6:00 PM – 9:00 PM",
+    "location": "19 Summer Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "IT'S BACK! Come in and test yourself! Bring your friends and test them!",
+    "host": "Modern Barn & Evergreen Construction 207",
+    "schedule": "Every Wednesday",
+    "dates": [
+      "2026-12-23",
+      "2026-12-30",
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27",
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24",
+      "2027-03-03",
+      "2027-03-10",
+      "2027-03-17",
+      "2027-03-24",
+      "2027-03-31",
+      "2027-04-07",
+      "2027-04-14",
+      "2027-04-21",
+      "2027-04-28",
+      "2027-05-05",
+      "2027-05-12",
+      "2027-05-19",
+      "2027-05-26",
+      "2027-06-02",
+      "2027-06-09",
+      "2027-06-16"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=OFoVvpcxtIoi6G3qXbZ5bw2"
+    }
+  },
+  {
+    "id": "baam-at-the-gem-presents-a-charlie-brown-christmas-with-heat-2026-12-24",
+    "title": "BAAM at The Gem Presents “A Charlie Brown Christmas” with Heather Pierson",
+    "date": "2026-12-24",
+    "time": "2:00 PM – 3:30 PM",
+    "location": "48 Cross Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Holidays & festivals"
+    ],
+    "description": "Join BAAM & The Gem on Christmas Eve, Thursday, December 24th for a performance of “A Charlie Brown Christmas” by the Heather Pierson Trio. Based in Conway, NH, The Heather Pierson Trio (Heather, piano and vocals; Shawn Nadeau, bass; and Craig Bryan, drums) shares their interpretation of Vince Guaraldi’s iconic soundtrack of “A Charlie Brown Christmas”, additional Guaraldi compositions, and other holiday favorites. The musical score for “A Charlie Brown Christmas”, composed by the late Vince Guaraldi and first broadcast in December of 1965, is just as poignant and touching as the story and in…",
+    "host": "Bethel Area Arts & Music (BAAM)",
+    "cost": "Pay What You Can Tickets $0-$50",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=9Sf%7chWItfZqdmSRx2S88MQ2"
+    }
+  },
+  {
+    "id": "community-pizza-night-at-loose-boots-series",
+    "title": "Community Pizza Night at Loose Boots",
+    "date": "2026-12-24",
+    "endDate": "2027-03-25",
+    "time": "4:00 PM – 8:00 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Food & drink"
+    ],
+    "description": "Community Pizza Night is back at Loose Boots Lounge! Join us every Thursday evening for good food and a chance to catch up with friends and neighbors at Mt. Abram. Personal-sized cheese pizzas are just $7 each this season. Table service is available at the dining tables inside Loose Boots Lounge, while guests seated at the picnic tables on the lodge side can order food and drinks at the counter. Whether you’re a longtime regular or joining us for the first time, we’d love to see you!",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "schedule": "Every Thursday",
+    "dates": [
+      "2026-12-24",
+      "2026-12-31",
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28",
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25",
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=JqizXyzO7GJGYeAcmlSSow2"
+    }
+  },
+  {
+    "id": "harvest-gold-gallery-turns-30-2026-12-24",
+    "title": "Harvest Gold Gallery Turns 30!",
+    "date": "2026-12-24",
+    "time": "10:00 AM – 5:00 PM",
+    "location": "1082 Main Street, Center Lovell",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Arts & culture",
+      "Holidays & festivals"
+    ],
+    "description": "Harvest Gold Gallery Gratefully Celebrates 30 Years This Christmas Eve, Bill and Lynda Rudd of Harvest Gold Gallery are celebrating their 30th year at their gallery in Center Lovell, Maine. Waiting until the eve of Christmas Eve so they could help Santa make sure every new treasure was under the tree, they packed up their 2 young children in Fryeburg where business had grown. While others were watching the snowfall and anticipating the coming of Saint Nick, the Rudd family was gathering their tools, both big and small, to transform the old Severance Real Estate store into the award-winning ga…",
+    "host": "Harvest Gold Gallery",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=FccLLfdLFGKlyKprissoPQ2"
+    }
+  },
+  {
+    "id": "karaoke-with-peter-g-at-foggy-goggle-2026-12-24",
+    "title": "Karaoke with Peter G at Foggy Goggle!",
+    "date": "2026-12-24",
+    "time": "2:00 PM – 5:00 PM",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Newry",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Come sing, and bring your friends!",
+    "host": "Sunday River Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=cl8ofyQXEKnSKhvbTcb_Kg2"
+    }
+  },
+  {
+    "id": "wagon-rides-by-deepwood-farms-at-bethel-resort-suites-series",
+    "title": "Wagon Rides By Deepwood Farms at Bethel Resort & Suites",
+    "date": "2026-12-24",
+    "endDate": "2026-12-31",
+    "time": "5:00 PM – 7:00 PM",
+    "location": "21 Broad Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Community"
+    ],
+    "description": "Enjoy an old fashioned tour of one of New England's finest hidden gems, with Deepwood Farm's gentle horses and DiAnne Ward as your driver!",
+    "host": "Bethel Resort & Suites",
+    "schedule": "Daily",
+    "dates": [
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=YNfGKD9UK6IAgE45l%7cdF9g2"
+    }
+  },
+  {
+    "id": "christmas-at-camp-2026-12-25",
+    "title": "Christmas at Camp",
+    "date": "2026-12-25",
+    "time": "4:00 PM – 10:00 PM",
+    "location": "97 Summit Drive, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Newry",
+    "interests": [
+      "Family & kids",
+      "Holidays & festivals"
+    ],
+    "description": "Join us at Camp for holiday specials on Christmas Day. Gather with family and friends for a festive dining experience in the heart of Sunday River.",
+    "host": "Camp Restaurant at Sunday River",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=tEyRkdgkY74EHabtEMmaBg2"
+    }
+  },
+  {
+    "id": "live-music-at-the-barker-bar-series",
+    "title": "LIVE MUSIC at the Barker Bar!",
+    "date": "2026-12-25",
+    "endDate": "2027-02-27",
+    "time": "3:00 PM – 6:00 PM",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Newry",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Party in South Ridge! bring your friends!",
+    "host": "Sunday River Resort",
+    "schedule": "Several days a week",
+    "dates": [
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-22",
+      "2027-01-23",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-02-05",
+      "2027-02-06",
+      "2027-02-12",
+      "2027-02-14",
+      "2027-02-15",
+      "2027-02-16",
+      "2027-02-17",
+      "2027-02-18",
+      "2027-02-19",
+      "2027-02-20",
+      "2027-02-27"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=r17qkCnzLnZ2c9SnSHch_Q2"
+    }
+  },
+  {
+    "id": "music-movement-series",
+    "title": "Music & Movement",
+    "date": "2026-12-25",
+    "endDate": "2027-06-18",
+    "time": "10:30 AM – 11:30 PM",
+    "location": "Norway Memorial Library",
+    "summary": "Norway Memorial Library",
+    "category": "community",
+    "town": "Norway",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Every Friday at 10:30 am Join us as we play and sing in a casual and fun atmosphere.",
+    "schedule": "Every Friday",
+    "dates": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-01-08",
+      "2027-01-15",
+      "2027-01-22",
+      "2027-01-29",
+      "2027-02-05",
+      "2027-02-12",
+      "2027-02-19",
+      "2027-02-26",
+      "2027-03-05",
+      "2027-03-12",
+      "2027-03-19",
+      "2027-03-26",
+      "2027-04-02",
+      "2027-04-09",
+      "2027-04-16",
+      "2027-04-23",
+      "2027-04-30",
+      "2027-05-07",
+      "2027-05-14",
+      "2027-05-21",
+      "2027-05-28",
+      "2027-06-04",
+      "2027-06-11",
+      "2027-06-18"
+    ],
+    "source": {
+      "name": "Norway Memorial Library",
+      "url": "https://norwaymemoriallibrary.org/event/music-movement/2026-12-25/"
+    }
+  },
+  {
+    "id": "community-xc-ski-days-at-carter-s-xc-ski-center-2026-12-26",
+    "title": "Community XC Ski Days at Carter's XC Ski Center",
+    "date": "2026-12-26",
+    "time": "9:00 AM – 5:00 PM",
+    "location": "786 Intervale Rd, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Bethel",
+    "interests": [
+      "Outdoors & nature"
+    ],
+    "description": "Every Winter Day at Carter's XC Ski Center - Community Ski Day for kids from SAD 17 7 SAD 44, RSU 10 and RSU 56 carterxcski.com 207-824-3880",
+    "host": "Carter's XC Ski Center & Shop & Lodging",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=7yunqS7c7pjEcl%7cmKtt_rg2"
+    }
+  },
+  {
+    "id": "d-no-and-the-full-send-live-at-loose-boots-2026-12-26",
+    "title": "D-No and the Full Send LIVE at Loose Boots!",
+    "date": "2026-12-26",
+    "time": "6:30 PM – 9:30 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "D-No and The Full Send is known for performing a mix of genres, primarily focusing on rock and folk music. Their style often incorporates elements of live music that resonate with the local culture, reflecting influences from various musical traditions, including southern rock and folk influences prevalent in Maine's music scene. Come on in and bring your friends!",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "cost": "Free",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=EyTZJR%7cq%7cOpLaV5fuUELOw2"
+    }
+  },
+  {
+    "id": "live-music-at-the-suds-2026-12-26",
+    "title": "LIVE Music at the Suds!",
+    "date": "2026-12-26",
+    "time": "7:00 PM – 10:00 PM",
+    "location": "151 Main Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Live Music at Suds Pub!",
+    "host": "Sudbury Inn & Suds Pub",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=0tsli1AynQRF9ivwH5J%7cjQ2"
+    }
+  },
+  {
+    "id": "supper-club-at-sunday-river-golf-course-series",
+    "title": "Supper Club at Sunday RIver Golf Course",
+    "date": "2026-12-26",
+    "endDate": "2027-03-13",
+    "time": "5:00 PM – 7:00 PM",
+    "location": "18 Championship Drive, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Newry",
+    "interests": [
+      "Outdoors & nature",
+      "Food & drink"
+    ],
+    "description": "This winter, The Clubhouse opens its doors on Saturday evenings for the first time. Each week, a different distinguished Maine chef takes over the kitchen and prepares a four-course dinner in an intimate mountain setting. They bring their own menu, their own way of working with Maine ingredients, and the stories behind the food. Dinner is served in two seatings with 25 guests at each.",
+    "host": "Sunday River Golf Club",
+    "schedule": "Every Saturday",
+    "dates": [
+      "2026-12-26",
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-27",
+      "2027-03-06",
+      "2027-03-13"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=0kQJ1IvjC0dOS0GbvA_yjw2"
+    }
+  },
+  {
+    "id": "luke-johanson-live-at-loose-boots-2026-12-27",
+    "title": "Luke Johanson LIVE at Loose Boots!",
+    "date": "2026-12-27",
+    "time": "4:30 PM – 7:30 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Luke Johanson - Americana roots, country folk, Irish folk, outlaw country, and bluegrass. His live shows are heavily built around \"Songs & Stories,\" blending his music with storytelling, humor, and improvisation to connect with the audience. Originally from Massachusetts, his musical foundation is heavily influenced by the rich Irish ballad tradition of New England. Having trained and worked as an actor, he relies on a dynamic stage presence and reads the room to build his setlists dynamically rather than following a rigid plan",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=L7uBmCCphMwviEElyEbjPw2"
+    }
+  },
+  {
+    "id": "jay-larkin-live-at-loose-boots-2026-12-28",
+    "title": "Jay Larkin LIVE at Loose Boots",
+    "date": "2026-12-28",
+    "time": "4:30 PM – 7:30 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Jay Larkin plays funk, rock, jam, acoustic, and blues/bluegrass music. He is the guitarist and vocalist for Skösh, a Maine-based funk-rock-jam quartet formed in 2007 that blends rock, funk, and jazz. He performs local acoustic sets, covers, and solo flatpicking or bluegrass-style guitar and vocals around Maine. He primarily plays guitar and sings, and also incorporates trumpet and harmonica into his performances.",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=Iqk7mCPrinAgEf1YJUGrLQ2"
+    }
+  },
+  {
+    "id": "storytime-series",
+    "title": "Storytime",
+    "date": "2026-12-28",
+    "endDate": "2027-02-22",
+    "time": "10:00 AM – 11:00 AM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "winter",
+    "town": "Lovell",
+    "interests": [
+      "Family & kids"
+    ],
+    "description": "Join us for Storytime every Monday unless there’s a holiday or snow day. Featuring stories, songs, rhymes, and crafts or other extension activities. Recommended for children aged 5 and under and their grown-up.Storytime can be an integral part of early literacy education, introducing young children to books, rhymes, music and other literacy-based activities.",
+    "schedule": "Every Monday",
+    "dates": [
+      "2026-12-28",
+      "2027-01-04",
+      "2027-01-11",
+      "2027-01-25",
+      "2027-02-01",
+      "2027-02-08",
+      "2027-02-22"
+    ],
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/rs5732lx6rdws5g-paajj-ksxww-pn9xx-mdpdj-pxzbk-lzn5t-zfyf8-m7kk4-2dsas-mawkb-h2efy-nprwa-6m2dj-wkjjd-lne3a-kr7zw-8ht2e-jlbkm-7lam9-jk3lg-m2fkw-p3ly5-6b39x-5x7j3"
+    }
+  },
+  {
+    "id": "eddy-betty-dinner-series",
+    "title": "Eddy & Betty Dinner",
+    "date": "2026-12-29",
+    "endDate": "2027-02-16",
+    "time": "5:30 PM – 7:30 PM",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Newry",
+    "interests": [
+      "Food & drink"
+    ],
+    "description": "Meet Eddy & Betty Share a delicious dinner, play yeti-approved games, and snuggle up for a special story time with our favorite yetis in the cozy Yeti corner of the Mahoosuc Room at South Ridge Lodge. The fun starts at 5:30PM on these special winter evenings!",
+    "host": "Sunday River Resort",
+    "schedule": "Tuesdays and Saturdays",
+    "dates": [
+      "2026-12-29",
+      "2027-01-16",
+      "2027-02-16"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=s6cQx8c7m7Faa7H3ssO3og2"
+    }
+  },
+  {
+    "id": "group-personal-training-series",
+    "title": "Group Personal Training",
+    "date": "2026-12-29",
+    "endDate": "2027-02-25",
+    "time": "9:00 AM – 12:00 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Fitness & wellness"
+    ],
+    "description": "Cost :$150 for a month's worth of sessions. Each sessions is 45-50 minutes eachWhen?Tuesdays and Thursdays: Sessions begin at 9am and 10amAges:30-70 years oldDescription:Learn how to exercise properly for weight loss, muscle toning, increased energy and stamina. Weight loss can be difficult to navigate, mainly due to conflicting voices, methods, and opinions in the health industry. In this exercise class, you will learn which exercises to do, to maximize your results while minimizing the risk of injury. 1:1 private training can be expensive, while large classes can be difficult for people to…",
+    "schedule": "Tuesdays and Thursdays",
+    "dates": [
+      "2026-12-29",
+      "2027-01-05",
+      "2027-01-07",
+      "2027-01-12",
+      "2027-01-14",
+      "2027-01-19",
+      "2027-01-21",
+      "2027-01-26",
+      "2027-01-28",
+      "2027-02-02",
+      "2027-02-04",
+      "2027-02-09",
+      "2027-02-11",
+      "2027-02-16",
+      "2027-02-18",
+      "2027-02-23",
+      "2027-02-25"
+    ],
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/6n57f2x6ltcdgry-t5nn9-bjk3x-edfx7-7a7x4-h488n-f6ls9-jfzdj-n9s9n-rh27a-8y2k6-wf3rl-me4j4-pshr6-459be-y3a6x-wsbdb-w6bpr-4nr9p-7l6ds-4xlzx-4dejn-swx9k-6zr2l"
+    }
+  },
+  {
+    "id": "knitting-crochet-circle-at-bethel-library-series",
+    "title": "Knitting & Crochet Circle at Bethel Library",
+    "date": "2026-12-29",
+    "endDate": "2027-06-15",
+    "time": "9:00 AM – 11:00 AM",
+    "location": "6 Broad Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "Join us to knit, crochet, chat and have a good time!",
+    "host": "Bethel Library",
+    "cost": "Free",
+    "schedule": "Every Tuesday",
+    "dates": [
+      "2026-12-29",
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26",
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23",
+      "2027-03-02",
+      "2027-03-09",
+      "2027-03-16",
+      "2027-03-23",
+      "2027-03-30",
+      "2027-04-06",
+      "2027-04-13",
+      "2027-04-20",
+      "2027-04-27",
+      "2027-05-04",
+      "2027-05-11",
+      "2027-05-18",
+      "2027-05-25",
+      "2027-06-01",
+      "2027-06-08",
+      "2027-06-15"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=tkHB6fnwQDcDC1PKvYOZ0A2"
+    }
+  },
+  {
+    "id": "recovery-ripples-meeting-series",
+    "title": "Recovery Ripples Meeting",
+    "date": "2026-12-29",
+    "endDate": "2027-06-15",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "186R Main Street, West Paris",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Paris",
+    "interests": [
+      "Fitness & wellness",
+      "Town & meetings"
+    ],
+    "description": "Every Tuesday at Ripple Retreat from 5pm to 6pm. This is a meeting for those in longterm recovery to discuss the good in our lives now, thanks to sobriety, rather than focusing on the bad. It’s an hour of Gratitude, sharing what we are grateful for as a direct result of our sobriety. We don’t share war stories or look in the past, we focus on today and the future. The meeting is held in person at Ripple Retreat, 186R Main Street, West Paris, ME 04289 and online at https://ripple-retreat.com/recovery-resources/.",
+    "host": "Ripple Retreat",
+    "schedule": "Every Tuesday",
+    "dates": [
+      "2026-12-29",
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26",
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23",
+      "2027-03-02",
+      "2027-03-09",
+      "2027-03-16",
+      "2027-03-23",
+      "2027-03-30",
+      "2027-04-06",
+      "2027-04-13",
+      "2027-04-20",
+      "2027-04-27",
+      "2027-05-04",
+      "2027-05-11",
+      "2027-05-18",
+      "2027-05-25",
+      "2027-06-01",
+      "2027-06-08",
+      "2027-06-15"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=421O5cQZmDaC0%7cViJtDOlw2"
+    }
+  },
+  {
+    "id": "rosie-s-boots-and-beats-line-dance-classes-series",
+    "title": "Rosie's Boots and Beats Line Dance Classes",
+    "date": "2026-12-29",
+    "endDate": "2027-06-17",
+    "time": "5:00 PM – 6:30 PM",
+    "location": "285 Main Street, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Fitness & wellness",
+      "Classes & workshops"
+    ],
+    "description": "Tuesdays at the Bethel United Methodist Church Community Annex",
+    "host": "Bethel United Methodist Church",
+    "cost": "$5",
+    "schedule": "Tuesdays and Thursdays",
+    "dates": [
+      "2026-12-29",
+      "2026-12-31",
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28",
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25",
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25",
+      "2027-04-01",
+      "2027-04-08",
+      "2027-04-15",
+      "2027-04-22",
+      "2027-04-29",
+      "2027-05-06",
+      "2027-05-13",
+      "2027-05-20",
+      "2027-05-27",
+      "2027-06-03",
+      "2027-06-10",
+      "2027-06-17"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=Ti8iKFhDFWn2YB_jxbNaiQ2"
+    }
+  },
+  {
+    "id": "soccer-clinic-with-coach-joshua-kennison-2026-12-29",
+    "title": "Soccer Clinic With Coach Joshua Kennison",
+    "date": "2026-12-29",
+    "time": "5:00 PM – 6:30 PM",
+    "location": "Gould Fieldhouse, Church Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "Grades 6-8 Have fun! Don't forget to register!",
+    "host": "Town of Bethel",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=cAWfp7dhPb4XeguY9EgrUA2"
+    }
+  },
+  {
+    "id": "toybox-tuesday-series",
+    "title": "Toybox Tuesday",
+    "date": "2026-12-29",
+    "endDate": "2027-06-15",
+    "time": "10:30 AM – 12:00 PM",
+    "location": "Norway Memorial Library",
+    "summary": "Norway Memorial Library",
+    "category": "community",
+    "town": "Norway",
+    "interests": [
+      "Arts & culture",
+      "Family & kids"
+    ],
+    "description": "Every Tuesday starting at 10:30 am Play time for children (birth-age four) and their caregivers.",
+    "schedule": "Every Tuesday",
+    "dates": [
+      "2026-12-29",
+      "2027-01-05",
+      "2027-01-12",
+      "2027-01-19",
+      "2027-01-26",
+      "2027-02-02",
+      "2027-02-09",
+      "2027-02-16",
+      "2027-02-23",
+      "2027-03-02",
+      "2027-03-09",
+      "2027-03-16",
+      "2027-03-23",
+      "2027-03-30",
+      "2027-04-06",
+      "2027-04-13",
+      "2027-04-20",
+      "2027-04-27",
+      "2027-05-04",
+      "2027-05-11",
+      "2027-05-18",
+      "2027-05-25",
+      "2027-06-01",
+      "2027-06-08",
+      "2027-06-15"
+    ],
+    "source": {
+      "name": "Norway Memorial Library",
+      "url": "https://norwaymemoriallibrary.org/event/toybox-tuesday/2026-12-29/"
+    }
+  },
+  {
+    "id": "xander-nelson-live-at-loose-boots-2026-12-29",
+    "title": "Xander Nelson LIVE at Loose Boots",
+    "date": "2026-12-29",
+    "time": "4:30 PM – 7:30 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Xander Nelson is known for fusing garage rock and pop-punk with blues influences. His music combines the energetic intensity of garage rock and pop-punk with the soulful swagger characteristic of blues, creating a unique sound that has gained attention in the New England music scene since his debut in 2017 .",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=qwdwGCoBCUHy3HMlGoa9uw2"
+    }
+  },
+  {
+    "id": "tech-help-series",
+    "title": "Tech Help",
+    "date": "2026-12-30",
+    "endDate": "2027-02-24",
+    "time": "9:00 AM – 10:30 AM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "Every Wednesday morning, library volunteers can help with your basic questions: “How do I use Zoom?” or “How do I log on to my library account on the library website?” or “How do I forward photos from my phone?” 9-10:30am or by appointment. Please call 925-3177 FMI or to schedule an appointment.",
+    "schedule": "Every Wednesday",
+    "dates": [
+      "2026-12-30",
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27",
+      "2027-02-03",
+      "2027-02-10",
+      "2027-02-17",
+      "2027-02-24"
+    ],
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/4d2y8448lzpf3nn-5az33-7c58m-s29k2-jbkd8-blzag-3k3ac-wbklw-jzjx5-ccs2s-tg7bf-herby-9lft7-6gmzw-cxse9-5h9c2-64spy-t5npc-llb9d"
+    }
+  },
+  {
+    "id": "toby-mcallister-live-at-loose-boots-2026-12-30",
+    "title": "Toby McAllister LIVE at Loose Boots",
+    "date": "2026-12-30",
+    "time": "4:30 PM – 7:30 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Toby McAllister blends classic country with Americana and Alt Country. His music features reflective lyrics and exquisite guitar playing, creating a relaxed yet vibrant energy that resonates with listeners.",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=cLMxOo0L0vEQ8UxkPO0xdQ2"
+    }
+  },
+  {
+    "id": "hoot-night-at-the-suds-series",
+    "title": "\"Hoot Night\" at the Suds!",
+    "date": "2026-12-31",
+    "endDate": "2027-06-17",
+    "time": "6:00 PM – 8:30 PM",
+    "location": "151 Main Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Come on down and bring your friends - Make some music!",
+    "host": "Sudbury Inn & Suds Pub",
+    "schedule": "Every Thursday",
+    "dates": [
+      "2026-12-31",
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28",
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25",
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25",
+      "2027-04-01",
+      "2027-04-08",
+      "2027-04-15",
+      "2027-04-22",
+      "2027-04-29",
+      "2027-05-06",
+      "2027-05-13",
+      "2027-05-20",
+      "2027-05-27",
+      "2027-06-03",
+      "2027-06-10",
+      "2027-06-17"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=fYOa0G9cbWUlBZYNomilBg2"
+    }
+  },
+  {
+    "id": "brady-chapman-and-the-soldiers-of-fortune-live-at-club-bethe-2026-12-31",
+    "title": "Brady Chapman and the Soldiers of Fortune LIVE at Club Bethel!",
+    "date": "2026-12-31",
+    "time": "9:00 PM – 2:00 AM",
+    "location": "21 Broad Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "New Year's Eve will never be the same! Come on in, and bring your friends!",
+    "host": "Bethel Resort & Suites",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=vL8t5%7cocRjj_sHlTjhppvg2"
+    }
+  },
+  {
+    "id": "fireworks-at-sunday-river-series",
+    "title": "Fireworks at Sunday River",
+    "date": "2026-12-31",
+    "endDate": "2027-02-13",
+    "time": "7:00 PM – 8:00 PM",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Newry",
+    "interests": [
+      "Outdoors & nature",
+      "Holidays & festivals"
+    ],
+    "description": "Viewing is slopeside at South Ridge Lodge, or at the Foggy Goggle deck. Free. Fireworks start at 7pm unless otherwise noted. Please check the schedule: https://www.sundayriver.com/winter-activities/fireworks",
+    "host": "Sunday River Resort",
+    "schedule": "Thursdays and Saturdays",
+    "dates": [
+      "2026-12-31",
+      "2027-01-16",
+      "2027-02-13"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=nyRaXYpovSmqT6k2EpUCmA2"
+    }
+  },
+  {
+    "id": "new-year-s-eve-at-camp-2026-12-31",
+    "title": "New Year's Eve at Camp!",
+    "date": "2026-12-31",
+    "time": "4:00 PM – 10:00 PM",
+    "location": "97 Summit Drive, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Newry",
+    "interests": [
+      "Family & kids",
+      "Holidays & festivals"
+    ],
+    "description": "Close out the year with us at Camp. We're hosting a New Year's Eve buffet dinner so you can spend less time in the kitchen and more time celebrating with the people who matter most.",
+    "host": "Camp Restaurant at Sunday River",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=3Vaf7IclYsytC9XjE08hxw2"
+    }
+  },
+  {
+    "id": "new-year-s-eve-at-foggy-goggle-2026-12-31",
+    "title": "New Year's Eve at Foggy Goggle",
+    "date": "2026-12-31",
+    "endDate": "2027-01-01",
+    "time": "9:30 PM",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Newry",
+    "interests": [
+      "Holidays & festivals"
+    ],
+    "description": "Dance into 2027 at the Foggy Goggle with live music from Shut Down Brown and a countdown to midnight.",
+    "host": "Sunday River Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=0%7cpgHIbUGP16vO2_dOOj4Q2"
+    }
+  },
+  {
+    "id": "noon-year-s-eve-2026-12-31",
+    "title": "Noon Year’s Eve!",
+    "date": "2026-12-31",
+    "time": "11:00 AM – 12:00 PM",
+    "location": "",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Family & kids",
+      "Holidays & festivals"
+    ],
+    "description": "Noon Year’s Eve is a fun and festive celebration designed for younger kids to ring in the New Year at a kid-friendly hour! The event features an exciting puppet show, a thrilling balloon drop countdown, and a special toast with sparkling apple juice. It\\'s the perfect way for little ones to enjoy the joy and […]",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/noon-years-eve-2/"
+    }
+  },
+  {
+    "id": "ring-in-the-new-year-with-the-bethel-resort-2026-12-31",
+    "title": "Ring in the New Year With The Bethel Resort",
+    "date": "2026-12-31",
+    "endDate": "2027-01-01",
+    "time": "",
+    "location": "21 Broad Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Holidays & festivals"
+    ],
+    "description": "Dine. Dance. Ring in 2027! Four-course dinner by Chef James Tessier, then Brady Chapman and the Soldiers of Fortune, live from 9pm!",
+    "host": "Bethel Resort & Suites",
+    "cost": "$69 dinner, $10 Music only",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=4_dzjCuUcqNb1q%7cr3V6H%7cA2"
+    }
+  },
+  {
+    "id": "skosh-live-at-loose-boots-2026-12-31",
+    "title": "SKOSH LIVE at Loose Boots",
+    "date": "2026-12-31",
+    "time": "7:00 PM – 10:00 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Skosh is known for their eclectic sound, blending multiple genres. They primarily identify as a funk/rock/jam band, incorporating elements of classic rock and blues into their music.",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=DSqyLDNeH_RQKR74xACCiA2"
+    }
+  },
+  {
+    "id": "carter-s-last-stand-2027-01-01",
+    "title": "Carter's Last Stand",
+    "date": "2027-01-01",
+    "time": "9:00 AM – 4:00 PM",
+    "location": "786 Intervale Rd, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Bethel",
+    "interests": [
+      "Outdoors & nature",
+      "Food & drink",
+      "Holidays & festivals"
+    ],
+    "description": "Ski in the New Year! Post your skiing kilometers and pictures. Donate to your favorite non-profit or to the Bethel Food Bank.",
+    "host": "Carter's XC Ski Center & Shop & Lodging",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=cxOG1sX5SGV5J%7cWwytSb1w2"
+    }
+  },
+  {
+    "id": "dapper-gents-duo-2027-01-01",
+    "title": "Dapper Gents Duo",
+    "date": "2027-01-01",
+    "time": "4:30 PM – 7:30 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Come on in and bring your friends!",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=fdFQX7aZH9yVy7Jo%7cRSmEg2"
+    }
+  },
+  {
+    "id": "first-day-hike-2027-01-01",
+    "title": "First Day Hike",
+    "date": "2027-01-01",
+    "time": "10:00 AM – 12:00 PM",
+    "location": "",
+    "summary": "Greater Lovell Land Trust",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Outdoors & nature"
+    ],
+    "description": "Join GLLT volunteers Sarah and Steve for a hike up Whiting Hill to celebrate the new year. Please meet at Heald and Bradley Ponds Reserve, parking lot #4.",
+    "source": {
+      "name": "Greater Lovell Land Trust",
+      "url": "https://www.gllt.org/calendar-events/2026/12/15"
+    }
+  },
+  {
+    "id": "fun-with-friends-playgroup-series",
+    "title": "Fun with Friends Playgroup",
+    "date": "2027-01-01",
+    "endDate": "2027-06-18",
+    "time": "8:00 AM – 9:30 AM",
+    "location": "32 Church Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Family & kids"
+    ],
+    "description": "New to the community? This is your space to make new friends. Tired of your own four walls during the cold weather? Make playgroup a regular outing. Looking to meet others with children the same age as yours? This is the place. Need another parent perspective on a stage your child is going through? Learn tips from others who have already experienced it. Looking for kid-friendly places to explore with your child? Learn about other's experiences or invite others to explore with you.",
+    "host": "West Parish Congregational Church",
+    "cost": "Free",
+    "schedule": "Every Friday",
+    "dates": [
+      "2027-01-01",
+      "2027-01-08",
+      "2027-01-15",
+      "2027-01-22",
+      "2027-01-29",
+      "2027-02-05",
+      "2027-02-12",
+      "2027-02-19",
+      "2027-02-26",
+      "2027-03-05",
+      "2027-03-12",
+      "2027-03-19",
+      "2027-03-26",
+      "2027-04-02",
+      "2027-04-09",
+      "2027-04-16",
+      "2027-04-23",
+      "2027-04-30",
+      "2027-05-07",
+      "2027-05-14",
+      "2027-05-21",
+      "2027-05-28",
+      "2027-06-04",
+      "2027-06-11",
+      "2027-06-18"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=qqhss_JcCj5XOPeLe2nLVg2"
+    }
+  },
+  {
+    "id": "cabin-fever-reliever-at-the-andover-congregational-church-ce-series",
+    "title": "Cabin Fever Reliever at the Andover Congregational Church CEB Building",
+    "date": "2027-01-02",
+    "endDate": "2027-04-03",
+    "time": "10:00 AM – 2:00 PM",
+    "location": "23 Elm Street, Andover",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Andover",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "The Cabin Fever Reliever will be returning for another year. It will be held at the Andover Congregational Church CEB building from 10 am - 2 pm. Please mark these dates down to get out and have some fun this winter. January 2nd, 16th, 30th. February 20th. March 6th, 20th and April 3rd. There is no charge. Bring a snack and bring your crafts to work on or complete.",
+    "host": "First Congregational Church of Andover",
+    "cost": "Free",
+    "schedule": "Every other Saturday",
+    "dates": [
+      "2027-01-02",
+      "2027-01-16",
+      "2027-01-30",
+      "2027-02-20",
+      "2027-03-06",
+      "2027-03-20",
+      "2027-04-03"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=_4B8GnK8oXwlxZzaWYnMAg2"
+    }
+  },
+  {
+    "id": "dudley-do-wrong-the-cowboy-killers-live-at-loose-boots-2027-01-02",
+    "title": "Dudley Do-Wrong & The Cowboy Killers LIVE at Loose Boots",
+    "date": "2027-01-02",
+    "time": "6:30 PM – 9:30 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Come on in and bring your friends!",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=i8lume5AavPOUz7PEiJTzQ2"
+    }
+  },
+  {
+    "id": "mixology-at-sliders-series",
+    "title": "Mixology at Sliders",
+    "date": "2027-01-02",
+    "endDate": "2027-02-13",
+    "time": "5:30 PM – 8:00 PM",
+    "location": "27 Grand Circle, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Newry",
+    "interests": [
+      "Food & drink"
+    ],
+    "description": "Shake things up this winter with hands-on cocktail classes at Sliders. Learn the art of mixing classic drinks from the pros, then take your new skills (and a cocktail kit) home with you. Each session features three signature cocktails made with premium spirits. You'll get two drinks to sip while you learn, plus everything you need to recreate the magic at home. Stick around after class to mingle on the Balcony and show off your newfound bartending skills. $50 per person",
+    "host": "Sliders Restaurant",
+    "schedule": "A Saturday each month",
+    "dates": [
+      "2027-01-02",
+      "2027-01-16",
+      "2027-02-13"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=j9j3AoA7YXtkeMuMbsL%7c6Q2"
+    }
+  },
+  {
+    "id": "wall-e-presented-by-the-maine-mineral-and-gem-museum-2027-01-02",
+    "title": "Wall - E Presented by The Maine Mineral and Gem Museum",
+    "date": "2027-01-02",
+    "time": "2:00 PM – 4:15 PM",
+    "location": "99 Main Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Start the new year with a movie night at MMGM! Join us January 2nd from 2pm to 4:15pm for a Movie at the Museum. Plant a spruce tree to take home, (activity in the Discovery Gallery before screening), then settle in for the evening’s feature: WALL-E! Bring your own blanket, pillow, or lawn chair!",
+    "host": "Maine Mineral and Gem Museum",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=9z5pnwhAWiF23GKsm0mtzA2"
+    }
+  },
+  {
+    "id": "all-booked-up-short-story-club-2027-01-05",
+    "title": "All Booked Up: Short Story Club",
+    "date": "2027-01-05",
+    "time": "7:00 PM – 8:00 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "This short story club meets on the 1st Tuesday of the month (usually) from 7-8pm via zoom. Each month, we'll read all read a short story or essay and then come together to discuss it. This group is perfect for those of us who don't have time to read novels or those who imply love short forms! Join HERE January’s Story: “High School” by Calvin Gimpelevich",
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/lxpkgmy6w8ma73x-kthxd-z73cp-s89yf-7j3bs-jj4y8-flmdj-ds7rt-45e56-aszml-4rmp5-76kt8-g625a-xgg7n-2saak"
+    }
+  },
+  {
+    "id": "toddler-takeover-series",
+    "title": "Toddler Takeover!",
+    "date": "2027-01-05",
+    "endDate": "2027-06-01",
+    "time": "10:30 AM – 12:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Family & kids"
+    ],
+    "description": "Bring your little ones to the library for a fun-filled time with a variety of toys and activities! Enjoy a ball pit with tunnels, dress-up clothes, a play kitchen, and more. While all ages are welcome, this event is especially perfect for children 6 and under.",
+    "schedule": "First Tuesday of the month",
+    "dates": [
+      "2027-01-05",
+      "2027-02-02",
+      "2027-03-02",
+      "2027-04-06",
+      "2027-05-04",
+      "2027-06-01"
+    ],
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/toddler-takeover/2027-01-05/"
+    }
+  },
+  {
+    "id": "diamond-dot-art-club-series",
+    "title": "Diamond Dot Art Club",
+    "date": "2027-01-06",
+    "endDate": "2027-06-02",
+    "time": "6:00 PM – 7:30 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Come hang out with fellow crafters for this fun yet mindful art form! Bring your own projects, or choose from a variety of kits we have available. From stickers, to keychains, to full canvases, we will have many options to choose from! Open to teens and adults, beginners welcome! RSVP below or call the library at 518-237-0891.",
+    "schedule": "First Wednesday of the month",
+    "dates": [
+      "2027-01-06",
+      "2027-02-03",
+      "2027-03-03",
+      "2027-04-07",
+      "2027-05-05",
+      "2027-06-02"
+    ],
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/diamond-dot-art-club-7/"
+    }
+  },
+  {
+    "id": "qigong-with-heather-2027-01-06",
+    "title": "Qigong with Heather",
+    "date": "2027-01-06",
+    "time": "10:00 AM – 11:00 AM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Fitness & wellness"
+    ],
+    "description": "Looking to start a new mindfulness practice in 2027 that includes gentle movement? Qigong might be for you! Qigong is an ancient, integrated practice of dynamic movement, breathing, and meditation. Heather, who has kept a daily qigong practice since first learning it in 2019, will guide the group through the shibashi sequence of 18 movements. All ages and abilities welcome!",
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/2027/1/6/qigong-with-heather"
+    }
+  },
+  {
+    "id": "slow-stretchy-morning-yoga-series",
+    "title": "Slow, Stretchy Morning Yoga",
+    "date": "2027-01-06",
+    "endDate": "2027-01-27",
+    "time": "6:30 AM – 8:00 AM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Fitness & wellness"
+    ],
+    "description": "Slow, Stretchy Morning Yoga$65 prepay by 1/6$17 Drop in FMI contact Barefoot.Nichole@gmail.com",
+    "schedule": "Every Wednesday",
+    "dates": [
+      "2027-01-06",
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+    ],
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/2027/1/6/slow-stretchy-morning-yoga"
+    }
+  },
+  {
+    "id": "book-chat-2027-01-07",
+    "title": "Book Chat",
+    "date": "2027-01-07",
+    "time": "12:00 PM – 1:00 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Like to chat about books? Want to learn about favorites? Want to share your love of reading with others who love books? Bring your lunch and join Rosie and Jen for a book chat!Occurs every first Thursday of the month.",
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/2024/3/7/book-chat-kb765-rrhhz-ewk5x-jm486-2bhbw-cp6bz-5dals-xknzp-fa724-cc56y-ha7tg-gejbg-amtpd-4gmkj-ewxfg-kmne5-k2pbg-ptm8a-dptr3-8bxy4-z2bwk-ma3bb-8d4j9-s4d29-npabz-asw2z"
+    }
+  },
+  {
+    "id": "drop-in-tech-help-series",
+    "title": "Drop-In Tech-Help",
+    "date": "2027-01-07",
+    "endDate": "2027-06-17",
+    "time": "10:00 AM – 11:00 AM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "Join a staff member for hands-on help with your tech needs! Bring your laptop, phone, or tablet with you and any questions you might have and learn to unlock the full potential of your own devices. Tech-Time is a drop-in event every first and third Thursday from 10-11 am, no registration required. If unsure of whether the library can help with your issue, please call ahead: (518) 237-0891.",
+    "schedule": "Every other Thursday",
+    "dates": [
+      "2027-01-07",
+      "2027-01-21",
+      "2027-02-04",
+      "2027-02-18",
+      "2027-03-04",
+      "2027-03-18",
+      "2027-04-01",
+      "2027-04-15",
+      "2027-05-06",
+      "2027-05-20",
+      "2027-06-03",
+      "2027-06-17"
+    ],
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/drop-in-tech-help-2/2027-01-07/"
+    }
+  },
+  {
+    "id": "fiber-fanatics-meet-up-series",
+    "title": "Fiber Fanatics Meet-Up",
+    "date": "2027-01-07",
+    "endDate": "2027-06-17",
+    "time": "2:00 PM – 4:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "Join our weekly group at the library where we celebrate all crafty hobbies including knitting, crochet, embroidery, and more! All levels of experience welcome but should know the basics. No registration is required.",
+    "schedule": "Every Thursday",
+    "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28",
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18",
+      "2027-02-25",
+      "2027-03-04",
+      "2027-03-11",
+      "2027-03-18",
+      "2027-03-25",
+      "2027-04-01",
+      "2027-04-08",
+      "2027-04-15",
+      "2027-04-22",
+      "2027-04-29",
+      "2027-05-06",
+      "2027-05-13",
+      "2027-05-20",
+      "2027-05-27",
+      "2027-06-03",
+      "2027-06-10",
+      "2027-06-17"
+    ],
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/fiber-fanatics-meet-up-2/2027-01-07/"
+    }
+  },
+  {
+    "id": "mahjong-series",
+    "title": "Mahjong",
+    "date": "2027-01-07",
+    "endDate": "2027-02-18",
+    "time": "2:30 PM – 4:30 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "Have an interest in learning to play Mahjong? Join us for a multi-generational group of people aged 10 to infinity. Interested in learning to play? Join us! Already know how but want a group to play with? Join us! Open to the first three people to sign up and if there is more interest, the next group of four to sign up. Observers who just want to check it out are also welcome! To sign up call Joe at 207-925-2848 or email jferigno3@gmail.com",
+    "schedule": "Every Thursday",
+    "dates": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28",
+      "2027-02-04",
+      "2027-02-11",
+      "2027-02-18"
+    ],
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/xfwh8w3cwg3wrgg-76pg7-sfzw3-kf3ew-j4grj-e5g2n-lll39-mhfax-6rgxx-3ejcf-96pcr-5w54d-mczmd-g628g-jprxb-w76rz"
+    }
+  },
+  {
+    "id": "online-author-talk-jeff-kinney-2027-01-07",
+    "title": "Online Author Talk: Jeff Kinney",
+    "date": "2027-01-07",
+    "time": "4:00 PM – 4:30 PM",
+    "location": "NY",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Join us online for a hilarious, action-packed virtual conversation with #1 international bestselling author Jeff Kinney as he introduces the 21st book in his globally beloved series, Diary of a Wimpy Kid: Fight or Flight. Greg Heffley is about to learn that surviving middle school is no easy feat. In Fight or Flight, Greg’s hard-earned expertise on navigating the rough-and-tumble world of middle school is put to the test. When a secret binder filled with Greg’s notes on the school’s biggest bullies falls into the wrong hands, his world quickly begins to unravel. Now it’s a race against time b…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/online-author-talk-jeff-kinney/"
+    }
+  },
+  {
+    "id": "steve-moore-live-at-loose-boots-2027-01-07",
+    "title": "Steve Moore LIVE at Loose Boots!",
+    "date": "2027-01-07",
+    "time": "4:30 PM – 7:30 PM",
+    "location": "308 Howe Hill Road, Greenwood",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Greenwood",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Americana, folk, country, blues, rock & roll, R&B, and classic covers",
+    "host": "Loose Boots Lounge at Mt. Abram Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=bf4M8IPcsMGi5R2r%7cqOsjw2"
+    }
+  },
+  {
+    "id": "weekly-storytime-series",
+    "title": "Weekly Storytime",
+    "date": "2027-01-08",
+    "endDate": "2027-06-18",
+    "time": "10:30 AM – 11:30 AM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Family & kids"
+    ],
+    "description": "Join us for stories, crafts, and playtime every Friday at 10:30. Best for ages 3-5, but all ages welcome! No registration required.",
+    "schedule": "Every Friday",
+    "dates": [
+      "2027-01-08",
+      "2027-01-15",
+      "2027-01-22",
+      "2027-02-05",
+      "2027-02-12",
+      "2027-02-19",
+      "2027-02-26",
+      "2027-03-05",
+      "2027-03-12",
+      "2027-03-19",
+      "2027-03-26",
+      "2027-04-02",
+      "2027-04-09",
+      "2027-04-16",
+      "2027-04-23",
+      "2027-04-30",
+      "2027-05-07",
+      "2027-05-14",
+      "2027-05-21",
+      "2027-05-28",
+      "2027-06-04",
+      "2027-06-11",
+      "2027-06-18"
+    ],
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/weekly-storytime-2-2-2/2027-01-08/"
+    }
+  },
+  {
+    "id": "reusable-journal-covers-2027-01-09",
+    "title": "Reusable Journal Covers",
+    "date": "2027-01-09",
+    "time": "11:00 AM – 1:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Family & kids",
+      "Outdoors & nature",
+      "Classes & workshops"
+    ],
+    "description": "Join the library for a class where you will learn to sew your very own journal cover using faux leather with a beautiful lace print. Start the new year with a new skill! All materials including journals will be provided. Open to ages 14 and up. Registration is required and opens one month prior to program date. Register below or call 518-237-0891.",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/reusable-journal-covers/"
+    }
+  },
+  {
     "id": "winter-trail-day",
     "placeholder": true,
     "title": "Winter Trail Day",
@@ -33,6 +1784,963 @@
     "description": "Sample event. Replace with real details: a guided snowshoe outing for all ability levels."
   },
   {
+    "id": "2027-morning-book-club-series",
+    "title": "2027 Morning Book Club",
+    "date": "2027-01-12",
+    "endDate": "2027-04-20",
+    "time": "9:00 AM – 10:00 AM",
+    "location": "Norway Memorial Library",
+    "summary": "Norway Memorial Library",
+    "category": "community",
+    "town": "Norway",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "January 12, 2027, Year of Wonders by Geraldine Brooks When the plague is carried from London to a remote village in 1666, eighteen-year-old housemaid Anna emerges as an unlikely heroine and healer. February 16, 2027, Upward Bound by Woody Brown March 16, 2027, Circe by Madeline Miller April 20, 2027, Whistler, by Ann Patchett Norway Memorial Library […]",
+    "schedule": "A Tuesday each month",
+    "dates": [
+      "2027-01-12",
+      "2027-02-16",
+      "2027-03-16",
+      "2027-04-20"
+    ],
+    "source": {
+      "name": "Norway Memorial Library",
+      "url": "https://norwaymemoriallibrary.org/event/morning-book-club-2/2027-01-12/"
+    }
+  },
+  {
+    "id": "dep-training-winter-erosion-and-sediment-control-2027-01-12",
+    "title": "DEP Training: Winter Erosion and Sediment Control",
+    "date": "2027-01-12",
+    "time": "12:00 PM – 4:00 PM",
+    "location": "Maine Lake Science Center, 51 Willett Road, Bridgton",
+    "summary": "Lakes Environmental Association",
+    "category": "winter",
+    "town": "Bridgton",
+    "interests": [
+      "Community"
+    ],
+    "description": "A training program on preventing erosion and controlling sediment during winter construction work, covering options for winter soil disturbance and the regulations contractors must comply with. It offers 4 Continuing Education Hours (CEH) for a $60 fee, with coffee and light refreshments provided.",
+    "source": {
+      "name": "Lakes Environmental Association",
+      "url": "https://mainelakes.org/event/dep-training-winter-erosion-and-sediment-control/"
+    }
+  },
+  {
+    "id": "library-board-meeting-series",
+    "title": "Library Board Meeting",
+    "date": "2027-01-12",
+    "endDate": "2027-06-08",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Town & meetings"
+    ],
+    "description": "The Board of Trustees meets monthly at the library on the 2nd Tuesday of the month beginning at 6pm unless otherwise noted. All meetings are open to the public. Interested parties can view the board meeting agenda and other items to be discussed here. Documents will be uploaded for viewing 24 hours in advance of the Tuesday meeting. A public comment period will be available at the beginning of each meeting.",
+    "schedule": "Second Tuesday of the month",
+    "dates": [
+      "2027-01-12",
+      "2027-02-09",
+      "2027-03-09",
+      "2027-04-13",
+      "2027-05-11",
+      "2027-06-08"
+    ],
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/library-board-meeting/2027-01-12/"
+    }
+  },
+  {
+    "id": "online-author-talk-sean-sherman-2027-01-12",
+    "title": "Online Author Talk: Sean Sherman",
+    "date": "2027-01-12",
+    "time": "2:00 PM – 3:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Join us for an online conversation with acclaimed Oglala Lakota chef Sean Sherman as he talks about Turtle Island: Foods and Traditions of the Indigenous Peoples of North America, a national bestseller named one of the year’s best cookbooks by The New York Times, The Washington Post, Smithsonian Magazine, and Library Journal. Growing up on South Dakota’s Pine Ridge Reservation, Oglala Lakota chef Sean Sherman understood that his people’s food was rich in flavor, heritage, and connection to the land. It was in the midst of a successful restaurant career mainly cooking European cuisines that he…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/online-author-talk-sean-sherman/"
+    }
+  },
+  {
+    "id": "puddle-ducks-series",
+    "title": "Puddle Ducks",
+    "date": "2027-01-12",
+    "endDate": "2027-06-01",
+    "time": "10:00 AM – 11:00 AM",
+    "location": "",
+    "summary": "Greater Lovell Land Trust",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Family & kids"
+    ],
+    "description": "Puddle Ducks is a FREE program meant for children 6 or under with a caregiver. Each week will be themed and include a story time, a brief trail walk, and an activity.",
+    "schedule": "Every other Tuesday",
+    "dates": [
+      "2027-01-12",
+      "2027-01-26",
+      "2027-02-09",
+      "2027-02-23",
+      "2027-03-09",
+      "2027-03-23",
+      "2027-04-06",
+      "2027-04-20",
+      "2027-05-04",
+      "2027-05-18",
+      "2027-06-01"
+    ],
+    "source": {
+      "name": "Greater Lovell Land Trust",
+      "url": "https://www.gllt.org/calendar-events/2024/10/8-pjgnj-eyhxf-b4bhh-wdksd-a495t-hty2c-cr2lp-l8klb-934wz-whfa6-h367c-bnd8f-bdc97-xdgtf-3f4wg-p3esc-xbw5y-dtfrg-5ce2b-2y4wd-n5754-wha2m-rlxp6-ndaep-e9wpm-x5bb5-4jdk6-bhlc8"
+    }
+  },
+  {
+    "id": "cabin-fever-fun-2027-01-13",
+    "title": "Cabin Fever Fun",
+    "date": "2027-01-13",
+    "time": "1:00 PM – 4:00 PM",
+    "location": "208 Main Street, West Paris",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Paris",
+    "interests": [
+      "Arts & culture",
+      "Classes & workshops",
+      "Town & meetings"
+    ],
+    "description": "January 13th and 27th 1-4PM Cabin Fever Fun at The First Universalist Church of West Paris. This event is open to everyone. There will be puzzles to work on, cribbage boards, cards and board games available to play. You are encouraged to bring your own games and friends. Snacks and socializing will be enjoyed by all. February dates will be announced later.",
+    "host": "First Universalist Church of West Paris",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=nfw4KO36u7pUecwgBXAJeA2"
+    }
+  },
+  {
+    "id": "community-writes-series",
+    "title": "Community Writes!",
+    "date": "2027-01-13",
+    "endDate": "2027-06-09",
+    "time": "5:00 PM – 6:00 PM",
+    "location": "226 Main Street, West Paris",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Paris",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "“Community Writes” 2nd Wednesday of the month, West Paris Library 5-6 PM facilitated by Stephanie Frykholm. The purpose is a monthly gathering to sustain your spirit in these unsettling times. Come join us each month to write with others in a safe, respectful space, using prompts designed to help you explore such questions as: How am I experiencing my life? What are grief and fear teaching me? What am I being called to? How do I live a meaningful life in today’s world? Drop-ins are welcome. Join as you are able. Registration is not required although RSVPs are appreciated. Bring a writing pen…",
+    "host": "West Paris Library",
+    "schedule": "Second Wednesday of the month",
+    "dates": [
+      "2027-01-13",
+      "2027-02-10",
+      "2027-03-10",
+      "2027-04-14",
+      "2027-05-12",
+      "2027-06-09"
+    ],
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=seEYF%7cG_a32KZX3Cidc%7cAA2"
+    }
+  },
+  {
+    "id": "hobbs-story-swap-2027-01-13",
+    "title": "Hobbs Story Swap",
+    "date": "2027-01-13",
+    "time": "2:00 PM – 3:30 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "LANGUAGES! at the Hobbs Story Swap That's a big topic! Food for so many stories, about languages we know, languages we don’t understand but need to, languages we’ve tried to learn or to speak, with mixed results. Sign languages. Languages of love, of flowers, of coded messages. (During the pandemic, when our faces were masked, we all learned a new language of eyes and eyebrows....) Languages people have used to exclude others from understanding. Languages people have tried not to speak — or have been forbidden to use. Such a world of possibilities! Please come to our online meeting on Wednesd…",
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/dad4fxekp9w62ca-7glps-rd3re-dwzx7-72bpr-jpbw6-xfdnp-aglzz-3ltkd-byzpd"
+    }
+  },
+  {
+    "id": "learn-something-new-this-year-series",
+    "title": "Learn Something New This Year",
+    "date": "2027-01-13",
+    "endDate": "2027-01-27",
+    "time": "1:30 PM – 4:30 PM",
+    "location": "Norway Memorial Library",
+    "summary": "Norway Memorial Library",
+    "category": "community",
+    "town": "Norway",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "Teen Services presents “Learn Something New This New Year” Norway Memorial Library is celebrating 2027 with a “Learn Something New This New Year” campaign in the Teen Room. As a part of the campaign we are hosting a series of three workshops, all on Wednesdays from 1:30-4:30pm in the Teen Room. The first workshop is […]",
+    "schedule": "Every Wednesday",
+    "dates": [
+      "2027-01-13",
+      "2027-01-20",
+      "2027-01-27"
+    ],
+    "source": {
+      "name": "Norway Memorial Library",
+      "url": "https://norwaymemoriallibrary.org/event/learn-something-new-this-year/2027-01-13/"
+    }
+  },
+  {
+    "id": "economic-development-and-strategic-planning-committee-meetin-2027-01-14",
+    "title": "Economic Development and Strategic Planning Committee Meeting",
+    "date": "2027-01-14",
+    "time": "3:00 PM – 4:00 PM",
+    "location": "- 16 Lovewell Pond Road Fryeburg ME 04037",
+    "summary": "Town of Fryeburg",
+    "category": "community",
+    "town": "Fryeburg",
+    "interests": [
+      "Town & meetings"
+    ],
+    "description": "https://www.fryeburgmaine.org/calendar.aspx?EID=452",
+    "source": {
+      "name": "Town of Fryeburg",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    }
+  },
+  {
+    "id": "select-board-meeting-public-hearing-ordinance-for-the-recall-2027-01-14",
+    "title": "Select Board Meeting/Public Hearing Ordinance for the Recall of Elected Municipal Officials.",
+    "date": "2027-01-14",
+    "time": "6:00 PM – 8:00 PM",
+    "location": "TOWN OF FRYEBURG SELECT BOARD PUBLIC HEARINGSThere will be a Public Hearing on Thursday January 14, 2027, at the David & Doris Hastings Community Center, 59 Re…",
+    "summary": "Town of Fryeburg",
+    "category": "community",
+    "town": "Fryeburg",
+    "interests": [
+      "Town & meetings"
+    ],
+    "description": "https://www.fryeburgmaine.org/calendar.aspx?EID=430",
+    "source": {
+      "name": "Town of Fryeburg",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    }
+  },
+  {
+    "id": "tea-blending-workshop-2027-01-14",
+    "title": "Tea Blending Workshop",
+    "date": "2027-01-14",
+    "time": "6:30 PM – 7:30 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "Join us for a tea blending workshop with Short & Stout Tea Company! You’ll learn about different teas, herbs and their flavor profile and then you will get to mix your own tea blend that you can brew and taste during the class. Registration required. Open to teens and adults.",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/tea-blending-workshop/"
+    }
+  },
+  {
+    "id": "winter-potluck-2027-01-14",
+    "title": "Winter Potluck",
+    "date": "2027-01-14",
+    "time": "5:30 PM – 7:00 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "winter",
+    "town": "Lovell",
+    "interests": [
+      "Food & drink"
+    ],
+    "description": "Beat cabin fever, the winter blues, or just plain old boredom by having dinner with friends old and new! Bring a dish to share! We have an oven and a microwave oven available for reheating",
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/2027/1/14/winter-potluck"
+    }
+  },
+  {
+    "id": "writing-group-series",
+    "title": "Writing Group",
+    "date": "2027-01-14",
+    "endDate": "2027-02-11",
+    "time": "1:00 PM – 2:30 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "The CHML Writing Group meets the second and fourth Thursdays of each month from 1 to 2:30pm. It is a friendly group for all styles and types of writing. Some write poetry, some short stories, others memoirs, diaries, novels or plays. Each week a different member leads the group. We begin with a writing quote to get us going, then share what we each are working on. The leader chooses the focus of the day, be it setting, point of view, idioms, etc. We often follow a writing prompt then spend time free writing. Those who wish may share a piece of writing. We inspire and learn from each other as…",
+    "schedule": "Every other Thursday",
+    "dates": [
+      "2027-01-14",
+      "2027-01-28",
+      "2027-02-11"
+    ],
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/tw7lph27wx2alrp-nfy7d-8b32d-845sn-5jrlf-gktgn-e7fzl-sbsef-9l998-y7582-ktkzm-ms7k5-kaz5c-clray-xd9kj-ecjwf-m7tj7-5lfey-parlb-bgf3l-s2yxm"
+    }
+  },
+  {
+    "id": "homeschool-outing-series",
+    "title": "Homeschool Outing",
+    "date": "2027-01-15",
+    "endDate": "2027-05-14",
+    "time": "10:00 AM – 11:30 AM",
+    "location": "",
+    "summary": "Greater Lovell Land Trust",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Family & kids"
+    ],
+    "description": "Homeschool Outings are FREE monthly, themed gatherings for homeschoolers and their caregivers. Activities are geared towards kiddos ages 7-13. All lessons are aligned with NGSS.",
+    "schedule": "A Friday each month",
+    "dates": [
+      "2027-01-15",
+      "2027-02-12",
+      "2027-03-12",
+      "2027-04-16",
+      "2027-05-14"
+    ],
+    "source": {
+      "name": "Greater Lovell Land Trust",
+      "url": "https://www.gllt.org/calendar-events/2027/1/15"
+    }
+  },
+  {
+    "id": "blood-on-the-clocktower-social-deduction-game-for-adults-2027-01-16",
+    "title": "Blood on the Clocktower (Social Deduction Game for Adults)",
+    "date": "2027-01-16",
+    "time": "2:00 PM – 6:00 PM",
+    "location": "NY",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Community"
+    ],
+    "description": "“Blood on the Clocktower is a game of murder and mystery, lies and logic, deduction and deception for five-to-twenty courageous players and one devious storyteller. A social game played in person, seated in a circle, each player receives either a ‘good’ or ‘evil’ token with their unique character on it. Good players share information to solve the mystery whilst evil players lie about who they are and what they know. The good team wins if they can piece together their knowledge, trust each other, and execute the demon. The evil team wins if the demon can sow distrust, evade detection, and wipe…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/blood-on-the-clocktower-social-deduction-game-for-adults/"
+    }
+  },
+  {
+    "id": "currents-of-knowledge-book-club-2027-01-16",
+    "title": "Currents of Knowledge Book Club",
+    "date": "2027-01-16",
+    "time": "10:30 AM – 11:30 AM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Join us for our nonfiction book club! Meets the third Saturday of the month from 10:30 – 11:30 a.m. Whether you’re a devoted nonfiction reader or simply curious to explore new ideas, you’re warmly invited to join the conversation. No registration is required—just bring your curiosity and a love of learning. With a primary focus on memoirs, science, and nature writing, each selection invites thoughtful discussion and fresh perspectives. From personal journeys and groundbreaking discoveries to explorations of the natural world, the group gathers to learn together and share insights. The club ma…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/currents-of-knowledge-book-club-7/"
+    }
+  },
+  {
+    "id": "martin-luther-king-weekend-at-sunday-river-2027-01-16",
+    "title": "Martin Luther King Weekend at Sunday River",
+    "date": "2027-01-16",
+    "endDate": "2027-01-18",
+    "time": "",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Newry",
+    "interests": [
+      "Outdoors & nature"
+    ],
+    "description": "Grab your crew, pack up the car, and head to Sunday River for three days of skiing, riding, and winter vibes.",
+    "host": "Sunday River Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=jQuxelKBghWVQkgfgTrtOA2"
+    }
+  },
+  {
+    "id": "snow-sculpture-competition-2027-01-16",
+    "title": "Snow Sculpture Competition",
+    "date": "2027-01-16",
+    "time": "7:00 AM – 7:00 PM",
+    "location": "8 Station Place, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Bethel",
+    "interests": [
+      "Outdoors & nature"
+    ],
+    "description": "Community members, families, and businesses can build snow sculptures in 20'x20' sections located at The Bethel Area Chamber of Commerce, the edges of what used to be \"the snowman lot\" (the empty lot across from The Gem Theater), and Norway Savings Bank where the Farmer's Market takes place in the summer months. The scheduled \"build days\" will be on January 16, 17, 23, 24, and 30, with a bigger celebration and winner announcement on the 30th at the Chamber. Throughout the competition, we will post pictures of the sculptures and take people's online \"reactions and comments\" into account when d…",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=YqHl%7c09NdrC1Zo2amNnZZg2"
+    }
+  },
+  {
+    "id": "wooden-ski-day-at-carter-s-xc-ski-center-2027-01-17",
+    "title": "Wooden Ski Day at Carter's XC Ski Center",
+    "date": "2027-01-17",
+    "time": "9:00 AM – 5:00 PM",
+    "location": "786 Intervale Rd, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Bethel",
+    "interests": [
+      "Outdoors & nature"
+    ],
+    "description": "Annual Fundraiser for the Maine Ski & Snowboard Museum. Family fun celebration of Nordic skiing's history! Free trail pass for folks on wooden skis. Any skis are accepted and invited. Costume parade: Wear your old vintage or Retro Nordic ski clothing and be in the parade. Get in the spirit of celebrating the history of Nordic skiing. Prizes will be given to three winners in these three categories: 1) Most Old Timey or traditional Nordic Ski Wear; 2) Retro 70s/80s clothing; 3) Most Overall Creative. The ski parade starts at 1pm. Ski Historian, Glen Parkinson from Maine Ski Museum, will share h…",
+    "host": "Carter's XC Ski Center & Shop & Lodging",
+    "cost": "Free",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=8dwhzWK3VUoxCwc9_fIGIw2"
+    }
+  },
+  {
+    "id": "chml-board-meeting-2027-01-19",
+    "title": "CHML Board Meeting",
+    "date": "2027-01-19",
+    "time": "4:00 PM – 5:00 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Town & meetings"
+    ],
+    "description": "The CHML Board meeting takes place every 3rd Tuesday of the month. We welcome and encourage members of the community to attend as a way to voice your concerns, ideas, opportunities or comments. Join on Zoom",
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/4lc8czx3zhj4cgg-7jwlz-ay98d-trlge-z22p9"
+    }
+  },
+  {
+    "id": "morning-book-club-2027-01-19",
+    "title": "Morning Book Club",
+    "date": "2027-01-19",
+    "time": "8:00 AM – 9:00 AM",
+    "location": "Norway Memorial Library",
+    "summary": "Norway Memorial Library",
+    "category": "community",
+    "town": "Norway",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Morning Book Club upcoming selections and meeting dates are: October 20, 2026, “My Friends” by Fredrik Backman “My Friends” is the story of four teenagers whose friendship creates a bond so powerful that it changes a stranger’s life twenty-five years later. November 17, 2026, “The Things We Never Say” by Elizabeth Strout In “The Things We Never Say”, Artie Dam’s life is transformed by a shocking revelation. Forced to reevaluate his relationships and identity, Artie embarks on a moving journey of self-discovery, change, and acceptance. January 19, 2027, “Year of Wonders” by Geraldine Brooks Wh…",
+    "source": {
+      "name": "Norway Memorial Library",
+      "url": "https://norwaymemoriallibrary.org/event/morning-book-club/2027-01-19/"
+    }
+  },
+  {
+    "id": "business-after-hours-tba-2027-01-21",
+    "title": "Business After Hours - TBA",
+    "date": "2027-01-21",
+    "time": "4:30 PM – 6:00 PM",
+    "location": "",
+    "summary": "Oxford Hills Chamber of Commerce",
+    "category": "community",
+    "town": "Norway",
+    "interests": [
+      "Community"
+    ],
+    "description": "A community networking event sponsored by the Oxford Hills Chamber of Commerce hosted by TBA",
+    "cost": "FREE",
+    "source": {
+      "name": "Oxford Hills Chamber of Commerce",
+      "url": "https://www.oxfordhillsmaine.com/event-detail?e=XmdsNwI_XHpQhv5YrzQauw2"
+    }
+  },
+  {
+    "id": "edible-birdhouses-2027-01-21",
+    "title": "Edible Birdhouses",
+    "date": "2027-01-21",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Outdoors & nature"
+    ],
+    "description": "Get creative and give our feathered friends a treat! In this fun, hands-on workshop, participants will decorate their very own edible birdhouses using seeds and nuts. Take your creation home and enjoy watching your feathered visitors feast!Recommended for ages 10 +. Allergy warning: We will be working with several kinds of nuts.",
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/2026/12/17/edible-birdhouses"
+    }
+  },
+  {
+    "id": "winter-erosion-and-sediment-control-training-2027-01-21",
+    "title": "Winter Erosion and Sediment Control Training",
+    "date": "2027-01-21",
+    "time": "",
+    "location": "Maine Lake Science Center, 51 Willett Road, Bridgton",
+    "summary": "Lakes Environmental Association",
+    "category": "winter",
+    "town": "Bridgton",
+    "interests": [
+      "Community"
+    ],
+    "description": "This course is required to become Certified in Erosion and Sedimentation Control Practices by the Maine Department of Environmental Protection (DEP).",
+    "source": {
+      "name": "Lakes Environmental Association",
+      "url": "https://mainelakes.org/event/erosion-control-practices/"
+    }
+  },
+  {
+    "id": "a-concert-featuring-duo-envol-an-afternoon-of-music-with-flu-2027-01-22",
+    "title": "A concert featuring Duo Envol: an afternoon of music with flute & cello",
+    "date": "2027-01-22",
+    "time": "2:30 PM – 3:30 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Music & nightlife"
+    ],
+    "description": "Duo Envol (Melanie Chirignan and Laura Melnicoff) will perform a concert for all ages and tell stories about the music to make everyone feel closer to the repertoire which will include works by Coleridge-Taylor Perkinson, Phil Spaeth, Abby Harris, Handel-Halvorsen, and more.",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/a-concert-featuring-duo-envol-an-afternoon-of-music-with-flute-cello/"
+    }
+  },
+  {
+    "id": "coaches-vs-cancer-2027-01-22",
+    "title": "Coaches vs. Cancer",
+    "date": "2027-01-22",
+    "time": "6:00 PM – 9:00 PM",
+    "location": "284 Walkers Mills Road, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Community"
+    ],
+    "description": "Boosters will be hosting a Coaches vs. Cancer game on January 22nd. The Coaches vs. Cancer event raises money for the American Cancer Society. The games on the 22nd are regular season high school games. However, it will be a fundraising event as well.",
+    "host": "Telstar High School",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=r2D_QpGYG_S4HdSbYrzq3w2"
+    }
+  },
+  {
+    "id": "golden-leaves-book-club-2027-01-25",
+    "title": "Golden Leaves Book Club",
+    "date": "2027-01-25",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Please join us for the Golden Leaves Book Club, run by Shaunty McMillin, owner of Golden Leaf Books here in Waterford. This is a book club focused on fantasy and romantasy reads. Light refreshments will be provided. No registration necessary. Please note that this book club takes place after normal library hours. We will be discussing Tempest by Victoria Aveyard on January 25th from 6-7ish. Limited copies will be available for pickup at the Waterford Public Library. From #1 New York Times bestselling author Victoria Aveyard comes an epic adventure of love and betrayal, amid a brutal war for t…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/golden-leaves-book-club-13/"
+    }
+  },
+  {
+    "id": "homeschool-group-series",
+    "title": "Homeschool Group",
+    "date": "2027-01-25",
+    "endDate": "2027-05-10",
+    "time": "1:30 PM – 3:00 PM",
+    "location": "Charlotte Hobbs Memorial Library, 227 Main Street Lovell, ME",
+    "summary": "Charlotte Hobbs Memorial Library",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Family & kids"
+    ],
+    "description": "Homeschoolers! Join us for monthly learning and social opportunities!Programs will vary but may include:* Legos * Art Studio * Maker's Studio * Cooking, baking, or meal prep *Electric Circuits *Chemistry * Reader's Theater * Puzzles or board games *All about the library * Stop Motion Animation",
+    "schedule": "A Monday each month",
+    "dates": [
+      "2027-01-25",
+      "2027-02-22",
+      "2027-03-22",
+      "2027-04-12",
+      "2027-05-10"
+    ],
+    "source": {
+      "name": "Charlotte Hobbs Memorial Library",
+      "url": "https://www.hobbslibrary.org/programs-1/2025/10/27/homeschool-group-ejyma-cdztw-8lhg8-by6he-b2b4n-jxcd3"
+    }
+  },
+  {
+    "id": "senior-week-at-sunday-river-resort-music-bingo-2027-01-25",
+    "title": "Senior Week at Sunday River Resort - Music Bingo!",
+    "date": "2027-01-25",
+    "time": "3:00 PM – 5:00 PM",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Newry",
+    "interests": [
+      "Music & nightlife",
+      "Outdoors & nature"
+    ],
+    "description": "Come on up and bring your friends!",
+    "host": "Sunday River Resort",
+    "cost": "Free",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=KV6iWdIZ6h6XubfRZyuo1w2"
+    }
+  },
+  {
+    "id": "gould-academy-community-event-virtual-estate-planning-with-j-2027-01-26",
+    "title": "Gould Academy Community Event: Virtual Estate Planning with Joe Pratt",
+    "date": "2027-01-26",
+    "time": "11:30 AM – 1:30 PM",
+    "location": "",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Town & meetings"
+    ],
+    "description": "We are honored to invite the Gould community to a special virtual session featuring Joe Pratt, SVP of Wealth Management at Bar Harbor Wealth Management and Founding President of the Maine Planned Giving Council. As one of Maine’s leading authorities on estate planning, Joe is joining us exclusively to share guidance tailored to helping our community plan with confidence. Whether or not Gould is currently in your estate plan, having a clear plan for your life assets is essential—especially if you are over 50. Without one, families can face avoidable tax headaches, distribution issues, and unne…",
+    "host": "Gould Academy",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=IesSbBt9Ac3TduDWdDwtbg2"
+    }
+  },
+  {
+    "id": "legion-committee-meeting-2027-01-26",
+    "title": "Legion Committee Meeting",
+    "date": "2027-01-26",
+    "time": "9:00 AM – 10:00 AM",
+    "location": "- 16 Lovewell Pond Road Fryeburg ME 04037",
+    "summary": "Town of Fryeburg",
+    "category": "community",
+    "town": "Fryeburg",
+    "interests": [
+      "Town & meetings"
+    ],
+    "description": "https://www.fryeburgmaine.org/calendar.aspx?EID=451",
+    "source": {
+      "name": "Town of Fryeburg",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    }
+  },
+  {
+    "id": "senior-week-at-sunday-river-trivia-2027-01-26",
+    "title": "Senior Week at Sunday River - Trivia!",
+    "date": "2027-01-26",
+    "time": "3:00 PM – 5:00 PM",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Newry",
+    "interests": [
+      "Music & nightlife",
+      "Outdoors & nature"
+    ],
+    "description": "Do you know your stuff? Come on up and bring your friends!",
+    "host": "Sunday River Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=4FjOukq4NQGicWTjLJHQRg2"
+    }
+  },
+  {
+    "id": "waterford-readers-book-club-series",
+    "title": "Waterford Readers Book Club",
+    "date": "2027-01-26",
+    "endDate": "2027-04-27",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Join the library for a monthly book club! We will primarily be reading mysteries and thrillers but other genres may be included from time to time. Our pick for January 26th is Rock Paper Scissors by Alice Feeney. Copies are available at the check-out desk for pickup during the month of January. No registration is required. Please note that this book club takes place after the library is closed. We recommend arriving at least 15 minutes prior to the start of book club if you wish to check out items or peruse our collection. Think you know the person you married? Think again… Things have been w…",
+    "schedule": "Fourth Tuesday of the month",
+    "dates": [
+      "2027-01-26",
+      "2027-02-23",
+      "2027-03-23",
+      "2027-04-27"
+    ],
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/waterford-readers-book-club-23/"
+    }
+  },
+  {
+    "id": "cabin-fever-fun-2027-01-27",
+    "title": "Cabin Fever Fun",
+    "date": "2027-01-27",
+    "time": "1:00 PM – 4:00 PM",
+    "location": "208 Main Street, West Paris",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Paris",
+    "interests": [
+      "Arts & culture",
+      "Classes & workshops",
+      "Town & meetings"
+    ],
+    "description": "January 13th and 27th 1-4PM Cabin Fever Fun at The First Universalist Church of West Paris. This event is open to everyone. There will be puzzles to work on, cribbage boards, cards and board games available to play. You are encouraged to bring your own games and friends. Snacks and socializing will be enjoyed by all. February dates will be announced later.",
+    "host": "First Universalist Church of West Paris",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=HFspFO2spW5vs7FagwGOwg2"
+    }
+  },
+  {
+    "id": "adult-coloring-evening-series",
+    "title": "Adult Coloring Evening",
+    "date": "2027-01-28",
+    "endDate": "2027-05-27",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Music & nightlife",
+      "Family & kids"
+    ],
+    "description": "Color your cares away! Join us for tea/coffee, snacks, relaxing music, and of course, coloring! All materials (coloring pages, pencils, and markers) will be provided. Open to ages 18+. Please note that this program takes place after hours, so regular library services will not be available. Registration preferred but drop-in’s are welcome!",
+    "schedule": "Fourth Thursday of the month",
+    "dates": [
+      "2027-01-28",
+      "2027-02-25",
+      "2027-03-25",
+      "2027-04-22",
+      "2027-05-27"
+    ],
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/adult-coloring-evening-5/"
+    }
+  },
+  {
+    "id": "online-author-talk-drs-dean-and-ayesha-sherzai-2027-01-28",
+    "title": "Online Author Talk: Drs. Dean and Ayesha Sherzai",
+    "date": "2027-01-28",
+    "time": "2:00 PM – 3:00 PM",
+    "location": "",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Join us for a virtual conversation with Drs. Dean and Ayesha Sherzai, the husband-and-wife neurologist team known as “the Brain Docs,” as they discuss A Better Brain with Age: Nine Steps to a Sharper You. The book combines the Sherzais’ research and years of clinical experience to challenge the idea that cognitive decline is inevitable. Dean and Ayesha Sherzai have spent their careers at the cutting edge of brain science, and their findings are clear: cognitive decline, memory loss, Alzheimer’s, and dementia are not inevitable. As we age, the brain becomes more interconnected, more resilient,…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/online-author-talk-drs-dean-and-ayesha-sherzai/"
+    }
+  },
+  {
+    "id": "select-board-meeting-series",
+    "title": "Select Board Meeting",
+    "date": "2027-01-28",
+    "endDate": "2027-04-22",
+    "time": "6:00 PM – 8:00 PM",
+    "location": "- 59 Recreation Drive Fryeburg ME 04037",
+    "summary": "Town of Fryeburg",
+    "category": "community",
+    "town": "Fryeburg",
+    "interests": [
+      "Town & meetings"
+    ],
+    "description": "https://www.fryeburgmaine.org/calendar.aspx?EID=431",
+    "schedule": "Every other Thursday",
+    "dates": [
+      "2027-01-28",
+      "2027-02-11",
+      "2027-02-25",
+      "2027-03-25",
+      "2027-04-08",
+      "2027-04-22"
+    ],
+    "source": {
+      "name": "Town of Fryeburg",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    }
+  },
+  {
+    "id": "senior-week-at-sunday-river-steve-moore-live-2027-01-28",
+    "title": "Senior Week at Sunday River - Steve Moore LIVE!",
+    "date": "2027-01-28",
+    "time": "3:00 PM – 5:00 PM",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Newry",
+    "interests": [
+      "Music & nightlife",
+      "Outdoors & nature"
+    ],
+    "description": "Americana, folk, country, blues, rock & roll, R&B, and classic covers",
+    "host": "Sunday River Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=h2f_p7hst89SNFtJsPRffQ2"
+    }
+  },
+  {
+    "id": "customer-savings-event-with-national-grid-2027-01-30",
+    "title": "Customer Savings Event with National Grid",
+    "date": "2027-01-30",
+    "time": "10:30 AM – 12:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Town & meetings"
+    ],
+    "description": "A National Grid advocate will be on-site to help you explore options and determine your eligibility for assistance including the following: Home Energy Assistance Program (HEAP) Energy Affordability Program (EAP) Payment Plans Budget Plan/Balanced Billing Special Protections No registration is necessary, just drop-in between 10:30 am to 12:00 pm. Bring a current energy bill and any award letters for other assistance you currently receive.",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/customer-savings-event-with-national-grid-5/"
+    }
+  },
+  {
+    "id": "email-basics-class-2027-02-01",
+    "title": "Email Basics Class",
+    "date": "2027-02-01",
+    "time": "10:30 AM – 11:30 AM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Classes & workshops"
+    ],
+    "description": "This beginner-friendly class covers the essentials of sending, receiving, and managing email. You’ll learn how to compose and reply to messages, attach and download files and photos, organize your inbox with folders and labels, and create contact lists so your most-used addresses are always at your fingertips. We’ll also cover tips for spotting spam and phishing emails and keeping your account secure. No experience needed. Computers will be provided for use during the class. Bring any questions and get hands-on practice in a relaxed, supportive setting. Registration is required. If the class…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/email-basics-class/"
+    }
+  },
+  {
+    "id": "jays-crows-and-ravens-the-corvids-of-the-mahoosuc-region-web-2027-02-03",
+    "title": "Jays, Crows and Ravens: The Corvids of the Mahoosuc Region Webinar",
+    "date": "2027-02-03",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "162 North Road, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Arts & culture",
+      "Outdoors & nature"
+    ],
+    "description": "Discover the fascinating world of the corvid family right in our own backyard! Join us for an engaging webinar exploring the intelligence, complex social behaviors, and ecology of the Mahoosuc region's resident Jays, Crows, and Ravens!",
+    "host": "Mahoosuc Land Trust",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=vk8_9u245KXjW7jdKHmzZw2"
+    }
+  },
+  {
+    "id": "online-author-talk-dr-tara-narula-2027-02-04",
+    "title": "Online Author Talk: Dr. Tara Narula",
+    "date": "2027-02-04",
+    "time": "2:00 PM – 3:00 PM",
+    "location": "",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Join us for a virtual conversation with cardiologist and medical journalist Dr. Tara Narula about her first book, The Healing Power of Resilience: A New Prescription for Health and Well-Being, a science-backed guide on the connection between physical and mental health. Over the course of her career as a cardiologist and ABC News chief medical correspondent, Dr. Tara Narula noticed a critical gap in patient care: while medicine excels at treating the body, it often overlooks the mental and emotional strength needed to heal. Heart disease, the number one cause of death in the United States, is…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/online-author-talk-dr-tara-narula/"
+    }
+  },
+  {
+    "id": "vision-boards-2027-02-04",
+    "title": "Vision Boards",
+    "date": "2027-02-04",
+    "time": "5:00 PM – 6:30 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Family & kids",
+      "Holidays & festivals"
+    ],
+    "description": "Do you have a vision for the new year, or goals you want to visually represent? We’ll be creating traditional vision boards. Come put your goals, dreams, and inspirations for the year ahead into poster form to help motivate you all year. All supplies will be provided—just bring your dreams, ideas, and enthusiasm! Open to ages 14+ and registration is required.",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/vision-boards/"
+    }
+  },
+  {
+    "id": "diy-magnet-frames-2027-02-06",
+    "title": "DIY Magnet Frames",
+    "date": "2027-02-06",
+    "time": "1:00 PM – 3:00 PM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture",
+      "Family & kids"
+    ],
+    "description": "Come make a faux museum frame magnet to start your fridge gallery! The cute little finished frames measure approximately 2×2 inches so please email us (watpubprinting@gmail.com) a photo to resize after you register. Please put magnet or frame as the subject line of the email. Open to ages 18+.",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/diy-magnet-frames/"
+    }
+  },
+  {
+    "id": "field-trip-jays-crows-ravens-the-corvids-of-the-mahoosuc-reg-2027-02-06",
+    "title": "Field Trip: Jays, Crows & Ravens: the Corvids of the Mahoosuc Region",
+    "date": "2027-02-06",
+    "time": "8:30 AM – 9:30 AM",
+    "location": "162 North Road, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Bethel",
+    "interests": [
+      "Outdoors & nature"
+    ],
+    "description": "Discover the fascinating world of the corvid family right in our own backyard! Join us for an engaging winter walk at Valentine Farm Conservation Center. Hosted by James Reddoch, Leslie Rouse, and Gary Inman",
+    "host": "Mahoosuc Land Trust",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=SsKF9JAVE%7clq38I0Gz0VXg2"
+    }
+  },
+  {
     "id": "ice-fishing-derby",
     "placeholder": true,
     "title": "Ice Fishing Derby",
@@ -42,6 +2750,206 @@
     "summary": "",
     "category": "winter",
     "description": "Sample event. Replace with real details, location and rules."
+  },
+  {
+    "id": "winter-festival-concert-2027-02-06",
+    "title": "Winter Festival & Concert",
+    "date": "2027-02-06",
+    "time": "12:00 PM – 5:00 PM",
+    "location": "Bear Mountain Inn, 364 Waterford Road Waterford, ME",
+    "summary": "Greater Lovell Land Trust",
+    "category": "winter",
+    "town": "Waterford",
+    "interests": [
+      "Music & nightlife",
+      "Holidays & festivals"
+    ],
+    "description": "Join us for an afternoon of winter festivities, live music, and community fun at the cozy Bear Mountain Inn in Waterford.Bundle up and enjoy activities for the whole family, including snowshoeing, sledding, winter crafts, and outdoor exploration. Warm up around the firepits, roast some s'mores, and enjoy food and drinks available for purchase from Bear Mountain Inn's pub.Live Music: The Jonathan Sarty Band | 2–5 PMThe Jonathan Sarty Band will be there for an afternoon of live music. Concert tickets will be available for purchase online beginning in January. Stay tuned for ticketing details.Ot…",
+    "source": {
+      "name": "Greater Lovell Land Trust",
+      "url": "https://www.gllt.org/calendar-events/2027/2/13"
+    }
+  },
+  {
+    "id": "maine-lakes-winter-carnival-2027-02-13",
+    "title": "Maine Lakes Winter Carnival",
+    "date": "2027-02-13",
+    "time": "",
+    "location": "Highland Lake Beach, Highland Road, Bridgton, ME",
+    "summary": "Maine Lakes Chamber of Commerce",
+    "category": "winter",
+    "town": "Bridgton",
+    "interests": [
+      "Outdoors & nature",
+      "Holidays & festivals"
+    ],
+    "description": "The Maine Lakes Winter Carnival is Saturday, February 13, 2027: the Freezing for a Reason polar plunge, horse-drawn wagon rides, ice fishing, fireworks and local food.",
+    "source": {
+      "name": "Maine Lakes Chamber of Commerce",
+      "url": "https://mainelakeschamber.org/wintercarnival/"
+    }
+  },
+  {
+    "id": "online-author-talk-dominick-thompson-2027-02-16",
+    "title": "Online Author Talk: Dominick Thompson",
+    "date": "2027-02-16",
+    "time": "2:00 PM – 3:00 PM",
+    "location": "",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Join us for an empowering—and delicious—online conversation with Dominick Thompson about his debut cookbook, Eat What Elephants Eat, packed with recipes that will delight vegans, vegetarians, and omnivores alike. Dominick (Dom) Thompson comes from the West Side of Chicago, where he was lured into the drug trade, as much for comradeship as for power and money. One summer, he agreed to a last hustle. It was a sting, and Dom went to federal prison. It was there in his darkest hour that he had the revelation that brings us Eat What Elephants Eat—to heal his body and soul, he vowed never again to…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/online-author-talk-dominick-thompson/"
+    }
+  },
+  {
+    "id": "currents-of-knowledge-book-club-2027-02-20",
+    "title": "Currents of Knowledge Book Club",
+    "date": "2027-02-20",
+    "time": "10:30 AM – 11:30 AM",
+    "location": "Waterford Public Library, 117 3rd St, Waterford",
+    "summary": "Waterford Library",
+    "category": "community",
+    "town": "Waterford",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Join us for our nonfiction book club! Meets the third Saturday of the month from 10:30 – 11:30 a.m. Whether you’re a devoted nonfiction reader or simply curious to explore new ideas, you’re warmly invited to join the conversation. No registration is required—just bring your curiosity and a love of learning. With a primary focus on memoirs, science, and nature writing, each selection invites thoughtful discussion and fresh perspectives. From personal journeys and groundbreaking discoveries to explorations of the natural world, the group gathers to learn together and share insights. The club ma…",
+    "source": {
+      "name": "Waterford Library",
+      "url": "https://waterfordlibrary.net/event/currents-of-knowledge-book-club-9/"
+    }
+  },
+  {
+    "id": "budget-committee-meeting-series",
+    "title": "Budget Committee Meeting",
+    "date": "2027-02-22",
+    "endDate": "2027-04-05",
+    "time": "5:00 PM – 6:00 PM",
+    "location": "- 59 Recreation Drive Fryeburg ME 04037",
+    "summary": "Town of Fryeburg",
+    "category": "community",
+    "town": "Fryeburg",
+    "interests": [
+      "Town & meetings"
+    ],
+    "description": "https://www.fryeburgmaine.org/calendar.aspx?EID=438",
+    "schedule": "Every Monday",
+    "dates": [
+      "2027-02-22",
+      "2027-03-01",
+      "2027-03-08",
+      "2027-03-15",
+      "2027-03-22",
+      "2027-03-29",
+      "2027-04-05"
+    ],
+    "source": {
+      "name": "Town of Fryeburg",
+      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
+    }
+  },
+  {
+    "id": "webinar-the-wonderful-world-of-woodpeckers-2027-03-10",
+    "title": "Webinar: The Wonderful World of Woodpeckers",
+    "date": "2027-03-10",
+    "time": "6:00 PM – 7:00 PM",
+    "location": "99 Main Street, Bethel",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "community",
+    "town": "Bethel",
+    "interests": [
+      "Arts & culture",
+      "Outdoors & nature"
+    ],
+    "description": "Did you know there are 9 species of woodpeckers which have been recorded in the Mahoosuc Region? Do you know who they are? Which ones live here year-round, which migrate, and which are rare visitors? And, most importantly, do woodpeckers get headaches? Join James Reddoch to explore the fascinating world of woodpeckers. Learn about their remarkable adaptations, the forest habitats in which they thrive, and the important roles they play in forest ecosystems. Discover how these remarkable birds shape the forest and create opportunities for other wildlife. RSVP at link.",
+    "host": "Maine Mineral and Gem Museum",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=ZM_CC1JR_J8DUcq61dMopA2"
+    }
+  },
+  {
+    "id": "backyard-maple-sugaring-2027-03-13",
+    "title": "Backyard Maple Sugaring",
+    "date": "2027-03-13",
+    "time": "1:00 PM – 2:30 PM",
+    "location": "",
+    "summary": "Greater Lovell Land Trust",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Outdoors & nature"
+    ],
+    "description": "Discover the sweet tradition of maple sugaring in this hands-on, introductory program. Participants will explore the history of maple sugaring, learn about the tools of the trade, tap a maple tree, and watch a live demonstration of how sap can be processed right in your own backyard.",
+    "source": {
+      "name": "Greater Lovell Land Trust",
+      "url": "https://www.gllt.org/calendar-events/2026/3/14-1-kzxsw"
+    }
+  },
+  {
+    "id": "easter-egg-hunt-at-sunday-river-2027-03-28",
+    "title": "Easter Egg Hunt at Sunday River",
+    "date": "2027-03-28",
+    "time": "8:30 AM – 10:00 AM",
+    "location": "97 Summit Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Newry",
+    "interests": [
+      "Family & kids",
+      "Outdoors & nature",
+      "Holidays & festivals"
+    ],
+    "description": "The Easter Bunny is hopping to Sunday River! Join us at 8:30AM slopeside at the Grand Summit Hotel for not one, but TWO Easter Egg Hunts. Little ones ages 6 and under will search for eggs slopeside on the snow, while kids 7 and above head into the woods for a more adventurous hunt. Eddy and Betty the Yetis will be on hand to celebrate and cheer on the egg hunters. This is a fast-moving event, so please make sure to arrive on time. We kindly ask that no eggs are collected early.",
+    "host": "Sunday River Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=bSUnhuWZ19%7cG12QjpD1jag2"
+    }
+  },
+  {
+    "id": "the-poetry-of-presence-2027-04-03",
+    "title": "The Poetry of Presence",
+    "date": "2027-04-03",
+    "time": "1:00 PM – 3:30 PM",
+    "location": "",
+    "summary": "Greater Lovell Land Trust",
+    "category": "community",
+    "town": "Lovell",
+    "interests": [
+      "Arts & culture"
+    ],
+    "description": "Held at Hobbs library in partnership with Hobbs Library.Led by Sarah Carlson. More details and registration to come soon!",
+    "source": {
+      "name": "Greater Lovell Land Trust",
+      "url": "https://www.gllt.org/calendar-events/2027/4/10"
+    }
+  },
+  {
+    "id": "pond-a-palooza-at-sunday-river-2027-04-10",
+    "title": "Pond-A-Palooza at Sunday River",
+    "date": "2027-04-10",
+    "time": "11:00 AM – 12:00 PM",
+    "location": "15 South Ridge Road, Newry",
+    "summary": "Bethel Area Chamber of Commerce",
+    "category": "winter",
+    "town": "Newry",
+    "interests": [
+      "Outdoors & nature",
+      "Holidays & festivals"
+    ],
+    "description": "What's spring at a ski resort without pond skimming? New this year: Registration is online and free, but limited to 100 participants on a first come, first served basis. Day of: Head to the Welcome Center at South Ridge Lodge between 9-10:30AM to get your bib number. Registration coming soon! https://www.sundayriver.com/events/pond-a-palooza",
+    "host": "Sunday River Resort",
+    "source": {
+      "name": "Bethel Area Chamber of Commerce",
+      "url": "https://www.bethelmaine.com/event-detail?e=TCOMAbh5JfXKi_je4d7XAg2"
+    }
   },
   {
     "id": "spring-trail-cleanup",
