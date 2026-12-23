@@ -324,7 +324,7 @@ export default {
   display: flex;
   flex-wrap: wrap;
   gap: 10px 14px;
-  align-items: end;
+  align-items: flex-end;
   margin: 0 0 14px;
 }
 .ecal__search {
