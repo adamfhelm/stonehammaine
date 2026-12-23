@@ -173,6 +173,7 @@ import EventCard from "~/components/site/EventCard.vue";
 import PhotoViewer from "~/components/site/PhotoViewer.vue";
 import SeasonGuide from "~/components/site/SeasonGuide.vue";
 import VideoButton from "~/components/site/VideoButton.vue";
+import redirects from "~/content/redirects.json";
 import { site, pages, navigation, events, businesses, contactHref, getPage, getBusiness, mediaUrl, normalizePath, listingsFor, seoHead, localBusinessJsonLd } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 import { listingPlace, mapPlace, placesFor } from "~/utils/map-places";
@@ -183,7 +184,11 @@ export default {
   name: "SectionPage",
   components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, PlacesExplorer, EventCard, PhotoViewer, SeasonGuide, VideoButton },
   layout: "site",
-  asyncData({ route, res }) {
+  asyncData({ route, res, redirect }) {
+    // Pages that moved when sections were merged (content/redirects.json): send visitors on,
+    // keeping any #section or ?query.
+    const moved = redirects[normalizePath(route.path)];
+    if (moved) return redirect(301, moved + (route.hash || ""), route.query);
     if (process.server && res && !getPage(route.path) && !getBusiness(route.path)) res.statusCode = 404;
     return {};
   },

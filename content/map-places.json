@@ -371,7 +371,7 @@
       "lat": 44.028,
       "lng": -70.9704
     },
-    "href": "/local-businesses",
+    "href": "/eat-stay",
     "address": "1009 Main St, Fryeburg, ME 04037",
     "website": "https://www.sacorivercanoe.com"
   },
@@ -387,7 +387,7 @@
       "lat": 44.262,
       "lng": -70.842
     },
-    "href": "/local-businesses/shops",
+    "href": "/eat-stay/shops",
     "address": "1 Example Road, Stoneham, ME 04231"
   },
   {
@@ -409,7 +409,7 @@
       "lat": 44.1807,
       "lng": -70.8921
     },
-    "href": "/local-businesses/shops",
+    "href": "/eat-stay/shops",
     "address": "1082 Main St, Center Lovell, ME 04016",
     "website": "https://www.harvestgoldgallery.com"
   },
