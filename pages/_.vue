@@ -1,7 +1,21 @@
 <template>
   <div class="section-page">
     <template v-if="page">
-      <header class="section-page__head" :class="{ 'section-page__head--compact': page.map }">
+      <header class="section-page__head" :class="{ 'section-page__head--compact': page.map, 'section-page__head--banner': page.banner }">
+        <!-- A banner page (page.banner): a full-width photo with a headline, a line of text and a label. -->
+        <template v-if="page.banner">
+          <img
+            class="section-page__banner-image"
+            :src="mediaUrl(page.banner.image)"
+            :srcset="(page.banner.srcset || []).map((s) => `${mediaUrl(s.src)} ${s.width}w`).join(', ') || null"
+            :sizes="page.banner.sizes || '100vw'"
+            :alt="page.banner.alt"
+            :style="{ '--pos': page.banner.position || '50% 50%', '--pos-mobile': page.banner.mobilePosition || page.banner.position || '50% 50%' }"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <span class="section-page__banner-shade" aria-hidden="true"></span>
+        </template>
         <div class="section-page__wrap">
           <nav aria-label="Breadcrumb" class="breadcrumb">
             <ol>
@@ -13,15 +27,16 @@
               </li>
             </ol>
           </nav>
-          <h1 class="section-page__title">{{ page.title }}</h1>
-          <!-- On map pages the intro sits beside the map instead (ExploreMap). -->
-          <p v-if="!page.map" class="section-page__intro">{{ page.intro }}</p>
+          <h1 class="section-page__title">{{ (page.banner && page.banner.title) || page.title }}</h1>
+          <!-- On map pages the intro sits beside the map instead (ExploreMap), unless the page has a banner. -->
+          <p v-if="!page.map || page.banner" class="section-page__intro">{{ page.intro }}</p>
+          <p v-if="page.banner && page.banner.label" class="section-page__banner-label">{{ page.banner.label }}</p>
         </div>
       </header>
 
       <div class="section-page__wrap section-page__content">
         <section v-if="page.map" id="explore-map" class="section-block section-block--map" aria-label="Explore the map">
-          <ExploreMap :config="page.map" :intro="page.intro" />
+          <ExploreMap :config="page.map" :intro="page.mapIntro || page.intro" />
         </section>
 
         <p v-if="page.contact" class="section-block">
@@ -202,7 +217,7 @@ export default {
     page() {
       return getPage(this.path);
     },
-    // Only when there's no page at this path: a business's own page (/eat-stay/lodging/meadowbrook).
+    // Only when there's no page at this path: a business's own page (/unwind/lodging/meadowbrook).
     business() {
       return this.page ? null : getBusiness(this.path);
     },
@@ -287,7 +302,7 @@ export default {
       return head;
     }
     if (!this.page) return { title: `Page not found | ${site.name}`, meta: [{ hid: "robots", name: "robots", content: "noindex" }] };
-    const head = seoHead({ title: this.page.title, description: this.page.intro, path: this.path });
+    const head = seoHead({ title: this.page.title, description: this.page.intro, path: this.path, image: this.page.banner && this.page.banner.image });
     const ld = [
       ...this.listingGroups
         .flatMap((g) => g.items)
@@ -331,19 +346,102 @@ export default {
 .breadcrumb a {
   color: var(--green);
 }
-.section-page__title {
-  margin: 0 0 10px;
-  font: 900 clamp(2rem, 4vw, 3rem) / 1.1 var(--font-serif);
-  color: var(--ink);
-}
 .section-page__intro {
   max-width: 62ch;
   margin: 0;
-  font: italic 400 clamp(1.05rem, 1.5vw, 1.25rem) / 1.55 var(--font-serif);
+  font: var(--type-lead);
   color: var(--ink-soft);
 }
 .section-page__head--detail {
   padding-bottom: 24px;
+}
+/* Banner pages: the photo fills the header; the text sits on its darker left side. */
+.section-page__head--banner {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(380px, 38vw, 560px);
+  padding: 28px 0 40px;
+  overflow: hidden;
+  background: var(--charcoal);
+  border-bottom: 0;
+}
+.section-page__head--banner > .section-page__wrap {
+  width: 100%;
+}
+.section-page__banner-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--pos);
+}
+.section-page__banner-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(18, 24, 30, 0.62) 0%, rgba(18, 24, 30, 0.38) 38%, rgba(18, 24, 30, 0) 62%),
+    linear-gradient(180deg, rgba(18, 24, 30, 0.35) 0%, rgba(18, 24, 30, 0) 30%);
+}
+.section-page__head--banner .breadcrumb {
+  position: absolute;
+  top: 22px;
+}
+.section-page__head--banner .breadcrumb svg {
+  color: rgba(255, 255, 255, 0.8);
+}
+.section-page__head--banner .breadcrumb,
+.section-page__head--banner .breadcrumb a,
+.section-page__head--banner .breadcrumb [aria-current] {
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+}
+.section-page__head--banner .section-page__title {
+  max-width: 14ch;
+  margin-bottom: 16px;
+  font: var(--type-headline);
+  color: #fff;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.3);
+}
+.section-page__head--banner .section-page__intro {
+  max-width: 34ch;
+  font: var(--type-lead);
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.35);
+}
+.section-page__banner-label {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 26px 0 0;
+  font: var(--type-label);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: #fff;
+}
+.section-page__banner-label::before {
+  content: "";
+  width: 48px;
+  height: 1.5px;
+  background: currentColor;
+}
+@media (max-width: 700px) {
+  .section-page__head--banner {
+    min-height: 470px;
+    padding-bottom: 30px;
+  }
+  .section-page__banner-image {
+    object-position: var(--pos-mobile);
+  }
+  .section-page__banner-shade {
+    background:
+      linear-gradient(90deg, rgba(18, 24, 30, 0.5) 0%, rgba(18, 24, 30, 0.15) 75%),
+      linear-gradient(180deg, rgba(18, 24, 30, 0.45) 0%, rgba(18, 24, 30, 0.15) 35%, rgba(18, 24, 30, 0.5) 100%);
+  }
 }
 .section-page__head--compact {
   padding: 22px 0 18px;
@@ -367,7 +465,7 @@ export default {
   margin: 0 0 18px;
   padding-bottom: 12px;
   border-bottom: 1px solid var(--line-strong);
-  font: 700 clamp(1.35rem, 2vw, 1.65rem) / 1.2 var(--font-serif);
+  font: var(--type-section);
 }
 .child-links {
   display: grid;
@@ -392,7 +490,7 @@ export default {
 }
 .child-link strong {
   display: block;
-  font: 700 18px/1.3 var(--font-serif);
+  font: var(--type-card-title);
 }
 .child-link span span {
   display: block;

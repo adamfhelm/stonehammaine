@@ -25,6 +25,12 @@ export function placesFor(categoryIds) {
   const storyPins = stories
     .map((s) => ({ s, photos: s.photos.filter((ph) => ph.categories.some((c) => ids.includes(c))) }))
     .filter(({ photos }) => photos.length)
+    // cover (photo-stories.json): the story's best photo leads its pin under every category, so it's
+    // also the thumbnail when pointing at the pin.
+    .map(({ s, photos }) => {
+      const cover = s.cover && s.photos.find((ph) => ph.name === s.cover);
+      return { s, photos: cover ? [cover, ...photos.filter((ph) => ph !== cover)] : photos };
+    })
     .map(({ s, photos }) => ({
       id: `story:${s.id}`,
       // The first of the asked-for categories its photos carry: sets the pin's icon.

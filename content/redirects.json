@@ -1,6 +1,19 @@
 {
-  "_about": "Old addresses that moved when sections were merged (December 2026). Visitors and search engines are sent on with a permanent redirect.",
+  "_about": "Old addresses that moved when sections were merged or renamed (December 2026). Visitors and search engines are sent on with a permanent redirect.",
   "/explore/scenic-spots": "/explore/landmarks",
-  "/local-businesses": "/eat-stay",
-  "/local-businesses/shops": "/eat-stay/shops"
+  "/local-businesses": "/unwind",
+  "/local-businesses/shops": "/explore/shops",
+  "/things-to-do/hiking-trails": "/move/hiking-trails",
+  "/things-to-do/lakes-paddling": "/move/lakes-paddling",
+  "/things-to-do/winter": "/move/winter",
+  "/things-to-do": "/move",
+  "/eat-stay/lodging": "/unwind/lodging",
+  "/eat-stay/dining": "/unwind/dining",
+  "/eat-stay/shops": "/explore/shops",
+  "/eat-stay": "/unwind",
+  "/events": "/explore/events",
+  "/explore/getting-here": "/plan",
+  "/eat-stay/lodging/meadowbrook": "/unwind/lodging/meadowbrook",
+  "/eat-stay/lodging/lodge-at-pleasant-point": "/unwind/lodging/lodge-at-pleasant-point",
+  "/eat-stay/lodging/waterford-inne": "/unwind/lodging/waterford-inne"
 }

@@ -98,7 +98,7 @@
       "lng": -70.6945
     },
     "description": "Farm-to-table tasting menus from the inn's own farm, served in the barn with craft cocktails. Just 12 seats a night, inn guests first; June through October, Friday and Saturday nights. Request a reservation ahead: (207) 583-4037.",
-    "href": "/eat-stay/dining",
+    "href": "/unwind/dining",
     "photo": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
     "photoAlt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden",
     "photos": [
@@ -202,7 +202,7 @@
         "alt": "Pink sunset over snowy mountains and a frozen marsh"
       }
     ],
-    "href": "/eat-stay/lodging/meadowbrook"
+    "href": "/unwind/lodging/meadowbrook"
   },
   {
     "id": "lodge-at-pleasant-point-stay",
@@ -315,7 +315,7 @@
         }
       }
     ],
-    "href": "/eat-stay/lodging/lodge-at-pleasant-point"
+    "href": "/unwind/lodging/lodge-at-pleasant-point"
   },
   {
     "id": "waterford-inne-stay",
@@ -328,7 +328,7 @@
       "lng": -70.6945
     },
     "description": "An 1826 homestead turned farmhouse inn on seventeen acres in Waterford, southeast of Stoneham, close to lakes, swimming holes and hiking. Breakfast is included, with homemade sourdough, local eggs and seasonal produce, and the inn serves farm-to-table dinners too. Phone (207) 583-4037.",
-    "href": "/eat-stay/lodging/waterford-inne",
+    "href": "/unwind/lodging/waterford-inne",
     "photo": "media/pictures/dining/waterford-inne/barn-dining-room-640.jpg",
     "photoAlt": "The barn dining room at the Waterford Inne: wide plank floors, long wooden tables set for dinner, string lights under the old beams, sunflowers, and the big barn door open to the garden",
     "photos": [
@@ -371,7 +371,7 @@
       "lat": 44.028,
       "lng": -70.9704
     },
-    "href": "/eat-stay",
+    "href": "/unwind",
     "address": "1009 Main St, Fryeburg, ME 04037",
     "website": "https://www.sacorivercanoe.com"
   },
@@ -387,7 +387,7 @@
       "lat": 44.262,
       "lng": -70.842
     },
-    "href": "/eat-stay/shops",
+    "href": "/explore/shops",
     "address": "1 Example Road, Stoneham, ME 04231"
   },
   {
@@ -409,7 +409,7 @@
       "lat": 44.1807,
       "lng": -70.8921
     },
-    "href": "/eat-stay/shops",
+    "href": "/explore/shops",
     "address": "1082 Main St, Center Lovell, ME 04016",
     "website": "https://www.harvestgoldgallery.com"
   },
@@ -425,7 +425,7 @@
       "lat": 44.268,
       "lng": -70.852
     },
-    "href": "/events#holiday-bazaar",
+    "href": "/explore/events#holiday-bazaar",
     "eventId": "holiday-bazaar",
     "address": "Community Center"
   },
@@ -441,7 +441,7 @@
       "lat": 44.296,
       "lng": -70.86
     },
-    "href": "/events#winter-trail-day",
+    "href": "/explore/events#winter-trail-day",
     "eventId": "winter-trail-day",
     "address": "Trailhead parking area"
   },

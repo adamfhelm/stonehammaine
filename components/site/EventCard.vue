@@ -46,7 +46,7 @@ export default {
 }
 .event-card__title {
   margin: 0 0 6px;
-  font: 700 20px/1.3 var(--font-serif);
+  font: var(--type-card-title);
 }
 .event-card__meta {
   display: flex;

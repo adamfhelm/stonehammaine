@@ -386,7 +386,7 @@ export default {
   border-bottom: 1px solid var(--line);
 }
 .mobile-menu__title {
-  font: 700 20px/1 var(--font-serif);
+  font: var(--type-subhead);
   color: var(--green);
 }
 .mobile-menu__list,
@@ -402,7 +402,7 @@ export default {
 .mobile-menu__link {
   display: block;
   padding: 12px 4px;
-  font: 700 18px/1.2 var(--font-serif);
+  font: var(--type-card-title);
   color: var(--ink);
   text-decoration: none;
 }

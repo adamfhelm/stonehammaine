@@ -1,12 +1,13 @@
 [
   {
     "id": "keewaydin-north-shore",
-    "title": "Keewaydin Lake, north end",
+    "title": "Keewaydin Lake",
     "story": "",
     "coordinates": {
       "lat": 44.2709,
       "lng": -70.84213
     },
+    "cover": "keewaydin-dock-float-morning",
     "photos": [
       {
         "name": "keewaydin-dock-float-morning",
@@ -49,6 +50,25 @@
           "lakes",
           "scenic"
         ]
+      },
+      {
+        "name": "keewaydin-dusk-float",
+        "src": "media/pictures/stories/keewaydin-dusk-float-640.jpg",
+        "large": "media/pictures/stories/keewaydin-dusk-float-1600.jpg",
+        "alt": "Keewaydin Lake at dusk, with a swim float and the hills reflected in calm water",
+        "taken": "2021-10",
+        "categories": [
+          "lakes",
+          "scenic"
+        ]
+      },
+      {
+        "name": "keewaydin-winter-sunset-ridge",
+        "src": "media/pictures/stories/keewaydin-winter-sunset-ridge-640.jpg",
+        "large": "media/pictures/stories/keewaydin-winter-sunset-ridge-1600.jpg",
+        "alt": "Keewaydin Lake from above at sunset in December, the water starting to freeze around a point of pines, with bare hardwoods and snowy mountains lit pink",
+        "taken": "2026-12",
+        "categories": ["winter", "lakes", "scenic"]
       },
       {
         "name": "keewaydin-first-snow",
@@ -158,28 +178,6 @@
         "src": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-900.jpg",
         "large": "media/pictures/lakes/virginia-lake/virginia-lake-autumn-evening-1600.jpg",
         "alt": "Virginia Lake on a still autumn evening, reflecting low mountains in fall color",
-        "categories": [
-          "lakes",
-          "scenic"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "keewaydin-dusk",
-    "title": "Keewaydin Lake at dusk",
-    "story": "",
-    "coordinates": {
-      "lat": 44.26081,
-      "lng": -70.8288
-    },
-    "photos": [
-      {
-        "name": "keewaydin-dusk-float",
-        "src": "media/pictures/stories/keewaydin-dusk-float-640.jpg",
-        "large": "media/pictures/stories/keewaydin-dusk-float-1600.jpg",
-        "alt": "Keewaydin Lake at dusk, with a swim float and the hills reflected in calm water",
-        "taken": "2021-10",
         "categories": [
           "lakes",
           "scenic"

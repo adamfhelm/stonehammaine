@@ -38,15 +38,15 @@ import SiteIcon from "~/components/site/SiteIcon.vue";
 import { pages, businesses, landmarks, events, seoHead, businessPath } from "~/utils/content";
 import { upcomingEvents, shortDate } from "~/utils/events";
 
-const BUSINESS_PAGES = { shop: "/eat-stay/shops", dining: "/eat-stay/dining", lodging: "/eat-stay/lodging", outfitter: "/things-to-do/lakes-paddling" };
-const LANDMARK_PAGES = { summit: "/explore/landmarks", trail: "/things-to-do/hiking-trails", lake: "/things-to-do/lakes-paddling", scenic: "/explore/landmarks" };
+const BUSINESS_PAGES = { shop: "/explore/shops", dining: "/unwind/dining", lodging: "/unwind/lodging", outfitter: "/move/lakes-paddling" };
+const LANDMARK_PAGES = { summit: "/explore/landmarks", trail: "/move/hiking-trails", lake: "/move/lakes-paddling", scenic: "/explore/landmarks" };
 
 function buildIndex() {
   return [
     ...Object.entries(pages).map(([href, p]) => ({ type: "Page", href, title: p.title, text: p.intro })),
     ...landmarks.map((l) => ({ type: "Place", href: `${LANDMARK_PAGES[l.category] || "/explore/landmarks"}#${l.id}`, title: l.name, text: l.description })),
-    ...businesses.map((b) => ({ type: "Business", href: businessPath(b) || `${BUSINESS_PAGES[b.category] || "/eat-stay"}#${b.id}`, title: b.name, text: b.description })),
-    ...upcomingEvents(events).map((e) => ({ type: "Event", href: `/events#${e.id}`, title: e.title, text: `${shortDate(e.date)} • ${e.location}` })),
+    ...businesses.map((b) => ({ type: "Business", href: businessPath(b) || `${BUSINESS_PAGES[b.category] || "/unwind"}#${b.id}`, title: b.name, text: b.description })),
+    ...upcomingEvents(events).map((e) => ({ type: "Event", href: `/explore/events#${e.id}`, title: e.title, text: `${shortDate(e.date)} • ${e.location}` })),
   ];
 }
 
@@ -142,7 +142,7 @@ export default {
 .search-result strong {
   display: block;
   margin: 4px 0;
-  font: 700 18px/1.3 var(--font-serif);
+  font: var(--type-card-title);
 }
 .search-result__text {
   font: 400 15px/1.45 var(--font-sans);

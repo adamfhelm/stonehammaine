@@ -431,7 +431,7 @@ export default {
   background: var(--green-tint);
 }
 .places__all:focus-visible {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 .places__empty {
@@ -487,7 +487,7 @@ export default {
   cursor: zoom-in;
 }
 .place-card__photos:focus-visible {
-  outline: 3px solid var(--forest, #2f4a3a);
+  outline: 3px solid var(--forest);
   outline-offset: -3px;
 }
 .place-card__count {
@@ -530,7 +530,7 @@ export default {
 }
 .place-card__name {
   margin: 0 0 6px;
-  font: 700 1.15rem/1.25 var(--font-serif);
+  font: var(--type-card-title);
 }
 .place-card__text {
   display: -webkit-box;
@@ -652,7 +652,7 @@ export default {
   text-transform: uppercase;
 }
 .strip-card__name {
-  font: 700 16px/1.25 var(--font-serif);
+  font: var(--type-card-title);
 }
 .strip-card__desc {
   display: -webkit-box;
@@ -690,7 +690,7 @@ export default {
   padding: 0 24px;
   border: 0;
   border-radius: 999px;
-  background: #1f3824;
+  background: var(--green-deep);
   color: #fff;
   font: 600 16px/1 var(--font-sans);
   box-shadow: 0 8px 22px rgba(20, 28, 22, 0.35);
@@ -705,7 +705,7 @@ export default {
 .places__fab:focus-visible,
 .place-card__show:focus-visible,
 .strip-card__main:focus-visible {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 

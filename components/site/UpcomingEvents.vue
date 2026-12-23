@@ -5,7 +5,7 @@
         <SiteIcon name="calendar" :size="34" :stroke-width="1.6" />
         Upcoming Events
       </h2>
-      <NuxtLink to="/events" class="text-link">
+      <NuxtLink to="/explore/events" class="text-link">
         View All Events <SiteIcon name="arrow-right" :size="16" :stroke-width="2" />
       </NuxtLink>
     </div>
@@ -14,7 +14,7 @@
         <DateBadge :date="event.date" />
         <div>
           <h3 class="upcoming__name">
-            <NuxtLink :to="'/events#' + event.id">{{ event.title }}</NuxtLink>
+            <NuxtLink :to="'/explore/events#' + event.id">{{ event.title }}</NuxtLink>
             <SampleTag v-if="event.placeholder" />
           </h3>
           <p class="upcoming__meta">
@@ -57,8 +57,7 @@ export default {
   align-items: center;
   gap: 14px;
   margin: 0;
-  font: 600 clamp(1.75rem, 2.5vw, 2.2rem) / 1.15 var(--font-display);
-  letter-spacing: 0.04em;
+  font: var(--type-section);
   color: var(--ink);
 }
 .upcoming__title .site-icon {
@@ -78,7 +77,7 @@ export default {
 }
 .upcoming__name {
   margin: 0 0 4px;
-  font: 700 18px/1.3 var(--font-serif);
+  font: var(--type-card-title);
 }
 .upcoming__name a {
   color: var(--ink);

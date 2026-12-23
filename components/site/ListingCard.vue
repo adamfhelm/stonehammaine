@@ -105,7 +105,7 @@ export default {
 }
 .listing__name {
   margin: 0 0 8px;
-  font: 700 20px/1.3 var(--font-serif);
+  font: var(--type-card-title);
   color: var(--ink);
 }
 .listing__text {
@@ -164,7 +164,7 @@ export default {
   transform: translateY(-2px);
 }
 .listing--linked:focus-within {
-  outline: 3px solid var(--gold, #b7791f);
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 .listing__link {

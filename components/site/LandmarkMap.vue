@@ -120,7 +120,8 @@ export default {
     // how much of the map's bottom edge those cards cover.
     highlightId: { type: String, default: null },
     noPopup: { type: Boolean, default: false },
-    // Outline the nearby towns (content/town-boundaries.json): the Explore map, whose towns are a day trip away.
+    // Outline a nearby town (content/town-boundaries.json) while a town tour shows it: the Explore
+    // map, whose towns are a day trip away. Only Stoneham is outlined the rest of the time.
     townOutlines: { type: Boolean, default: false },
     padBottom: { type: Number, default: 0 },
   },
@@ -290,11 +291,11 @@ export default {
       this.townOutline = L.polygon(stoneham.boundary, {
         pane: "stoneham",
         interactive: false,
-        color: "#2f5233",
+        color: "#294634",
         weight: 2.5,
         opacity: 0.75,
         dashArray: "8 6",
-        fillColor: "#2f5233",
+        fillColor: "#294634",
         fillOpacity: 0.07,
       }).addTo(map);
       L.marker([stoneham.labelAt.lat, stoneham.labelAt.lng], {
@@ -350,31 +351,22 @@ export default {
         return bar;
       };
       control.addTo(map);
-      if (this.townOutlines) this.drawNeighbors(map);
     },
-    // The day-trip towns: a fainter outline than Stoneham's, with the name in the same spaced capitals.
-    // Their names hide while a town tour is showing, since the tour's pin names the town already.
-    drawNeighbors(map) {
-      const L = this.L;
-      for (const [id, town] of Object.entries(townBoundaries.towns)) {
-        L.polygon(town.boundary, {
-          pane: "stoneham",
-          interactive: false,
-          color: "#3d5540",
-          weight: 2.25,
-          opacity: 0.85,
-          dashArray: "6 6",
-          fillColor: "#3d5540",
-          fillOpacity: 0.05,
-        }).addTo(map);
-        const name = id.charAt(0).toUpperCase() + id.slice(1);
-        L.marker([town.labelAt.lat, town.labelAt.lng], {
-          pane: "stoneham",
-          interactive: false,
-          keyboard: false,
-          icon: L.divIcon({ className: "map-town-name map-town-name--neighbor", html: `<span>${name}</span>`, iconSize: [160, 22], iconAnchor: [80, 11] }),
-        }).addTo(map);
-      }
+    // A day-trip town's outline, fainter than Stoneham's, for the town a tour has just reached (the
+    // tour's pin names the town). Null when there's no outline for it.
+    neighborOutline(id) {
+      const town = this.townOutlines && townBoundaries.towns[id];
+      if (!town) return null;
+      return this.L.polygon(town.boundary, {
+        pane: "stoneham",
+        interactive: false,
+        color: "#5f6b57",
+        weight: 2.25,
+        opacity: 0.85,
+        dashArray: "6 6",
+        fillColor: "#5f6b57",
+        fillOpacity: 0.05,
+      });
     },
     touring(on) {
       if (this.map) this.map.getContainer().classList.toggle("is-touring", on);
@@ -713,7 +705,9 @@ export default {
           this.choose(pinId);
         });
       }
-      this.tourShown = { from, to, line, townPin: pin };
+      const outline = this.neighborOutline(town.id);
+      if (outline) outline.addTo(this.tourLayer);
+      this.tourShown = { from, to, line, townPin: pin, outline };
 
       // Finally pull back so the lake and the town are both in view, with room for their labels.
       if (!reduce) {
@@ -749,7 +743,7 @@ export default {
       const map = this.map;
       const token = ++this.tourToken;
       const alive = () => token === this.tourToken && !this._isDestroyed;
-      const { from, to, line, townPin } = shown;
+      const { from, to, line, townPin, outline } = shown;
       const home = () => {
         this.tourLayer.clearLayers();
         this.touring(false);
@@ -758,6 +752,7 @@ export default {
       this.map.closePopup(this.popup);
       this.forgetTownPins();
       this.tourLayer.removeLayer(townPin);
+      if (outline) this.tourLayer.removeLayer(outline);
       map.stop();
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         home();
@@ -849,11 +844,11 @@ export default {
   overflow: hidden;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-lg);
-  background: #e8eadf;
+  background: var(--sage-tint);
   font-family: var(--font-sans);
 }
 .landmark-map__canvas:focus-visible {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 .landmark-map__canvas .leaflet-control-zoom a {
@@ -880,28 +875,16 @@ export default {
   pointer-events: none;
 }
 .map-town-name span {
-  color: #1f3824;
+  color: var(--green-deep);
   font: 600 19px/1 var(--font-display, Georgia, serif);
   letter-spacing: 0.32em;
   text-transform: uppercase;
   white-space: nowrap;
   text-shadow: 0 0 3px #fff, 0 0 8px #fff, 0 0 14px rgba(255, 255, 255, 0.9);
 }
-.map-town-name--neighbor span {
-  color: #3d5540;
-  font-size: 15px;
-  letter-spacing: 0.28em;
-}
-.map-zoom-far .map-town-name:not(.map-town-name--neighbor) span {
+.map-zoom-far .map-town-name span {
   display: inline-block;
   transform: translateY(-20px);
-}
-.is-touring .map-town-name--neighbor {
-  visibility: hidden;
-}
-/* Names would crowd each other when zoomed far out. */
-.leaflet-container:not(.map-zoom-ok) .map-town-name--neighbor {
-  visibility: hidden;
 }
 .map-village {
   display: grid;
@@ -912,10 +895,10 @@ export default {
   place-items: center;
   width: 30px;
   height: 30px;
-  border: 2px solid #e0a526;
+  border: 2px solid var(--brass);
   border-radius: 50%;
   background: #fff;
-  color: #1f3824;
+  color: var(--green-deep);
   box-shadow: 0 0 0 4px rgba(31, 56, 36, 0.18), 0 2px 6px rgba(0, 0, 0, 0.3);
 }
 .map-village__dot svg {
@@ -929,7 +912,7 @@ export default {
   outline: none;
 }
 .map-village:focus-visible .map-village__dot {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 .map-village-popup .leaflet-popup-content {
@@ -944,7 +927,7 @@ export default {
 }
 .map-village-card__name {
   margin: 0 0 4px;
-  font: 700 16px/1.25 var(--font-serif);
+  font: var(--type-small-title);
 }
 .map-village-card__address {
   margin: 0 0 10px;
@@ -977,14 +960,14 @@ export default {
   border: 0;
   border-radius: 4px;
   background: #fff;
-  color: #1f3824;
+  color: var(--green-deep);
   cursor: pointer;
 }
 .map-home-control button:hover {
-  background: #f4f4f4;
+  background: var(--sand);
 }
 .map-home-control button:focus-visible {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 1px;
 }
 .map-cluster {
@@ -992,24 +975,24 @@ export default {
   place-items: center;
   border: 3px solid #fff;
   border-radius: 50%;
-  background: #2f5233;
+  background: var(--forest);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
   color: #fff;
   font: 700 16px/1 var(--font-sans);
   cursor: pointer;
 }
 .map-cluster:hover {
-  background: #1e3a22;
-  border-color: #e0a526;
+  background: var(--green-deep);
+  border-color: var(--brass);
 }
 .map-cluster--hot {
-  background: #1e3a22;
-  border-color: #e0a526;
+  background: var(--green-deep);
+  border-color: var(--brass);
   /* A ring, not a transform: Leaflet positions the pin with transform. */
   box-shadow: 0 0 0 4px rgba(224, 165, 38, 0.45), 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 .map-cluster:focus-visible {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 /* Hover: the pin lifts with a little spring. */
@@ -1022,8 +1005,8 @@ export default {
   transform: translateY(-6px) scale(1.12);
 }
 .map-pin--hot .map-pin__shape {
-  fill: #1e3a22;
-  stroke: #e0a526;
+  fill: var(--green-deep);
+  stroke: var(--brass);
   stroke-width: 3;
 }
 .map-pin:hover .map-pin__icon,
@@ -1051,17 +1034,17 @@ export default {
 }
 .map-pin:hover .map-pin__shape,
 .map-pin--active .map-pin__shape {
-  fill: #1e3a22;
-  stroke: #e0a526;
+  fill: var(--green-deep);
+  stroke: var(--brass);
   stroke-width: 3;
 }
 .map-pin:focus-visible {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
   border-radius: 50%;
 }
 .map-pin--town .map-pin__shape {
-  fill: #b7791f;
+  fill: var(--brass);
 }
 .map-pin--town {
   animation: map-pin-drop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
@@ -1082,7 +1065,7 @@ export default {
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
 }
 .map-route {
-  stroke: #1e3a22;
+  stroke: var(--green-deep);
   stroke-width: 3;
   stroke-dasharray: 2 9;
   stroke-linecap: round;
@@ -1114,7 +1097,7 @@ export default {
   cursor: default;
 }
 .leaflet-tooltip.map-label--town strong {
-  font: 700 15px/1.3 var(--font-serif);
+  font: var(--type-small-title);
 }
 @media (prefers-reduced-motion: reduce) {
   .map-pin--town {
@@ -1181,7 +1164,7 @@ export default {
   height: 64px;
   border-radius: 8px;
   object-fit: cover;
-  background: #e9e6df;
+  background: var(--card);
 }
 .map-preview__text {
   display: grid;
@@ -1189,7 +1172,7 @@ export default {
   min-width: 0;
 }
 .map-preview__name {
-  font: 700 15px/1.25 var(--font-serif);
+  font: var(--type-small-title);
 }
 .map-preview__more {
   font: 600 13px/1.2 var(--font-sans);

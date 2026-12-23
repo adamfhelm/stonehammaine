@@ -204,14 +204,14 @@ export default {
   display: none;
 }
 .map-card .map-card__track:focus-visible {
-  outline: 3px solid var(--gold, #b7791f);
+  outline: 3px solid var(--focus);
   outline-offset: -3px;
 }
 .map-card .map-card__slide {
   flex: 0 0 100%;
   padding: 0;
   border: 0;
-  background: #e9e6df;
+  background: var(--card);
   scroll-snap-align: start;
   cursor: zoom-in;
 }
@@ -273,7 +273,7 @@ export default {
 }
 .map-card .map-card__name {
   margin: 0 0 6px;
-  font: 700 18px/1.25 var(--font-serif);
+  font: var(--type-card-title);
   color: var(--ink);
 }
 .map-card .map-card__name .sample-tag {

@@ -54,8 +54,8 @@ export function getPage(path) {
 }
 
 // Businesses that get a page of their own, under their category's listing page:
-// /eat-stay/lodging/meadowbrook. Other categories are listed on their pages only.
-const DETAIL_BASES = { lodging: "/eat-stay/lodging" };
+// /unwind/lodging/meadowbrook. Other categories are listed on their pages only.
+const DETAIL_BASES = { lodging: "/unwind/lodging" };
 
 /** The business's own page, or null if its category doesn't have them. Samples never do. */
 export function businessPath(item) {

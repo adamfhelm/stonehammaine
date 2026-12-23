@@ -230,7 +230,7 @@ export default {
   filter: brightness(0.92);
 }
 .biz__photo:focus-visible {
-  outline: 3px solid var(--gold, #b7791f);
+  outline: 3px solid var(--focus);
   outline-offset: -3px;
 }
 .biz__photo--lead {
@@ -286,7 +286,7 @@ export default {
 }
 .biz__card-name {
   margin: 0;
-  font: 700 22px/1.25 var(--font-serif);
+  font: var(--type-card-title);
   color: var(--ink);
 }
 .biz__card-town {
@@ -325,7 +325,7 @@ export default {
 }
 .biz__heading {
   margin: 0 0 14px;
-  font: 700 clamp(1.35rem, 2.2vw, 1.65rem) / 1.25 var(--font-serif);
+  font: var(--type-section);
   color: var(--ink);
 }
 .biz__text {
