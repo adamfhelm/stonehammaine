@@ -1,30 +1,26 @@
 [
   {
-    "title": "Activate",
-    "lines": ["Activate"],
-    "href": "/things-to-do",
+    "title": "Move Your Body",
+    "href": "/move",
+    "tagline": "Find your natural rhythm.",
+    "description": "Movement, vitality and connection with nature.",
     "image": "media/pictures/lakes/keewaydin-kayak-bow-900.jpg",
     "imageAlt": "The bow of a yellow kayak gliding over glassy water as evening mist drifts along the wooded shore of Keewaydin Lake"
   },
   {
     "title": "Rest & Unwind",
-    "lines": ["Rest &", "Unwind"],
-    "href": "/eat-stay/lodging",
+    "href": "/unwind",
+    "tagline": "Make time for the good things.",
+    "description": "Restoration, hospitality and life's simple pleasures.",
     "image": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
     "imageAlt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
   },
   {
     "title": "Explore & Engage",
-    "lines": ["Explore &", "Engage"],
-    "href": "/explore/landmarks",
+    "href": "/explore",
+    "tagline": "Follow your curiosity.",
+    "description": "Culture, discovery and a deeper sense of place.",
     "image": "media/pictures/stories/basin-pond-foliage-card-900.jpg",
     "imageAlt": "Basin Pond in peak foliage: red, orange and gold hillsides and granite cliffs reflected in the water under a blue sky"
-  },
-  {
-    "title": "Local Businesses",
-    "lines": ["Local", "Businesses"],
-    "href": "/eat-stay",
-    "image": "media/pictures/shops/harvest-gold/garden-dog-sculpture-card-900.jpg",
-    "imageAlt": "A rust-colored steel dog sculpture on the lawn at Harvest Gold Gallery in Center Lovell, with Kezar Lake and the White Mountains beyond"
   }
 ]

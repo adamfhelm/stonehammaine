@@ -164,7 +164,7 @@ export default {
 }
 .video-modal__title {
   margin: 0;
-  font: 700 18px/1.3 var(--font-serif);
+  font: var(--type-card-title);
   color: #fff;
 }
 .video-modal__close {
@@ -252,7 +252,7 @@ export default {
   padding: 24px;
   color: #fff;
   text-align: center;
-  background: linear-gradient(135deg, #1d3322, #2f5233);
+  background: linear-gradient(135deg, var(--green-deep), var(--forest));
 }
 .video-modal__empty p {
   margin: 0;
@@ -260,6 +260,6 @@ export default {
 }
 .video-modal__hint {
   font-size: 14px !important;
-  color: #cfdccc;
+  color: var(--sage-light);
 }
 </style>

@@ -7,8 +7,8 @@
   "mediaBaseUrl": "https://stonehammaine-images.us-iad-18.linodeobjects.com",
   "hero": {
     "eyebrow": "Stoneham, Maine",
-    "title": "Be alive in the western Maine foothills",
-    "subtitle": "Secluded lakes, mountain trails and starlit skies, just three hours from Boston. Your bespoke Maine\u00a0escape.",
+    "title": "Be alive in the western Maine foothills.",
+    "subtitle": "Quiet lakes, wild mountains and unhurried days. Just three hours from Boston, a world away from the\u00a0everyday.",
     "interval": 2500,
     "fade": 500,
     "carousels": [
@@ -238,7 +238,7 @@
     "body": "Hike, paddle, fish, snowshoe, and explore the nearby White Mountain National Forest.",
     "image": "/images/placeholders/winter-pines.svg",
     "imageAlt": "Snow-covered pines below a snow-capped mountain on a clear winter day",
-    "cta": { "label": "Explore Activities", "href": "/things-to-do" }
+    "cta": { "label": "Explore Activities", "href": "/move" }
   },
   "footer": {
     "about": "Stoneham is a small mountain-and-lake town in western Maine, bordering the White Mountain National Forest. This guide helps visitors find places to go, things to do and local businesses in every season.",

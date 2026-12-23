@@ -49,10 +49,10 @@ module.exports = {
   googleFonts: {
     families: {
       Roboto: [400, 700],
-      // Visitor site: serif headings, sans-serif UI
-      Merriweather: { wght: [400, 700, 900], ital: [400] },
+      // Visitor site: display serif headlines, serif names, sans-serif text
+      Merriweather: { wght: [400, 700, 900], ital: [400] }, // names of places and businesses, small headings, the logo
       "Source+Sans+3": [400, 500, 600, 700],
-      "Cormorant+Garamond": { wght: [500, 600], ital: [400, 500] }, // home page headline
+      "Cormorant+Garamond": { wght: [500, 600], ital: [400, 500] }, // headlines, section headings and lead lines
     },
     display: "swap",
   },

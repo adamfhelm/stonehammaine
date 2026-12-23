@@ -193,9 +193,7 @@ export default {
   align-items: center;
   gap: 12px;
   margin: 0;
-  font: 600 clamp(2rem, 3.2vw, 2.6rem)/1.1 var(--font-display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font: var(--type-section);
 }
 .season__range {
   margin: 0;
@@ -248,7 +246,7 @@ export default {
   left: 14px;
   right: 14px;
   bottom: 12px;
-  font: 700 17px/1.25 var(--font-serif);
+  font: var(--type-card-title);
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
 }
 .season-card:hover .season-card__image {
@@ -260,7 +258,7 @@ export default {
 }
 .season__subhead {
   margin: 0 0 12px;
-  font: 700 18px/1.3 var(--font-serif);
+  font: var(--type-subhead);
 }
 .season__events {
   margin-bottom: 18px;

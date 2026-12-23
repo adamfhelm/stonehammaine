@@ -149,7 +149,7 @@ export default {
   cursor: zoom-in;
 }
 .town-card .town-card__photo:focus-visible {
-  outline: 3px solid var(--gold, #b7791f);
+  outline: 3px solid var(--focus);
   outline-offset: -3px;
 }
 .town-card .town-card__expand {
@@ -187,7 +187,7 @@ export default {
 }
 .town-card .town-card__name {
   margin: 0 0 4px;
-  font: 700 22px/1.2 var(--font-serif);
+  font: var(--type-card-title);
   color: var(--ink);
 }
 .town-card .town-card__drive {
@@ -217,7 +217,7 @@ export default {
   margin: 0 0 8px;
   padding-top: 10px;
   border-top: 1px solid var(--line);
-  font: 700 15px/1.3 var(--font-serif);
+  font: var(--type-subhead);
   color: var(--ink);
 }
 .town-card .town-card__highlights {

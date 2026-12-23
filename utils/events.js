@@ -67,7 +67,7 @@ export function eventJsonLd(event, siteUrl) {
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     eventStatus: "https://schema.org/EventScheduled",
     description: event.description,
-    url: `${siteUrl}/events#${event.id}`,
+    url: `${siteUrl}/explore/events#${event.id}`,
     location: {
       "@type": "Place",
       name: event.location,

@@ -228,7 +228,7 @@ export default {
   align-items: center;
   min-height: clamp(520px, 44vw, 680px);
   overflow: hidden;
-  background: #2b3a2f;
+  background: var(--charcoal);
 }
 .hero__slides,
 .hero__slide {
@@ -291,17 +291,17 @@ export default {
 }
 .hero__eyebrow {
   margin: 0 0 18px;
-  font: 600 13px/1 var(--font-sans);
+  font: var(--type-label);
   letter-spacing: 0.32em;
   text-transform: uppercase;
-  color: #f1e4c4;
+  color: var(--brass-light);
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
 }
 /* Display serif: refined and unhurried, in the spirit of travel and hospitality brands. */
 .hero__title {
-  max-width: 13ch;
+  max-width: 17ch;
   margin: 0;
-  font: 500 clamp(2.9rem, 6.2vw, 5.6rem) / 1.02 var(--font-display);
+  font: var(--type-headline);
   letter-spacing: -0.005em;
   text-shadow: 0 2px 22px rgba(0, 0, 0, 0.35);
   text-wrap: balance;
@@ -309,7 +309,7 @@ export default {
 .hero__subtitle {
   max-width: 36ch;
   margin: 24px 0 0;
-  font: italic 400 clamp(1.1rem, 1.7vw, 1.45rem) / 1.5 var(--font-display);
+  font: var(--type-lead);
   color: rgba(255, 255, 255, 0.92);
   text-shadow: 0 1px 10px rgba(0, 0, 0, 0.45);
 }

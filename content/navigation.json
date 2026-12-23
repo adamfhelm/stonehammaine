@@ -1,39 +1,39 @@
 [
   {
+    "label": "Move",
+    "href": "/move",
+    "children": [
+      { "label": "Through the seasons", "href": "/move" },
+      { "label": "Hiking & Trails", "href": "/move/hiking-trails" },
+      { "label": "Lakes & Paddling", "href": "/move/lakes-paddling" },
+      { "label": "Winter Activities", "href": "/move/winter" }
+    ]
+  },
+  {
+    "label": "Unwind",
+    "href": "/unwind",
+    "children": [
+      { "label": "Stay & eat", "href": "/unwind" },
+      { "label": "Lodging", "href": "/unwind/lodging" },
+      { "label": "Dining", "href": "/unwind/dining" }
+    ]
+  },
+  {
     "label": "Explore",
     "href": "/explore",
     "children": [
-      { "label": "Explore the map", "href": "/explore?category=scenic" },
+      { "label": "Explore the map", "href": "/explore" },
       { "label": "Places to See", "href": "/explore/landmarks" },
-      { "label": "Getting Here", "href": "/explore/getting-here" }
-    ]
-  },
-  {
-    "label": "Things to Do",
-    "href": "/things-to-do",
-    "children": [
-      { "label": "Through the seasons", "href": "/things-to-do" },
-      { "label": "Hiking & Trails", "href": "/things-to-do/hiking-trails" },
-      { "label": "Lakes & Paddling", "href": "/things-to-do/lakes-paddling" },
-      { "label": "Winter Activities", "href": "/things-to-do/winter" },
-      { "label": "Events", "href": "/events" }
-    ]
-  },
-  {
-    "label": "Eat, Stay & Shop",
-    "href": "/eat-stay",
-    "children": [
-      { "label": "All local businesses", "href": "/eat-stay" },
-      { "label": "Dining", "href": "/eat-stay/dining" },
-      { "label": "Lodging", "href": "/eat-stay/lodging" },
-      { "label": "Local Shops", "href": "/eat-stay/shops" }
+      { "label": "Makers & Shops", "href": "/explore/shops" },
+      { "label": "Events", "href": "/explore/events" }
     ]
   },
   { "label": "Community", "href": "https://app.smore.com/n/n78ve-keewaydin-chronicle?ref=email" },
   {
-    "label": "About",
-    "href": "/about",
+    "label": "Plan Your Visit",
+    "href": "/plan",
     "children": [
+      { "label": "Getting Here", "href": "/plan" },
       { "label": "About Stoneham", "href": "/about" },
       { "label": "Contact", "href": "/about/contact" }
     ]

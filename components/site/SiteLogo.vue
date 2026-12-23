@@ -59,24 +59,24 @@ export default {
   overflow: visible;
 }
 .site-logo__mountain {
-  stroke: #8a7b55;
+  stroke: var(--brass, #a28b63);
 }
 .site-logo__trees {
-  fill: var(--green, #2f5233);
+  fill: var(--green, #294634);
 }
 .site-logo__name {
   font-family: "Merriweather", Georgia, serif;
   font-weight: 700;
   font-size: 30px;
   letter-spacing: -0.5px;
-  fill: var(--green, #2f5233);
+  fill: var(--green, #294634);
 }
 .site-logo__tag {
   font-family: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
   font-weight: 600;
   font-size: 10.5px;
   letter-spacing: 2.6px;
-  fill: #3a3f38;
+  fill: var(--charcoal, #282d29);
 }
 .site-logo--light .site-logo__trees,
 .site-logo--light .site-logo__name,
@@ -84,6 +84,6 @@ export default {
   fill: #fff;
 }
 .site-logo--light .site-logo__mountain {
-  stroke: #d9c99b;
+  stroke: var(--brass-light, #d9ccae);
 }
 </style>

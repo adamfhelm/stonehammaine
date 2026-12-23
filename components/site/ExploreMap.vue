@@ -271,7 +271,7 @@ export default {
 .explore-map__intro {
   grid-area: intro;
   margin: 0 0 18px;
-  font: italic 400 18px/1.55 var(--font-serif);
+  font: var(--type-lead);
   color: var(--ink-soft);
 }
 .explore-map__town {
@@ -289,7 +289,7 @@ export default {
 }
 .explore-map__heading {
   margin: 0 0 10px;
-  font: 700 18px/1.3 var(--font-serif);
+  font: var(--type-subhead);
   color: var(--ink);
 }
 .explore-map__filters {

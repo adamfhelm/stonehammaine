@@ -86,7 +86,7 @@ export default {
 .site-footer {
   margin-top: 72px;
   background: var(--green-deep);
-  color: #e6ede4;
+  color: #e9e7dd;
 }
 .site-footer__inner {
   display: grid;
@@ -113,7 +113,7 @@ export default {
 }
 .site-footer__heading {
   margin: 0 0 12px;
-  font: 700 16px/1.3 var(--font-serif);
+  font: var(--type-subhead);
   color: #fff;
 }
 .site-footer ul {
@@ -149,7 +149,7 @@ export default {
   font: 400 15px/1 var(--font-sans);
 }
 .signup input::placeholder {
-  color: #c9d6c6;
+  color: var(--sage-light);
 }
 .signup__status {
   min-height: 1.6em;
@@ -173,7 +173,7 @@ export default {
 .site-footer__bottom p {
   margin: 0;
   font-size: 14px;
-  color: #cfdccc;
+  color: var(--sage-light);
 }
 @media (max-width: 1024px) {
   .site-footer__inner {

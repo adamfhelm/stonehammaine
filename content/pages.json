@@ -1,34 +1,21 @@
 {
-  "/explore": {
-    "title": "Adventure awaits in Stoneham and the majestic Western Maine Foothills",
-    "shortTitle": "Explore",
-    "complete": true,
-    "intro": "Mountains, lakes and quiet back roads at the edge of the White Mountain National Forest. Lovell is 20 minutes south, and Bethel, Fryeburg, Norway and Bridgton are each about 30 minutes away, for easy day trips. Pick a category to see places on the map.",
-    "map": {
-      "center": { "lat": 44.2838, "lng": -70.8621 },
-      "zoom": 12,
-      "label": "Topographic map of the Stoneham, Maine area",
-      "start": { "name": "Keewaydin Lake", "coordinates": { "lat": 44.2629, "lng": -70.8347 } }
-    },
-    "children": ["/explore/landmarks", "/explore/getting-here"]
-  },
-  "/explore/landmarks": {
-    "focus": { "categories": ["hiking", "lakes", "scenic"] },
-    "title": "Places to See",
-    "parent": "/explore",
-    "complete": true,
-    "intro": "Mountain notches, summit ledges, hillside views, a swimming hole and the lakes in and around Stoneham: the places worth a stop.",
-    "listings": [{ "source": "landmarks", "only": ["evans-notch", "keewaydin-north-shore", "long-mountain", "eastman-hill", "rattlesnake-pool", "virginia-lake", "lord-hill", "basin-pond", "grafton-forest", "kezar-lake", "winter-summit"] }]
-  },
-  "/explore/getting-here": {
-    "title": "Getting Here",
-    "parent": "/explore",
-    "intro": "Directions, road conditions and seasonal travel tips will go here."
-  },
-  "/things-to-do": {
+  "/move": {
     "focus": { "categories": ["hiking", "lakes", "winter", "events"], "heading": "All places on the map" },
-    "title": "Things to Do",
-    "intro": "Hike, paddle, swim, ski and snowshoe at the edge of the White Mountain National Forest. Here is what each season has to offer.",
+    "title": "Move Your Body",
+    "intro": "Paddle still waters, climb wild ridgelines, and breathe a little deeper in Stoneham.",
+    "banner": {
+      "title": "Find your natural rhythm.",
+      "label": "Move your body",
+      "image": "media/pictures/lakes/keewaydin-kayak-banner-2000.jpg",
+      "srcset": [
+        { "src": "media/pictures/lakes/keewaydin-kayak-banner-1200.jpg", "width": 1200 },
+        { "src": "media/pictures/lakes/keewaydin-kayak-banner-2000.jpg", "width": 2000 },
+        { "src": "media/pictures/lakes/keewaydin-kayak-banner-2800.jpg", "width": 2800 }
+      ],
+      "position": "50% 62%",
+      "mobilePosition": "22% 72%",
+      "alt": "The bow of a yellow kayak on glassy Keewaydin Lake, with evening mist along the wooded shore and mountains under heavy clouds"
+    },
     "seasons": [
       {
         "id": "spring",
@@ -59,11 +46,11 @@
         "links": [
           {
             "label": "Lakes & Paddling",
-            "href": "/things-to-do/lakes-paddling"
+            "href": "/move/lakes-paddling"
           },
           {
             "label": "Hiking & Trails",
-            "href": "/things-to-do/hiking-trails"
+            "href": "/move/hiking-trails"
           }
         ]
       },
@@ -100,11 +87,11 @@
         "links": [
           {
             "label": "Lakes & Paddling",
-            "href": "/things-to-do/lakes-paddling"
+            "href": "/move/lakes-paddling"
           },
           {
             "label": "Hiking & Trails",
-            "href": "/things-to-do/hiking-trails"
+            "href": "/move/hiking-trails"
           }
         ]
       },
@@ -131,13 +118,15 @@
             "title": "Long Mountain"
           },
           {
-            "story": "keewaydin-dusk"
+            "story": "keewaydin-north-shore",
+            "photo": "keewaydin-dusk-float",
+            "title": "Keewaydin Lake at dusk"
           }
         ],
         "links": [
           {
             "label": "Hiking & Trails",
-            "href": "/things-to-do/hiking-trails"
+            "href": "/move/hiking-trails"
           },
           {
             "label": "Places to See",
@@ -158,7 +147,7 @@
         "cards": [
           {
             "title": "Snowshoeing & winter hikes",
-            "href": "/things-to-do/winter#snowshoeing",
+            "href": "/move/winter#snowshoeing",
             "image": {
               "src": "media/pictures/stories/snowshoe-frozen-pond-640.jpg",
               "alt": "A snowshoer with poles on a frozen pond below forested hills"
@@ -166,7 +155,7 @@
           },
           {
             "title": "Ice fishing",
-            "href": "/things-to-do/winter#ice-fishing",
+            "href": "/move/winter#ice-fishing",
             "image": {
               "src": "media/pictures/stories/keewaydin-ice-fishing-sun-640.jpg",
               "alt": "Three people ice fishing on frozen Keewaydin Lake under a bright winter sun"
@@ -174,7 +163,7 @@
           },
           {
             "title": "Nordic skiing",
-            "href": "/things-to-do/winter#nordic-skiing",
+            "href": "/move/winter#nordic-skiing",
             "image": {
               "src": "media/pictures/stories/winter-ski-trail-forest-640.jpg",
               "alt": "A smiling Nordic skier on a snowy trail through the White Mountain National Forest",
@@ -183,7 +172,7 @@
           },
           {
             "title": "Alpine skiing",
-            "href": "/things-to-do/winter#alpine-skiing",
+            "href": "/move/winter#alpine-skiing",
             "image": {
               "src": "media/pictures/winter/sunday-river-chairlift-640.jpg",
               "alt": "Riding a Sunday River chairlift over snowy trails, with the valley and mountains beyond"
@@ -191,7 +180,7 @@
           },
           {
             "title": "Snowmobiling",
-            "href": "/things-to-do/winter#snowmobiling",
+            "href": "/move/winter#snowmobiling",
             "image": {
               "src": "media/pictures/winter/snowmobile-trail-ledges-640.jpg",
               "alt": "A freshly groomed snowmobile trail through spruce and birch toward a ledgy hill",
@@ -202,30 +191,35 @@
         "links": [
           {
             "label": "Winter Activities and winter stays",
-            "href": "/things-to-do/winter"
+            "href": "/move/winter"
           },
           {
             "label": "Events",
-            "href": "/events"
+            "href": "/explore/events"
           }
         ]
       }
     ],
-    "children": ["/things-to-do/hiking-trails", "/things-to-do/lakes-paddling", "/things-to-do/winter", "/events"]
+    "children": [
+      "/move/hiking-trails",
+      "/move/lakes-paddling",
+      "/move/winter"
+    ],
+    "shortTitle": "Move"
   },
-  "/things-to-do/hiking-trails": {
+  "/move/hiking-trails": {
     "focus": { "categories": ["hiking"] },
     "title": "Hiking & Trails",
-    "parent": "/things-to-do",
+    "parent": "/move",
     "complete": true,
     "intro": "Trails from easy lakeside walks to full-day summit hikes.",
     "hideSamples": true,
     "listings": [{ "source": "landmarks", "categories": ["trail", "summit"] }]
   },
-  "/things-to-do/lakes-paddling": {
+  "/move/lakes-paddling": {
     "focus": { "categories": ["lakes"] },
     "title": "Lakes & Paddling",
-    "parent": "/things-to-do",
+    "parent": "/move",
     "intro": "Quiet lakes for canoeing, kayaking, swimming and fishing.",
     "complete": true,
     "listings": [
@@ -233,10 +227,10 @@
       { "source": "businesses", "categories": ["outfitter"], "heading": "Canoe and kayak rentals" }
     ]
   },
-  "/things-to-do/winter": {
+  "/move/winter": {
     "focus": { "categories": ["winter"] },
     "title": "Winter Activities",
-    "parent": "/things-to-do",
+    "parent": "/move",
     "intro": "Snowshoeing and winter hikes, ice fishing, Nordic and alpine skiing, and snowmobiling, plus places to stay warm.",
     "complete": true,
     "hideSamples": true,
@@ -306,7 +300,13 @@
         "id": "nordic-skiing",
         "title": "Nordic skiing",
         "text": "Quiet woods roads and trails around Keewaydin Lake and into the White Mountain National Forest wind through tall pines and birches, with mountain views along the way. After a fresh snowfall, it is some of the most peaceful skiing in western Maine.",
-        "video": {"src": "media/videos/nordic-skiing-frozen-lake.mp4", "poster": "media/videos/nordic-skiing-frozen-lake-poster.jpg", "title": "Nordic skiing across frozen Keewaydin Lake on a bluebird winter day", "label": "Watch the video", "duration": "0:21"},
+        "video": {
+          "src": "media/videos/nordic-skiing-frozen-lake.mp4",
+          "poster": "media/videos/nordic-skiing-frozen-lake-poster.jpg",
+          "title": "Nordic skiing across frozen Keewaydin Lake on a bluebird winter day",
+          "label": "Watch the video",
+          "duration": "0:21"
+        },
         "photos": [
           {
             "src": "media/pictures/stories/winter-ski-trail-forest-640.jpg",
@@ -394,7 +394,7 @@
             "src": "media/pictures/winter/sunday-river-selfie-640.jpg",
             "large": "media/pictures/winter/sunday-river-selfie-1600.jpg",
             "alt": "A smiling skier in goggles and a helmet at the top of a run at Sunday River, other skiers on the slope behind",
-            "position": "50% 30%"
+            "position": "50% 90%"
           },
           {
             "src": "media/pictures/winter/sunday-river-lift-640.jpg",
@@ -465,50 +465,130 @@
       }
     ]
   },
-  "/events": {
-    "title": "Events",
-    "parent": "/things-to-do",
-    "intro": "What's coming up in Stoneham. Past events are hidden automatically.",
-    "events": {}
+  "/unwind": {
+    "focus": {
+      "categories": [
+        "lodging",
+        "dining"
+      ]
+    },
+    "title": "Rest & Unwind",
+    "intro": "Cozy stays, great food, and quiet moments in the heart of Western Maine.",
+    "banner": {
+      "title": "The art of slowing down.",
+      "label": "Rest & unwind",
+      "image": "media/pictures/meadowbrook/chalet-snowy-night-2000.jpg",
+      "srcset": [
+        { "src": "media/pictures/meadowbrook/chalet-snowy-night-1200.jpg", "width": 1200 },
+        { "src": "media/pictures/meadowbrook/chalet-snowy-night-2000.jpg", "width": 2000 },
+        { "src": "media/pictures/meadowbrook/chalet-snowy-night-2800.jpg", "width": 2800 }
+      ],
+      "position": "50% 42%",
+      "mobilePosition": "58% 45%",
+      "alt": "Meadowbrook's chalet glowing on a snowy night, warm light in its tall windows and a lit tree on the deck, framed by dark pines"
+    },
+    "children": [
+      "/unwind/lodging",
+      "/unwind/dining"
+    ],
+    "listings": [
+      {
+        "source": "businesses",
+        "categories": [
+          "lodging",
+          "dining"
+        ],
+        "heading": "Places to stay and eat"
+      }
+    ],
+    "shortTitle": "Unwind"
   },
-  "/eat-stay": {
-    "focus": { "categories": ["lodging", "dining", "shops"] },
-    "title": "Eat, Stay & Shop",
-    "intro": "Places to eat, places to stay and local shops in and around Stoneham, most of them run by the people who live here.",
-    "children": ["/eat-stay/dining", "/eat-stay/lodging", "/eat-stay/shops"],
-    "listings": [{ "source": "businesses", "categories": ["dining", "lodging", "shop"], "heading": "All local businesses" }]
-  },
-  "/eat-stay/dining": {
-    "focus": { "categories": ["dining"] },
-    "title": "Dining",
-    "parent": "/eat-stay",
-    "complete": true,
-    "intro": "Places to eat in and around Stoneham, from lakeside dining rooms to casual meals after a day outside.",
-    "listings": [{ "source": "businesses", "categories": ["dining"] }]
-  },
-  "/eat-stay/lodging": {
+  "/unwind/lodging": {
     "focus": { "categories": ["lodging"] },
     "title": "Lodging",
-    "parent": "/eat-stay",
+    "parent": "/unwind",
     "intro": "Stay by the lake, with the mountains of western Maine outside the door.",
     "complete": true,
     "listings": [{ "source": "businesses", "categories": ["lodging"], "heading": "Where to stay" }]
   },
-  "/eat-stay/shops": {
+  "/unwind/dining": {
+    "focus": { "categories": ["dining"] },
+    "title": "Dining",
+    "parent": "/unwind",
+    "complete": true,
+    "intro": "Places to eat in and around Stoneham, from lakeside dining rooms to casual meals after a day outside.",
+    "listings": [{ "source": "businesses", "categories": ["dining"] }]
+  },
+  "/explore": {
+    "title": "Explore & Engage",
+    "shortTitle": "Explore",
+    "complete": true,
+    "intro": "Scenic drives, local stories, creative makers, and unforgettable Maine experiences.",
+    "banner": {
+      "title": "Let curiosity lead the way.",
+      "label": "Explore & engage",
+      "image": "media/pictures/explore/evans-notch-basin-pond-2000.jpg",
+      "srcset": [
+        { "src": "media/pictures/explore/evans-notch-basin-pond-1200.jpg", "width": 1200 },
+        { "src": "media/pictures/explore/evans-notch-basin-pond-2000.jpg", "width": 2000 },
+        { "src": "media/pictures/explore/evans-notch-basin-pond-2800.jpg", "width": 2800 }
+      ],
+      "sizes": "(max-width: 700px) 250vw, 100vw",
+      "position": "50% 55%",
+      "mobilePosition": "64% 50%",
+      "alt": "Basin Pond in Evans Notch in peak fall color: red and gold hillsides and the notch's ridgeline mirrored in still water under a blue sky with white clouds"
+    },
+    "map": {
+      "center": { "lat": 44.2838, "lng": -70.8621 },
+      "zoom": 12,
+      "label": "Topographic map of the Stoneham, Maine area",
+      "start": { "name": "Keewaydin Lake", "coordinates": { "lat": 44.2629, "lng": -70.8347 } }
+    },
+    "children": [
+      "/explore/landmarks",
+      "/explore/shops",
+      "/explore/events"
+    ],
+    "mapIntro": "Mountains, lakes and quiet back roads at the edge of the White Mountain National Forest. Lovell is 20 minutes south, and Bethel, Fryeburg, Norway and Bridgton are each about 30 minutes away, for easy day trips. Pick a category to see places on the map."
+  },
+  "/explore/landmarks": {
+    "focus": { "categories": ["hiking", "lakes", "scenic"] },
+    "title": "Places to See",
+    "parent": "/explore",
+    "complete": true,
+    "intro": "Mountain notches, summit ledges, hillside views, a swimming hole and the lakes in and around Stoneham: the places worth a stop.",
+    "listings": [{ "source": "landmarks", "only": ["evans-notch", "keewaydin-north-shore", "long-mountain", "eastman-hill", "rattlesnake-pool", "virginia-lake", "lord-hill", "basin-pond", "grafton-forest", "kezar-lake", "winter-summit"] }]
+  },
+  "/explore/shops": {
     "focus": { "categories": ["shops"] },
-    "title": "Local Shops",
-    "parent": "/eat-stay",
-    "intro": "General stores, galleries and makers.",
+    "title": "Makers & Shops",
+    "parent": "/explore",
+    "intro": "Galleries, makers and general stores in and around Stoneham, most of them run by the people who live here.",
     "listings": [{ "source": "businesses", "categories": ["shop"] }]
+  },
+  "/explore/events": {
+    "title": "Events",
+    "parent": "/explore",
+    "intro": "What's coming up in Stoneham. Past events are hidden automatically.",
+    "events": {}
   },
   "/community": {
     "title": "Community",
     "intro": "Town news, meetings, volunteer opportunities and community groups will go here."
   },
+  "/plan": {
+    "title": "Plan Your Visit",
+    "intro": "Directions, road conditions and seasonal travel tips will go here.",
+    "children": [
+      "/about",
+      "/about/contact"
+    ]
+  },
   "/about": {
     "title": "About Stoneham",
     "intro": "Stoneham is a small town in Oxford County, western Maine, bordering the White Mountain National Forest. History, town facts and visitor information will go here.",
-    "children": ["/about/contact"]
+    "children": ["/about/contact"],
+    "parent": "/plan"
   },
   "/about/contact": {
     "title": "Contact",

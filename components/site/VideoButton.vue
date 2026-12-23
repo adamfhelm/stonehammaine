@@ -85,7 +85,7 @@ export default {
   color: #fff;
 }
 .video-button__open:focus-visible {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 .video-button__duration {
@@ -134,12 +134,12 @@ export default {
   border: 0;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.92);
-  color: #1f3824;
+  color: var(--green-deep);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
   cursor: pointer;
 }
 .video-dialog__close:focus-visible {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 2px;
 }
 </style>

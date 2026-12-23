@@ -1,10 +1,10 @@
 [
-  { "id": "hiking", "label": "Hiking & Trails", "icon": "mountain", "href": "/things-to-do/hiking-trails" },
-  { "id": "lakes", "label": "Lakes & Paddling", "icon": "waves", "href": "/things-to-do/lakes-paddling" },
-  { "id": "winter", "label": "Winter Activities", "icon": "snowflake", "href": "/things-to-do/winter" },
-  { "id": "dining", "label": "Dining", "icon": "utensils", "href": "/eat-stay/dining" },
-  { "id": "lodging", "label": "Lodging", "icon": "bed", "href": "/eat-stay/lodging" },
-  { "id": "shops", "label": "Local Shops", "icon": "shopping-bag", "href": "/eat-stay/shops" },
-  { "id": "events", "label": "Events", "icon": "calendar", "href": "/events" },
+  { "id": "hiking", "label": "Hiking & Trails", "icon": "mountain", "href": "/move/hiking-trails" },
+  { "id": "lakes", "label": "Lakes & Paddling", "icon": "waves", "href": "/move/lakes-paddling" },
+  { "id": "winter", "label": "Winter Activities", "icon": "snowflake", "href": "/move/winter" },
+  { "id": "dining", "label": "Dining", "icon": "utensils", "href": "/unwind/dining" },
+  { "id": "lodging", "label": "Lodging", "icon": "bed", "href": "/unwind/lodging" },
+  { "id": "shops", "label": "Local Shops", "icon": "shopping-bag", "href": "/explore/shops" },
+  { "id": "events", "label": "Events", "icon": "calendar", "href": "/explore/events" },
   { "id": "scenic", "label": "Scenic Spots", "icon": "camera", "href": "/explore/landmarks" }
 ]

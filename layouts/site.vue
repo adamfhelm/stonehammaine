@@ -21,7 +21,7 @@ export default {
     return {
       htmlAttrs: { lang: "en" },
       bodyAttrs: { class: "site-body" },
-      meta: [{ hid: "theme-color", name: "theme-color", content: "#2F5233" }],
+      meta: [{ hid: "theme-color", name: "theme-color", content: "#294634" }],
     };
   },
 };
@@ -30,31 +30,55 @@ export default {
 <style>
 .site-body {
   margin: 0;
-  background: #f7f4ec !important;
+  background: #f4f2e9 !important;
 }
 html.no-scroll,
 html.no-scroll body {
   overflow: hidden;
 }
 .site {
-  --green: #2f5233;
-  --green-hover: #24412a;
-  --green-deep: #1f3824;
-  --green-tint: rgba(47, 82, 51, 0.08);
-  --paper: #f7f4ec;
-  --band: #fbfaf6;
-  --card: #efebe0;
-  --sand: #ece7da;
-  --ink: #1f2421;
-  --ink-soft: #4d524c;
-  --line: #e3ded1;
-  --line-strong: #d6d0c0;
+  /* Palette: Forest, Parchment, Sage, Antique brass and Charcoal; every other color is a shade of these. */
+  --forest: #294634;
+  --parchment: #f4f2e9;
+  --sage: #8b9682;
+  --brass: #a28b63;
+  --charcoal: #282d29;
+
+  --green: var(--forest);
+  --green-hover: #1f3628;
+  --green-deep: #1d3125;
+  --green-tint: rgba(41, 70, 52, 0.08);
+  --sage-tint: #e4e6dd;
+  --sage-light: #c5ccbd;
+  --sage-deep: #5f6b57;
+  --brass-deep: #8a744f; /* brass dark enough for focus rings on parchment */
+  --brass-text: #7d6845; /* brass dark enough for small text on parchment */
+  --brass-light: #d9ccae; /* brass for use on dark backgrounds and photos */
+  --brass-tint: #efe9dc;
+  --gold: var(--brass);
+  --focus: var(--brass-deep);
+  --paper: var(--parchment);
+  --band: #faf9f4;
+  --card: #ebe8dd;
+  --sand: #e6e2d5;
+  --ink: var(--charcoal);
+  --ink-soft: #4a504b;
+  --line: #e0ddd1;
+  --line-strong: #d0d3c8;
   --radius-lg: 14px;
   --max-wide: 1320px;
   --font-serif: "Merriweather", Georgia, "Times New Roman", serif;
-  /* Headline display face (home page hero). */
   --font-display: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
   --font-sans: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Type: one style for each kind of element, used everywhere on the site. */
+  --type-headline: 500 clamp(2.6rem, 5.6vw, 5rem) / 1.04 var(--font-display); /* page titles and the home headline */
+  --type-lead: italic 400 clamp(1.1rem, 1.6vw, 1.4rem) / 1.5 var(--font-display); /* the line under a headline */
+  --type-section: 600 clamp(1.7rem, 2.5vw, 2.2rem) / 1.15 var(--font-display); /* section headings */
+  --type-card-title: 700 1.15rem / 1.3 var(--font-serif); /* names of places, businesses, events and links */
+  --type-small-title: 700 0.95rem / 1.3 var(--font-serif); /* names in small map popups */
+  --type-subhead: 700 1rem / 1.3 var(--font-serif); /* small headings inside sections and the footer */
+  --type-label: 600 0.85rem / 1.2 var(--font-sans); /* spaced capitals: labels and eyebrows */
 
   min-height: 100vh;
   display: flex;
@@ -81,18 +105,24 @@ html.no-scroll body {
   color: var(--green);
 }
 
+/* Page titles (every page, including Search): one style site-wide. */
+:where(.site) .section-page__title {
+  margin: 0 0 10px;
+  font: var(--type-headline);
+  color: var(--ink);
+}
+
 /* Focus: always visible for keyboard users */
 .site a:focus-visible,
 .site button:focus-visible,
 .site input:focus-visible,
 .site iframe:focus-visible {
-  outline: 3px solid #e0a526;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 .site .hero a:focus-visible,
-.site .hero button:focus-visible,
-.site .feature-card:focus-visible {
-  outline-color: #ffd166;
+.site .hero button:focus-visible {
+  outline-color: var(--brass-light);
 }
 
 .skip-link {
@@ -163,7 +193,7 @@ html.no-scroll body {
   color: var(--green-deep);
 }
 .site .btn--light:hover {
-  background: #e6ede4;
+  background: var(--sage-tint);
 }
 .site .text-link {
   display: inline-flex;

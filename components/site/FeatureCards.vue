@@ -1,22 +1,26 @@
 <template>
-  <section class="features" aria-label="Featured">
+  <!-- The site's three pillars (content/features.json): a photo card with the pillar's name and line, and a sentence below. -->
+  <section class="features" aria-label="Three ways to spend your time">
     <ul class="features__grid">
       <li v-for="card in cards" :key="card.href">
         <NuxtLink :to="card.href" class="feature-card">
-          <img
-            class="feature-card__image"
-            :src="mediaUrl(card.image)"
-            :alt="card.imageAlt"
-            width="800"
-            height="800"
-            loading="lazy"
-            decoding="async"
-          />
-          <span class="feature-card__shade" aria-hidden="true" />
-          <span class="feature-card__title">
-            <span v-for="line in card.lines" :key="line">{{ line }}</span>
+          <span class="feature-card__frame">
+            <img
+              class="feature-card__image"
+              :src="mediaUrl(card.image)"
+              :alt="card.imageAlt"
+              width="800"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="feature-card__panel">
+              <span class="feature-card__title">{{ card.title }}</span>
+              <span v-if="card.tagline" class="feature-card__tagline">{{ card.tagline }}</span>
+            </span>
+            <SiteIcon name="circle-arrow-right" :size="34" :stroke-width="1.5" class="feature-card__arrow" />
           </span>
-          <SiteIcon name="circle-arrow-right" :size="36" :stroke-width="1.5" class="feature-card__arrow" />
+          <span v-if="card.description" class="feature-card__description">{{ card.description }}</span>
         </NuxtLink>
       </li>
     </ul>
@@ -39,26 +43,31 @@ export default {
 .features {
   max-width: var(--max-wide);
   margin: 0 auto;
-  padding: 28px 28px 0;
+  padding: 36px 28px 0;
 }
 .features__grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 .feature-card {
+  display: grid;
+  gap: 14px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.feature-card__frame {
   position: relative;
   display: block;
-  aspect-ratio: 1 / 0.95;
+  aspect-ratio: 4 / 5;
   overflow: hidden;
   border-radius: var(--radius-lg);
-  background: #2c3a30;
+  background: var(--charcoal);
   color: #fff;
-  text-decoration: none;
-  box-shadow: 0 6px 18px rgba(31, 36, 33, 0.12);
+  box-shadow: 0 6px 18px rgba(40, 45, 41, 0.14);
   isolation: isolate;
 }
 .feature-card__image {
@@ -71,54 +80,74 @@ export default {
 }
 .feature-card:hover .feature-card__image,
 .feature-card:focus-visible .feature-card__image {
-  transform: scale(1.06);
+  transform: scale(1.05);
 }
-.feature-card__shade {
+/* A frosted charcoal panel keeps the name readable on any photo. */
+.feature-card__panel {
   position: absolute;
-  inset: 0;
-  background: linear-gradient(0deg, rgba(10, 16, 12, 0.85) 0%, rgba(10, 16, 12, 0.45) 35%, rgba(10, 16, 12, 0) 62%);
+  left: 6%;
+  right: 6%;
+  top: 34%;
+  display: grid;
+  gap: 10px;
+  padding: 22px 22px 24px;
+  border-radius: 12px;
+  background: rgba(40, 45, 41, 0.62);
+  backdrop-filter: blur(3px);
 }
 .feature-card__title {
-  position: absolute;
-  left: 24px;
-  right: 72px;
-  bottom: 24px;
-  /* Upscale: the display serif in widely spaced capitals, like the hero's eyebrow. */
+  /* The display serif in widely spaced capitals, as the pillar cards have always been. */
   font: 600 clamp(1.3rem, 1.85vw, 1.7rem) / 1.15 var(--font-display);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
-.feature-card__title span {
-  display: block;
+.feature-card__tagline {
+  font: var(--type-lead);
+  color: rgba(255, 255, 255, 0.94);
 }
 .feature-card__arrow {
   position: absolute;
-  right: 20px;
-  bottom: 22px;
+  right: 18px;
+  bottom: 18px;
+  color: #fff;
+  filter: drop-shadow(0 1px 6px rgba(0, 0, 0, 0.45));
   transition: transform 0.2s ease;
 }
 .feature-card:hover .feature-card__arrow {
   transform: translateX(3px);
 }
-@media (max-width: 1024px) {
+.feature-card__description {
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+.feature-card:hover .feature-card__description {
+  color: var(--green);
+}
+@media (max-width: 900px) {
   .features__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
-  .feature-card {
+  .feature-card__frame {
     aspect-ratio: 4 / 3;
+  }
+  .feature-card__panel {
+    top: auto;
+    bottom: 6%;
+    right: 72px;
   }
 }
 @media (max-width: 600px) {
   .features {
-    padding: 20px 16px 0;
+    padding: 24px 16px 0;
   }
-  .features__grid {
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-  .feature-card {
-    aspect-ratio: 16 / 10;
+  .feature-card__panel {
+    left: 12px;
+    right: 64px;
+    bottom: 12px;
+    padding: 16px 18px 18px;
+    gap: 6px;
   }
 }
 </style>
