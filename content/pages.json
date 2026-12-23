@@ -17,8 +17,8 @@
     "title": "Places to See",
     "parent": "/explore",
     "complete": true,
-    "intro": "Viewpoints, lakes, summits and swimming holes in and around Stoneham: the places worth a stop.",
-    "listings": [{ "source": "landmarks", "exclude": ["speckled-mountain", "ledge-hike"] }]
+    "intro": "Mountain notches, summit ledges, hillside views, a swimming hole and the lakes in and around Stoneham: the places worth a stop.",
+    "listings": [{ "source": "landmarks", "only": ["evans-notch", "keewaydin-north-shore", "long-mountain", "eastman-hill", "rattlesnake-pool", "virginia-lake", "lord-hill", "basin-pond", "grafton-forest", "kezar-lake", "winter-summit"] }]
   },
   "/explore/getting-here": {
     "title": "Getting Here",

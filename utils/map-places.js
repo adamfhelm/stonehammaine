@@ -55,14 +55,28 @@ function landmarkLinks(id) {
 const LANDMARK_PIN = { summit: "hiking", trail: "hiking", lake: "lakes", scenic: "scenic" };
 const BUSINESS_PIN = { lodging: "lodging", dining: "dining", shop: "shops", outfitter: "lakes" };
 
+// A photo from any photo story, by its name (content/photo-stories.json).
+function storyPhoto(name) {
+  for (const s of stories) {
+    const p = s.photos.find((ph) => ph.name === name);
+    if (p) return p;
+  }
+  return null;
+}
+
 export function listingPlace(item, source) {
   if (source === "landmarks") {
     const story = stories.find((s) => s.id === item.id);
+    // gallery (landmarks.json): a hand-picked set of photo-story photos, by name, in order. Without
+    // one, the place's own photo story; failing that, its single photo.
+    let photos = item.photo ? [{ src: item.photo, alt: item.photoAlt || item.name }] : [];
+    if (item.gallery) photos = item.gallery.map((name) => storyPhoto(name)).filter(Boolean);
+    else if (story) photos = story.photos;
     return {
       ...item,
       kindLabel: CATEGORY_LABELS[item.category] || "Place",
       category: LANDMARK_PIN[item.category] || "scenic", // the pin's icon
-      photos: story ? story.photos : item.photo ? [{ src: item.photo, alt: item.photoAlt || item.name }] : [],
+      photos,
     };
   }
   const pin = places.find((p) => p.id === item.id);

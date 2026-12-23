@@ -30,8 +30,31 @@
           @focusin="hotId = item.id"
           @focusout="hotId = null"
         >
+          <!-- Several photos: the photo opens the whole set large, with a count on it. -->
+          <button
+            v-if="item.photo && (item.photos || []).length > 1"
+            type="button"
+            class="place-card__photos"
+            :aria-label="`See all ${item.photos.length} photos of ${item.name}`"
+            @click="showPhotos(item, $event.currentTarget)"
+          >
+            <img
+              class="place-card__image"
+              :src="mediaUrl(item.photo)"
+              :alt="item.photoAlt || ''"
+              :style="item.photoPosition ? { objectPosition: item.photoPosition } : null"
+              width="640"
+              height="480"
+              loading="lazy"
+              decoding="async"
+            />
+            <span class="place-card__count" aria-hidden="true">
+              <SiteIcon name="camera" :size="16" :stroke-width="2" />
+              {{ item.photos.length }} photos
+            </span>
+          </button>
           <img
-            v-if="item.photo"
+            v-else-if="item.photo"
             class="place-card__image"
             :src="mediaUrl(item.photo)"
             :alt="item.photoAlt || ''"
@@ -304,8 +327,19 @@ export default {
       this.$nextTick(() => this.scrollStripTo(id, false));
     },
     closePhoto(index) {
+      const fromCard = this.photo && !this.photo.fromList;
       this.photo = null;
-      if (this.$refs.card && typeof index === "number") this.$refs.card.go(index);
+      if (fromCard && this.$refs.card && typeof index === "number") this.$refs.card.go(index);
+    },
+    // A list card's photo: the place's whole set, large. Focus goes back to the photo on close.
+    showPhotos(item, returnTo) {
+      this.photo = {
+        photos: item.photos.map((p) => ({ src: mediaUrl(p.large || p.src), alt: p.alt, credit: p.credit })),
+        index: 0,
+        caption: item.name,
+        returnTo,
+        fromList: true,
+      };
     },
     // ---- the swipe cards ----
     pickStrip(id) {
@@ -442,6 +476,37 @@ export default {
 }
 .place-card.is-hot {
   transform: translateY(-2px);
+}
+.place-card__photos {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+.place-card__photos:focus-visible {
+  outline: 3px solid var(--forest, #2f4a3a);
+  outline-offset: -3px;
+}
+.place-card__count {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(20, 24, 22, 0.72);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1;
+}
+.place-card__photos:hover .place-card__count {
+  background: rgba(20, 24, 22, 0.88);
 }
 .place-card__image {
   display: block;
