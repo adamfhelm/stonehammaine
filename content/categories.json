@@ -4,7 +4,7 @@
   { "id": "winter", "label": "Winter Activities", "icon": "snowflake", "href": "/things-to-do/winter" },
   { "id": "dining", "label": "Dining", "icon": "utensils", "href": "/eat-stay/dining" },
   { "id": "lodging", "label": "Lodging", "icon": "bed", "href": "/eat-stay/lodging" },
-  { "id": "shops", "label": "Local Shops", "icon": "shopping-bag", "href": "/local-businesses/shops" },
+  { "id": "shops", "label": "Local Shops", "icon": "shopping-bag", "href": "/eat-stay/shops" },
   { "id": "events", "label": "Events", "icon": "calendar", "href": "/events" },
-  { "id": "scenic", "label": "Scenic Spots", "icon": "camera", "href": "/explore/scenic-spots" }
+  { "id": "scenic", "label": "Scenic Spots", "icon": "camera", "href": "/explore/landmarks" }
 ]

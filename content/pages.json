@@ -10,23 +10,15 @@
       "label": "Topographic map of the Stoneham, Maine area",
       "start": { "name": "Keewaydin Lake", "coordinates": { "lat": 44.2629, "lng": -70.8347 } }
     },
-    "children": ["/explore/landmarks", "/explore/scenic-spots", "/explore/getting-here"]
+    "children": ["/explore/landmarks", "/explore/getting-here"]
   },
   "/explore/landmarks": {
     "focus": { "categories": ["hiking", "lakes", "scenic"] },
     "title": "Places to See",
     "parent": "/explore",
     "complete": true,
-    "intro": "Summits, trails, lakes and viewpoints in and around Stoneham.",
+    "intro": "Viewpoints, lakes, summits and swimming holes in and around Stoneham: the places worth a stop.",
     "listings": [{ "source": "landmarks", "exclude": ["speckled-mountain", "ledge-hike"] }]
-  },
-  "/explore/scenic-spots": {
-    "focus": { "categories": ["scenic"] },
-    "title": "Scenic Spots",
-    "parent": "/explore",
-    "complete": true,
-    "intro": "Places to stop, look and take a photo.",
-    "listings": [{ "source": "landmarks", "categories": ["scenic", "summit"] }]
   },
   "/explore/getting-here": {
     "title": "Getting Here",
@@ -148,8 +140,8 @@
             "href": "/things-to-do/hiking-trails"
           },
           {
-            "label": "Scenic Spots",
-            "href": "/explore/scenic-spots"
+            "label": "Places to See",
+            "href": "/explore/landmarks"
           }
         ]
       },
@@ -480,9 +472,11 @@
     "events": {}
   },
   "/eat-stay": {
-    "title": "Eat & Stay",
-    "intro": "Places to eat and places to rest after a day outdoors.",
-    "children": ["/eat-stay/dining", "/eat-stay/lodging"]
+    "focus": { "categories": ["lodging", "dining", "shops"] },
+    "title": "Eat, Stay & Shop",
+    "intro": "Places to eat, places to stay and local shops in and around Stoneham, most of them run by the people who live here.",
+    "children": ["/eat-stay/dining", "/eat-stay/lodging", "/eat-stay/shops"],
+    "listings": [{ "source": "businesses", "categories": ["dining", "lodging", "shop"], "heading": "All local businesses" }]
   },
   "/eat-stay/dining": {
     "focus": { "categories": ["dining"] },
@@ -500,17 +494,10 @@
     "complete": true,
     "listings": [{ "source": "businesses", "categories": ["lodging"], "heading": "Where to stay" }]
   },
-  "/local-businesses": {
-    "focus": { "categories": ["lodging", "dining", "shops"] },
-    "title": "Local Businesses",
-    "intro": "Shops, restaurants, lodging and services run by local people.",
-    "children": ["/local-businesses/shops", "/eat-stay/dining", "/eat-stay/lodging"],
-    "listings": [{ "source": "businesses", "heading": "Shops, dining and lodging" }]
-  },
-  "/local-businesses/shops": {
+  "/eat-stay/shops": {
     "focus": { "categories": ["shops"] },
     "title": "Local Shops",
-    "parent": "/local-businesses",
+    "parent": "/eat-stay",
     "intro": "General stores, galleries and makers.",
     "listings": [{ "source": "businesses", "categories": ["shop"] }]
   },
