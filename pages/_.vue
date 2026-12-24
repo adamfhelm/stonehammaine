@@ -102,14 +102,21 @@
         </section>
 
         <!-- On a finished page an empty events list is left out rather than shown as "none yet". -->
-        <section v-if="page.events && (eventList.length || !page.complete)" class="section-block" aria-labelledby="events-heading">
+        <section v-if="page.events && page.events.calendar" class="section-block" aria-labelledby="events-heading">
           <h2 id="events-heading" class="section-block__title">Upcoming events</h2>
-          <EventsCalendar v-if="page.events.calendar" :events="calendarEvents" />
-          <ul v-else-if="eventList.length" class="event-list">
-            <li v-for="event in eventList" :key="event.id"><EventCard :event="event" /></li>
-          </ul>
-          <p v-else class="empty">No upcoming events are listed yet.</p>
+          <EventsCalendar :events="calendarEvents" />
         </section>
+        <!-- A topic page (Winter Activities) shows only the next few of its events as short date rows,
+             special one-time events first, with the full calendar a click away. -->
+        <UpcomingEvents
+          v-else-if="page.events && (eventList.length || !page.complete)"
+          class="section-block"
+          heading-id="events-heading"
+          columns
+          :title="page.events.title || 'Upcoming events'"
+          :events="eventPreview"
+          more-label="Open the events calendar"
+        />
 
 
         <section
@@ -185,7 +192,7 @@ import ListingCard from "~/components/site/ListingCard.vue";
 import BusinessDetail from "~/components/site/BusinessDetail.vue";
 import ExploreMap from "~/components/site/ExploreMap.vue";
 import PlacesExplorer from "~/components/site/PlacesExplorer.vue";
-import EventCard from "~/components/site/EventCard.vue";
+import UpcomingEvents from "~/components/site/UpcomingEvents.vue";
 import EventsCalendar from "~/components/site/EventsCalendar.vue";
 import PhotoViewer from "~/components/site/PhotoViewer.vue";
 import SeasonGuide from "~/components/site/SeasonGuide.vue";
@@ -199,7 +206,7 @@ const SOURCE_HEADINGS = { businesses: "Listings", landmarks: "Places" };
 
 export default {
   name: "SectionPage",
-  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, PlacesExplorer, EventCard, EventsCalendar, PhotoViewer, SeasonGuide, VideoButton },
+  components: { SiteIcon, SiteLink, ListingCard, BusinessDetail, ExploreMap, PlacesExplorer, UpcomingEvents, EventsCalendar, PhotoViewer, SeasonGuide, VideoButton },
   layout: "site",
   asyncData({ route, res, redirect }) {
     // Pages that moved when sections were merged (content/redirects.json): send visitors on,
@@ -245,6 +252,10 @@ export default {
     eventList() {
       const list = upcomingEvents(events, this.page.events || {});
       return this.page.hideSamples ? list.filter((e) => !e.placeholder) : list;
+    },
+    eventPreview() {
+      const pool = this.page.hideSamples ? events.filter((e) => !e.placeholder) : events;
+      return upcomingEvents(pool, { ...(this.page.events || {}), limit: 6, oneOffFirst: true });
     },
     // A topic page's places: its listings (each once), or without listings its map pins.
     explorerItems() {
@@ -525,13 +536,6 @@ export default {
 }
 .listing-grid > li > .listing {
   flex: 1;
-}
-.event-list {
-  display: grid;
-  gap: 14px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
 }
 .empty {
   color: var(--ink-soft);

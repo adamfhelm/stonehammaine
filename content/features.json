@@ -11,9 +11,9 @@
     "title": "Move Your Body",
     "href": "/move",
     "tagline": "Find your natural rhythm.",
-    "image": "media/pictures/lakes/keewaydin-kayak-bow-900.jpg",
-    "position": "50% 42%",
-    "imageAlt": "The bow of a yellow kayak gliding over glassy water as evening mist drifts along the wooded shore of Keewaydin Lake"
+    "image": "media/pictures/lakes/kayak-bow-blue-sky-900.jpg",
+    "position": "50% 78%",
+    "imageAlt": "The bow of a yellow kayak on still water under a clear blue sky, with wooded hills and a boathouse reflected in the lake"
   },
   {
     "title": "Rest & Unwind",
@@ -26,8 +26,8 @@
   {
     "title": "Concierge Services",
     "tagline": "Coming soon",
-    "image": "media/pictures/dining/home/paella-pan-900.jpg",
-    "position": "50% 50%",
-    "imageAlt": "A pan of homemade paella with red peppers, peas, green olives, mussels, clams and lemon wedges"
+    "image": "media/pictures/concierge/deck-table-lake-900.jpg",
+    "position": "50% 62%",
+    "imageAlt": "Two mugs on a sunlit round table on a deck, looking through the trees to the lake and a dock with red chairs"
   }
 ]

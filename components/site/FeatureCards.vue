@@ -85,16 +85,14 @@ export default {
   object-fit: cover;
   transition: transform 0.6s ease;
 }
-/* Darker at the bottom left, where the text is: white text there stays above 4.5:1 contrast
-   whatever the photo, while the rest of the photo shows through. */
+/* Shade only the strip under the text, so white text there stays readable on any photo
+   while the rest of the photo shows at full brightness. */
 .feature-card::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
-  background:
-    linear-gradient(to top, rgba(28, 32, 29, 0.78) 0%, rgba(28, 32, 29, 0.35) 55%, rgba(28, 32, 29, 0.08) 100%),
-    linear-gradient(to right, rgba(28, 32, 29, 0.45) 0%, rgba(28, 32, 29, 0) 70%);
+  background: linear-gradient(to top, rgba(28, 32, 29, 0.8) 0%, rgba(28, 32, 29, 0.5) 36%, rgba(28, 32, 29, 0) 66%);
 }
 .feature-card__text {
   display: grid;
@@ -125,11 +123,7 @@ export default {
   color: var(--forest);
   transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
 }
-/* Not a link yet: no lift, zoom or arrow, so it doesn't look clickable. Its shade covers only
-   the strip under the text, so the photo stays bright. */
-.feature-card--soon::before {
-  background: linear-gradient(to top, rgba(28, 32, 29, 0.82) 0%, rgba(28, 32, 29, 0.5) 34%, rgba(28, 32, 29, 0) 62%);
-}
+/* Not a link yet: no lift, zoom or arrow, so it doesn't look clickable. */
 .feature-card--soon .feature-card__text {
   padding-right: 22px;
 }

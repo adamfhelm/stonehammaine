@@ -358,5 +358,32 @@
         }
       ]
     }
+  },
+  {
+    "id": "north-conway",
+    "name": "North Conway, NH",
+    "drive": "about 45 minutes",
+    "coordinates": {
+      "lat": 44.0537,
+      "lng": -71.1284
+    }
+  },
+  {
+    "id": "portland",
+    "name": "Portland, ME",
+    "drive": "about an hour and a half",
+    "coordinates": {
+      "lat": 43.6591,
+      "lng": -70.2568
+    }
+  },
+  {
+    "id": "boston",
+    "name": "Boston, MA",
+    "drive": "about three hours",
+    "coordinates": {
+      "lat": 42.3601,
+      "lng": -71.0589
+    }
   }
 ]

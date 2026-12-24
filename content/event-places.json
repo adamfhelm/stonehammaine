@@ -1,0 +1,315 @@
+{
+  "_about": "Where event venues are, for distances from Stoneham. Written by scripts/events/places.js; an entry with \"fixed\": true was set by hand and is never replaced.",
+  "places": {
+    "- 16 lovewell pond road fryeburg me 04037|fryeburg": {
+      "lat": 44.01949,
+      "lng": -70.96736,
+      "label": "Fryeburg Town Office, 16, Lovewell Pond Road, Fryeburg, Oxford County, Maine, 04037, United States",
+      "precision": "address",
+      "query": "16 Lovewell Pond Road Fryeburg, Maine"
+    },
+    "- 59 recreation drive fryeburg me 04037|fryeburg": {
+      "lat": 44.01654,
+      "lng": -70.98108,
+      "label": "Fryeburg, Oxford County, Maine, 04037, United States",
+      "precision": "town",
+      "query": "Fryeburg, Maine"
+    },
+    "|bethel": {
+      "lat": 44.40594,
+      "lng": -70.79007,
+      "label": "Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "town",
+      "query": "Bethel, Maine"
+    },
+    "|lovell": {
+      "lat": 44.12703,
+      "lng": -70.89203,
+      "label": "Lovell, Oxford County, Maine, 04051, United States",
+      "precision": "town",
+      "query": "Lovell, Maine"
+    },
+    "|norway": {
+      "lat": 44.21362,
+      "lng": -70.54234,
+      "label": "Norway, Oxford County, Maine, 04268, United States",
+      "precision": "town",
+      "query": "Norway, Maine"
+    },
+    "|waterford": {
+      "lat": 44.18161,
+      "lng": -70.71694,
+      "label": "Waterford, Oxford County, Maine, 04088, United States",
+      "precision": "town",
+      "query": "Waterford, Maine"
+    },
+    "10 broad street, bethel|bethel": {
+      "lat": 44.40402,
+      "lng": -70.79011,
+      "label": "Museums of the Bethel Historical Society, 10, Broad Street, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "10 Broad Street, Bethel, Maine"
+    },
+    "1082 main street, center lovell|lovell": {
+      "lat": 44.18066,
+      "lng": -70.89213,
+      "label": "1082, Main Street, Center Lovell, Lovell, Oxford County, Maine, 04051, United States",
+      "precision": "address",
+      "query": "1082 Main Street, Center Lovell, Maine"
+    },
+    "15 south ridge road, newry|newry": {
+      "lat": 44.47364,
+      "lng": -70.8571,
+      "label": "South Ridge Base Lodge, 15, South Ridge Road, Newry, Oxford County, Maine, 04261, United States",
+      "precision": "address",
+      "query": "15 South Ridge Road, Newry, Maine"
+    },
+    "151 main street, bethel|bethel": {
+      "lat": 44.40934,
+      "lng": -70.78841,
+      "label": "151, Main Street, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "151 Main Street, Bethel, Maine"
+    },
+    "162 north road, bethel|bethel": {
+      "lat": 44.42087,
+      "lng": -70.81379,
+      "label": "162, North Road, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "162 North Road, Bethel, Maine"
+    },
+    "18 championship drive, newry|newry": {
+      "lat": 44.48894,
+      "lng": -70.88838,
+      "label": "Sunday River Golf Club, 18, Championship Drive, Newry, Oxford County, Maine, 04261, United States",
+      "precision": "address",
+      "query": "18 Championship Drive, Newry, Maine"
+    },
+    "186r main street, west paris|paris": {
+      "lat": 44.33145,
+      "lng": -70.55574,
+      "label": "Main Street, Trap Corner, West Paris, Oxford County, Maine, 04289, United States",
+      "precision": "address",
+      "query": "186R Main Street, West Paris, Maine"
+    },
+    "19 summer street, bethel|bethel": {
+      "lat": 44.40823,
+      "lng": -70.79008,
+      "label": "19, Summer Street, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "19 Summer Street, Bethel, Maine"
+    },
+    "208 main street, west paris|paris": {
+      "lat": 44.32605,
+      "lng": -70.57278,
+      "label": "First Universalist Church of West Paris, 208, Main Street, Trap Corner, West Paris, Oxford County, Maine, 04289, United States",
+      "precision": "address",
+      "query": "208 Main Street, West Paris, Maine"
+    },
+    "21 broad street, bethel|bethel": {
+      "lat": 44.39692,
+      "lng": -70.78894,
+      "label": "The Bethel Resort & Suites Golf Course, 21, Broad Street, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "21 Broad Street, Bethel, Maine"
+    },
+    "226 main street, west paris|paris": {
+      "lat": 44.32499,
+      "lng": -70.57384,
+      "label": "West Paris Public Library, 226, Main Street, Trap Corner, West Paris, Oxford County, Maine, 04289, United States",
+      "precision": "address",
+      "query": "226 Main Street, West Paris, Maine"
+    },
+    "23 elm street, andover|andover": {
+      "lat": 44.63622,
+      "lng": -70.74988,
+      "label": "First Congregational Church of Andover, 23, Elm Street, Andover, Oxford County, Maine, 04216, United States",
+      "precision": "address",
+      "query": "23 Elm Street, Andover, Maine"
+    },
+    "27 grand circle, newry|newry": {
+      "lat": 44.48769,
+      "lng": -70.78766,
+      "label": "Newry, Oxford County, Maine, 04261, United States",
+      "precision": "town",
+      "query": "Newry, Maine"
+    },
+    "284 walkers mills road, bethel|bethel": {
+      "lat": 44.40594,
+      "lng": -70.79007,
+      "label": "Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "town",
+      "query": "Bethel, Maine"
+    },
+    "285 main street, greenwood|bethel": {
+      "lat": 44.40594,
+      "lng": -70.79007,
+      "label": "Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "town",
+      "query": "Bethel, Maine"
+    },
+    "308 howe hill road, greenwood|greenwood": {
+      "lat": 44.38256,
+      "lng": -70.71454,
+      "label": "Mt. Abram, 308, Howe Hill Road, Greenwood, Oxford County, Maine, 04255, United States",
+      "precision": "address",
+      "query": "308 Howe Hill Road, Greenwood, Maine"
+    },
+    "32 church street, bethel|bethel": {
+      "lat": 44.406,
+      "lng": -70.79263,
+      "label": "West Parish Congregational Church, 32, Church Street, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "32 Church Street, Bethel, Maine"
+    },
+    "48 cross street, bethel|bethel": {
+      "lat": 44.41109,
+      "lng": -70.79226,
+      "label": "The Gem, 48, Cross Street, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "48 Cross Street, Bethel, Maine"
+    },
+    "6 broad street, bethel|bethel": {
+      "lat": 44.40311,
+      "lng": -70.78974,
+      "label": "6, Broad Street, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "6 Broad Street, Bethel, Maine"
+    },
+    "786 intervale rd, bethel|bethel": {
+      "lat": 44.46635,
+      "lng": -70.78619,
+      "label": "Carter's X-C Ski Center, 786, Intervale Road, Middle Intervale, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "786 Intervale Rd, Bethel, Maine"
+    },
+    "8 station place, bethel|bethel": {
+      "lat": 44.41073,
+      "lng": -70.7923,
+      "label": "Bethel Station, 8, Station Place, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "8 Station Place, Bethel, Maine"
+    },
+    "97 summit drive, newry|newry": {
+      "lat": 44.48769,
+      "lng": -70.78766,
+      "label": "Newry, Oxford County, Maine, 04261, United States",
+      "precision": "town",
+      "query": "Newry, Maine"
+    },
+    "97 summit road, newry|newry": {
+      "lat": 44.46696,
+      "lng": -70.84685,
+      "label": "Grand Summit Resort Hotel, 97, Summit Road, Newry, Oxford County, Maine, 04261, United States",
+      "precision": "address",
+      "query": "97 Summit Road, Newry, Maine"
+    },
+    "99 main street, bethel|bethel": {
+      "lat": 44.40765,
+      "lng": -70.78861,
+      "label": "Maine Mineral and Gem Museum, 99, Main Street, Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "address",
+      "query": "99 Main Street, Bethel, Maine"
+    },
+    "bear mountain inn, 364 waterford road waterford, me|waterford": {
+      "lat": 44.16014,
+      "lng": -70.71807,
+      "label": "Bear Mountain Inn, 364, Waterford Road, South Waterford, Waterford, Oxford County, Maine, 04088, United States",
+      "precision": "address",
+      "query": "364 Waterford Road Waterford, Maine"
+    },
+    "charlotte hobbs memorial library, 227 main street lovell, me|lovell": {
+      "lat": 44.12696,
+      "lng": -70.89166,
+      "label": "227, Main Street, Lovell, Oxford County, Maine, 04051, United States",
+      "precision": "address",
+      "query": "227 Main Street Lovell, Maine"
+    },
+    "community center|stoneham": {
+      "lat": 44.25049,
+      "lng": -70.81251,
+      "label": "Stoneham, Oxford County, Maine, 04231, United States",
+      "precision": "town",
+      "query": "Stoneham, Maine"
+    },
+    "gould fieldhouse, church street, bethel|bethel": {
+      "lat": 44.40594,
+      "lng": -70.79007,
+      "label": "Bethel, Oxford County, Maine, 04217, United States",
+      "precision": "town",
+      "query": "Bethel, Maine"
+    },
+    "highland lake beach, highland road, bridgton, me|bridgton": {
+      "lat": 44.05646,
+      "lng": -70.71323,
+      "label": "Highland Lake Beach, Bridgton, Cumberland County, Maine, 04009, United States",
+      "precision": "venue",
+      "query": "Highland Lake Beach, Bridgton, Maine"
+    },
+    "maine lake science center, 51 willett road, bridgton|bridgton": {
+      "lat": 44.04712,
+      "lng": -70.70767,
+      "label": "Maine Lake Science Center, 51, Willett Road, Bridgton, Cumberland County, Maine, 04009, United States",
+      "precision": "address",
+      "query": "51 Willett Road, Bridgton, Maine"
+    },
+    "norway memorial library|norway": {
+      "lat": 44.21223,
+      "lng": -70.53923,
+      "label": "Norway Memorial Library, 258, Main Street, Norway Historic District, Norway, Oxford County, Maine, 04268, United States",
+      "precision": "venue",
+      "query": "Norway Memorial Library, Norway, Maine"
+    },
+    "ny|waterford": {
+      "lat": 42.79238,
+      "lng": -73.681,
+      "label": "Village of Waterford, Town of Waterford, Saratoga County, New York, United States",
+      "precision": "town",
+      "query": "Waterford, New York"
+    },
+    "stoneham lake|stoneham": {
+      "lat": 44.25049,
+      "lng": -70.81251,
+      "label": "Stoneham, Oxford County, Maine, 04231, United States",
+      "precision": "town",
+      "query": "Stoneham, Maine"
+    },
+    "town of fryeburg select board public hearingsthere will be a public hearing on thursday january 14, 2027, at the david & doris hastings community center, 59 re…|fryeburg": {
+      "lat": 44.01654,
+      "lng": -70.98108,
+      "label": "Fryeburg, Oxford County, Maine, 04037, United States",
+      "precision": "town",
+      "query": "Fryeburg, Maine"
+    },
+    "town office|stoneham": {
+      "lat": 44.25049,
+      "lng": -70.81251,
+      "label": "Stoneham, Oxford County, Maine, 04231, United States",
+      "precision": "town",
+      "query": "Stoneham, Maine"
+    },
+    "trailhead parking area|stoneham": {
+      "lat": 44.25049,
+      "lng": -70.81251,
+      "label": "Stoneham, Oxford County, Maine, 04231, United States",
+      "precision": "town",
+      "query": "Stoneham, Maine"
+    },
+    "waterford public library, 117 3rd st, waterford, ny, 12188, united states|waterford": {
+      "lat": 42.79397,
+      "lng": -73.67557,
+      "label": "Waterford Public Library, 117, Columbia Street, Village of Waterford, Town of Waterford, Saratoga County, New York, 12188, United States",
+      "precision": "venue",
+      "query": "Waterford Public Library, Waterford, New York"
+    },
+    "waterford public library, 117 3rd st, waterford|waterford": {
+      "lat": 42.79397,
+      "lng": -73.67557,
+      "label": "Waterford Public Library, 117, Columbia Street, Village of Waterford, Town of Waterford, Saratoga County, New York, 12188, United States",
+      "precision": "venue",
+      "query": "Waterford Public Library, Waterford, New York",
+      "fixed": true,
+      "note": "Waterford, New York: the library's own site gives ZIP 12188."
+    }
+  }
+}

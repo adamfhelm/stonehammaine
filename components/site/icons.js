@@ -7,6 +7,8 @@ export const ICONS = {
     '<path d="M2 12h20"/><path d="M12 2v20"/><path d="m20 16-4-4 4-4"/><path d="m4 8 4 4-4 4"/><path d="m16 4-4 4-4-4"/><path d="m8 20 4-4 4 4"/>',
   utensils:
     '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>',
+  // A downhill skier with a pole planted (drawn for the site; ski area pins).
+  ski: '<circle cx="15" cy="4" r="2"/><path d="M13 7.5 10 12l3.5 2.5-2 3.5"/><path d="M10 12l-3 1.5"/><path d="M13 7.5l3.5 3"/><path d="M16.5 10.5 19 17"/><path d="M3 15l18 6"/>',
   bed: '<path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/>',
   "shopping-bag":
     '<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>',

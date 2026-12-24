@@ -79,6 +79,8 @@
     },
     {
       "id": "waterford-library",
+      "active": false,
+      "note": "Off: waterfordlibrary.net is the Waterford Public Library in Waterford, New York (12188), not Waterford, Maine.",
       "name": "Waterford Library",
       "town": "Waterford",
       "url": "https://waterfordlibrary.net/events/"

@@ -263,6 +263,11 @@ export default {
       this.syncQuery();
     },
     view: "syncQuery",
+    // A link to one event (/explore/events#<id>, from the home page or a topic page) while
+    // already here.
+    "$route.hash"() {
+      this.openLinked();
+    },
     // When filters change, keep a day with events selected in view.
     byDay() {
       if (!this.selected || !this.byDay[this.selected]) {
@@ -274,8 +279,35 @@ export default {
       }
     },
   },
+  mounted() {
+    this.openLinked();
+  },
   methods: {
     longDate,
+    // Open the event named in the address (#<id>): pick its next day on the calendar (clearing
+    // filters that hide it), then scroll its card into view, highlight it and move focus there.
+    openLinked() {
+      const id = this.$route && this.$route.hash ? decodeURIComponent(this.$route.hash.slice(1)) : "";
+      if (!id || !this.events.some((e) => e.id === id)) return;
+      const dayOf = () => Object.keys(this.byDay).sort().find((d) => this.byDay[d].some((i) => i.event.id === id));
+      if (!dayOf() && this.filtersOn) this.clear();
+      this.$nextTick(() => {
+        const day = dayOf();
+        if (this.view === "calendar" && day) {
+          this.month = day.slice(0, 7);
+          this.selected = day;
+        }
+        this.$nextTick(() => {
+          const card = document.getElementById(id);
+          if (!card) return;
+          const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          card.classList.add("event-card--linked");
+          card.setAttribute("tabindex", "-1");
+          card.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+          card.focus({ preventScroll: true });
+        });
+      });
+    },
     townKey(e) {
       const t = townOf(e);
       return AREA_TOWNS.includes(t) ? t : OTHER;

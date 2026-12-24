@@ -6,9 +6,14 @@
     <section v-if="explore.map" id="explore-map" class="home__map" aria-label="Explore the map">
       <ExploreMap :config="explore.map" :intro="explore.mapIntro || explore.intro" />
     </section>
+    <!-- The one place events appear on the home page: the next few, special one-time events first,
+         with the full calendar a click away. -->
     <div class="home__bottom">
-      <UpcomingEvents :events="upcoming" />
-      <PromoCard :promo="site.promo" />
+      <UpcomingEvents
+        :events="upcoming"
+        columns
+        :more-label="moreLabel"
+      />
     </div>
   </div>
 </template>
@@ -17,7 +22,6 @@
 import HomeHero from "~/components/site/HomeHero.vue";
 import FeatureCards from "~/components/site/FeatureCards.vue";
 import UpcomingEvents from "~/components/site/UpcomingEvents.vue";
-import PromoCard from "~/components/site/PromoCard.vue";
 import ExploreMap from "~/components/site/ExploreMap.vue";
 import features from "~/content/features.json";
 import { site, pages, events, seoHead, mediaUrl, mediaSrcset, heroCarousel } from "~/utils/content";
@@ -25,14 +29,18 @@ import { upcomingEvents, eventJsonLd } from "~/utils/events";
 
 export default {
   name: "HomePage",
-  components: { HomeHero, FeatureCards, ExploreMap, UpcomingEvents, PromoCard },
+  components: { HomeHero, FeatureCards, ExploreMap, UpcomingEvents },
   layout: "site",
   data() {
-    return { site, features, explore: pages["/explore"] || {} };
+    return { site, features, events, explore: pages["/explore"] || {} };
   },
   computed: {
     upcoming() {
-      return upcomingEvents(events, { limit: 3, oneOffFirst: true });
+      return upcomingEvents(events, { limit: 6, oneOffFirst: true });
+    },
+    moreLabel() {
+      const all = upcomingEvents(events).length;
+      return all > this.upcoming.length ? `See all ${all} events` : "Open the events calendar";
     },
   },
   head() {
@@ -75,19 +83,9 @@ export default {
   }
 }
 .home__bottom {
-  display: grid;
-  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
-  gap: 32px;
-  align-items: start;
   max-width: var(--max-wide);
   margin: 0 auto;
-  padding: 44px 28px 0;
-}
-@media (max-width: 960px) {
-  .home__bottom {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
+  padding: 56px 28px 0;
 }
 @media (max-width: 600px) {
   .home__bottom {

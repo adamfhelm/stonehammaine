@@ -70,6 +70,15 @@ import { mediaUrl } from "~/utils/content";
 const ICON_FOR = Object.fromEntries(categories.map((c) => [c.id, c.icon]));
 
 const TOUR_ZOOM = 11; // wide enough that the lake and a town 30–45 minutes away fit on one screen
+// Farther places (Portland, Boston) glide at a wider zoom, so the trip takes the same time and
+// loads far fewer map tiles: about 9 for 100 km, 8 for Boston's 220 km.
+function tourZoom(from, to) {
+  const km = from.distanceTo(to) / 1000;
+  if (km > 150) return 8;
+  if (km > 90) return 9;
+  if (km > 60) return 10;
+  return TOUR_ZOOM;
+}
 const TOUR_MS = 2400; // length of the glide from the lake to the town
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -242,6 +251,19 @@ export default {
       map.getContainer().classList.toggle("map-zoom-ok", map.getZoom() >= 9.5);
       // Zoomed out, the village marker would sit on Stoneham's name: lift the name clear of it.
       map.getContainer().classList.toggle("map-zoom-far", map.getZoom() < 11.5);
+      map.getContainer().classList.toggle("map-zoom-region", map.getZoom() < 9.5);
+      // Zoomed out (a trip to Portland or Boston), the town is only a few pixels across: draw it
+      // bolder and more filled in so Stoneham still reads as a place where the route begins.
+      if (this.townOutline) {
+        const z = map.getZoom();
+        this.townOutline.setStyle(
+          z < 9.5
+            ? { weight: 3, opacity: 1, dashArray: null, fillOpacity: 0.45 }
+            : z < 11.5
+              ? { weight: 3, opacity: 0.9, dashArray: "6 4", fillOpacity: 0.16 }
+              : { weight: 2.5, opacity: 0.75, dashArray: "8 6", fillOpacity: 0.07 }
+        );
+      }
     };
     map.on("zoomend", zoomOk);
     zoomOk();
@@ -461,7 +483,7 @@ export default {
           });
         });
         this.markers.set(place.id, marker);
-        this.placeMarkers.push({ id: place.id, name: place.name, marker });
+        this.placeMarkers.push({ id: place.id, name: place.name, marker, standalone: Boolean(place.standalone) });
       }
       this.cluster();
       // A hidden map (the list view on phones) has no size to fit to: fitAll() runs once it shows.
@@ -494,9 +516,12 @@ export default {
       this.clusterPins = [];
       for (const item of this.placeMarkers) {
         const point = map.latLngToLayerPoint(item.marker.getLatLng());
-        const group = item.id !== this.selectedId && groups.find((g) => !g.selected && g.point.distanceTo(point) < NEAR);
+        // The selected pin, and a pin marked standalone (map-places.json: a home base like
+        // Meadowbrook), always keep their own pin instead of joining a numbered group.
+        const own = item.id === this.selectedId || item.standalone;
+        const group = !own && groups.find((g) => !g.selected && g.point.distanceTo(point) < NEAR);
         if (group) group.items.push(item);
-        else groups.push({ point, items: [item], selected: item.id === this.selectedId });
+        else groups.push({ point, items: [item], selected: own });
       }
       for (const group of groups) {
         if (group.items.length === 1 || map.getZoom() >= map.getMaxZoom()) {
@@ -616,6 +641,7 @@ export default {
       const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const from = L.latLng(start.coordinates.lat, start.coordinates.lng);
       const to = L.latLng(town.coordinates.lat, town.coordinates.lng);
+      const zoom = tourZoom(from, to);
 
       this.tourShown = null;
       this.map.closePopup(this.popup);
@@ -628,7 +654,8 @@ export default {
         interactive: false,
         keyboard: false,
       })
-        .bindTooltip(start.name, { permanent: true, ...awayFrom(from, to), className: "map-label" })
+        // On a regional view (Portland, Boston) the lake means little: name the town instead.
+        .bindTooltip(zoom < 10 ? "Stoneham, ME" : start.name, { permanent: true, ...awayFrom(from, to), className: "map-label" })
         .addTo(this.tourLayer);
       const line = L.polyline([from, from], { className: "map-route", interactive: false }).addTo(this.tourLayer);
 
@@ -636,7 +663,7 @@ export default {
         line.setLatLngs([from, to]);
         map.fitBounds(L.latLngBounds([from, to]), { paddingTopLeft: [115, 100], paddingBottomRight: [115, 40], animate: false });
       } else {
-        map.flyTo(from, TOUR_ZOOM, { duration: 0.8 });
+        map.flyTo(from, zoom, { duration: 0.8 });
         await new Promise((resolve) => map.once("moveend", resolve));
         if (!alive()) return;
         await sleep(200);
@@ -649,7 +676,7 @@ export default {
             const k = easeInOut(t);
             const here = L.latLng(from.lat + (to.lat - from.lat) * k, from.lng + (to.lng - from.lng) * k);
             line.setLatLngs([from, here]);
-            map.setView(here, TOUR_ZOOM, { animate: false });
+            map.setView(here, zoom, { animate: false });
             if (t < 1) requestAnimationFrame(step);
             else resolve();
           };
@@ -716,7 +743,7 @@ export default {
         map.flyToBounds(L.latLngBounds([from, to]), {
           paddingTopLeft: [115, 100],
           paddingBottomRight: [115, 40],
-          maxZoom: TOUR_ZOOM,
+          maxZoom: zoom,
           duration: 1.1,
         });
         await new Promise((resolve) => map.once("moveend", resolve));
@@ -759,7 +786,7 @@ export default {
         map.setView([this.center.lat, this.center.lng], this.zoom, { animate: false });
         return;
       }
-      map.flyTo(to, TOUR_ZOOM, { duration: 0.6 });
+      map.flyTo(to, tourZoom(from, to), { duration: 0.6 });
       await Promise.race([new Promise((resolve) => map.once("moveend", resolve)), sleep(900)]);
       if (!alive()) return;
       this.tourAnimating = true;
@@ -772,7 +799,7 @@ export default {
           const k = easeInOut(t);
           const here = L.latLng(to.lat + (from.lat - to.lat) * k, to.lng + (from.lng - to.lng) * k);
           line.setLatLngs([from, here]);
-          map.setView(here, TOUR_ZOOM, { animate: false });
+          map.setView(here, tourZoom(from, to), { animate: false });
           if (t < 1) requestAnimationFrame(step);
           else resolve();
         };
@@ -881,6 +908,11 @@ export default {
   text-transform: uppercase;
   white-space: nowrap;
   text-shadow: 0 0 3px #fff, 0 0 8px #fff, 0 0 14px rgba(255, 255, 255, 0.9);
+}
+/* Zoomed out to the region, the shaded outline and the route's label name the town instead. */
+.map-zoom-region .map-town-name,
+.map-zoom-region .map-village {
+  display: none;
 }
 .map-zoom-far .map-town-name span {
   display: inline-block;

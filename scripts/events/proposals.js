@@ -13,6 +13,11 @@ function decisionKey(c) {
   return c.recurring ? `series|${(c.source && c.source.name) || ""}|${lib.titleKey(c.title)}` : `${c.date}|${lib.titleKey(c.title)}`;
 }
 
+// True when review edits gave the event a different location or town.
+function movedBy(c, edits = {}) {
+  return ("location" in edits && (edits.location || "") !== (c.location || "")) || ("town" in edits && (edits.town || "") !== (c.town || ""));
+}
+
 // The entry for content/events.json. Kept events are real (a person checked them), so
 // they carry no `placeholder` flag; `source` names where the details came from.
 function toListing(c, edits = {}) {
@@ -32,6 +37,10 @@ function toListing(c, edits = {}) {
     ...(e.host ? { host: e.host } : {}),
     ...(e.cost ? { cost: e.cost } : {}),
     ...(e.signUp ? { signUp: e.signUp } : {}),
+    // Where it is and how far from Stoneham's town line (scripts/events/places.js). Left off
+    // when the review changed the location or town: npm run events:apply looks the new one up.
+    ...(c.coordinates && !movedBy(c, edits) ? { coordinates: c.coordinates } : {}),
+    ...(typeof c.distanceMi === "number" && !movedBy(c, edits) ? { distanceMi: c.distanceMi } : {}),
   };
   if (c.recurring && !c.recurring.unclear) {
     listing.schedule = c.recurring.schedule;
