@@ -2,6 +2,10 @@
   <div class="home">
     <HomeHero :hero="site.hero" />
     <FeatureCards :cards="features" />
+    <!-- The Explore & Engage page's map (content/pages.json, /explore), under the pillar cards. -->
+    <section v-if="explore.map" id="explore-map" class="home__map" aria-label="Explore the map">
+      <ExploreMap :config="explore.map" :intro="explore.mapIntro || explore.intro" />
+    </section>
     <div class="home__bottom">
       <UpcomingEvents :events="upcoming" />
       <PromoCard :promo="site.promo" />
@@ -14,16 +18,17 @@ import HomeHero from "~/components/site/HomeHero.vue";
 import FeatureCards from "~/components/site/FeatureCards.vue";
 import UpcomingEvents from "~/components/site/UpcomingEvents.vue";
 import PromoCard from "~/components/site/PromoCard.vue";
+import ExploreMap from "~/components/site/ExploreMap.vue";
 import features from "~/content/features.json";
-import { site, events, seoHead, mediaUrl, mediaSrcset, heroCarousel } from "~/utils/content";
+import { site, pages, events, seoHead, mediaUrl, mediaSrcset, heroCarousel } from "~/utils/content";
 import { upcomingEvents, eventJsonLd } from "~/utils/events";
 
 export default {
   name: "HomePage",
-  components: { HomeHero, FeatureCards, UpcomingEvents, PromoCard },
+  components: { HomeHero, FeatureCards, ExploreMap, UpcomingEvents, PromoCard },
   layout: "site",
   data() {
-    return { site, features };
+    return { site, features, explore: pages["/explore"] || {} };
   },
   computed: {
     upcoming() {
@@ -58,6 +63,17 @@ export default {
 </script>
 
 <style>
+.home__map {
+  max-width: var(--max-wide);
+  margin: 0 auto;
+  padding: 44px 28px 0;
+  scroll-margin-top: 80px;
+}
+@media (max-width: 600px) {
+  .home__map {
+    padding: 36px 16px 0;
+  }
+}
 .home__bottom {
   display: grid;
   grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
