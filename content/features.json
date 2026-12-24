@@ -1,26 +1,33 @@
 [
   {
+    "title": "Explore & Engage",
+    "href": "/explore",
+    "tagline": "Follow your curiosity.",
+    "image": "media/pictures/stories/basin-pond-foliage-card-900.jpg",
+    "position": "50% 38%",
+    "imageAlt": "Basin Pond in peak foliage: red, orange and gold hillsides and granite cliffs reflected in the water under a blue sky"
+  },
+  {
     "title": "Move Your Body",
     "href": "/move",
     "tagline": "Find your natural rhythm.",
-    "description": "Movement, vitality and connection with nature.",
     "image": "media/pictures/lakes/keewaydin-kayak-bow-900.jpg",
+    "position": "50% 42%",
     "imageAlt": "The bow of a yellow kayak gliding over glassy water as evening mist drifts along the wooded shore of Keewaydin Lake"
   },
   {
     "title": "Rest & Unwind",
     "href": "/unwind",
     "tagline": "Make time for the good things.",
-    "description": "Restoration, hospitality and life's simple pleasures.",
     "image": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
+    "position": "68% 42%",
     "imageAlt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
   },
   {
-    "title": "Explore & Engage",
-    "href": "/explore",
-    "tagline": "Follow your curiosity.",
-    "description": "Culture, discovery and a deeper sense of place.",
-    "image": "media/pictures/stories/basin-pond-foliage-card-900.jpg",
-    "imageAlt": "Basin Pond in peak foliage: red, orange and gold hillsides and granite cliffs reflected in the water under a blue sky"
+    "title": "Concierge Services",
+    "tagline": "Coming soon",
+    "image": "media/pictures/dining/home/paella-pan-900.jpg",
+    "position": "50% 50%",
+    "imageAlt": "A pan of homemade paella with red peppers, peas, green olives, mussels, clams and lemon wedges"
   }
 ]

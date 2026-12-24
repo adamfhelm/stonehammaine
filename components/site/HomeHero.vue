@@ -226,7 +226,7 @@ export default {
   position: relative;
   display: flex;
   align-items: center;
-  min-height: clamp(520px, 44vw, 680px);
+  min-height: clamp(455px, 38.5vw, 595px);
   overflow: hidden;
   background: var(--charcoal);
 }
@@ -411,7 +411,7 @@ export default {
 @media (max-width: 720px) {
   .hero {
     align-items: flex-end;
-    min-height: 600px;
+    min-height: 525px;
   }
   .hero__image {
     object-position: var(--pos-mobile);
