@@ -22,12 +22,14 @@ const path = require("path");
 const { execFileSync } = require("child_process");
 const lib = require("./lib");
 const { mergeIntoEvents } = require("./proposals");
+const places = require("./places");
 
 const ROOT = path.join(__dirname, "..", "..");
 const CANDIDATES = path.join(ROOT, ".cache", "events", "candidates.json");
 const DECISIONS = path.join(ROOT, "content", "event-decisions.json");
 const EVENTS_REL = path.join("content", "events.json");
 const DECISIONS_REL = path.join("content", "event-decisions.json");
+const PLACES_REL = path.join("content", "event-places.json"); // venues looked up by collect/read
 const REMOTE = "stonehammaine";
 
 function args() {
@@ -63,12 +65,26 @@ function printReport(report) {
   }
 }
 
-// Read events.json at `dir`, merge, write it back. Returns the report.
-function applyIn(dir, candidates, decisions, today) {
+// Read events.json at `dir`, merge, write it back. Returns the report. Any event without a
+// distance from Stoneham (a location changed in review, or one written by hand) gets its
+// place looked up and saved first (scripts/events/places.js).
+async function applyIn(dir, candidates, decisions, today) {
   const file = path.join(dir, EVENTS_REL);
   const events = JSON.parse(fs.readFileSync(file, "utf8"));
   const { events: merged, report } = mergeIntoEvents(events, candidates, decisions, today);
-  fs.writeFileSync(file, JSON.stringify(merged, null, 2) + "\n");
+  const missing = merged.filter((e) => typeof e.distanceMi !== "number");
+  let out = merged;
+  if (missing.length) {
+    console.log(`Finding where ${missing.length} event${missing.length === 1 ? " is" : "s are"}…`);
+    const found = await places.locate(missing, { log: console.log });
+    out = merged.map((e) => (typeof e.distanceMi === "number" ? e : places.withDistance(e, found)));
+    const far = out.filter(places.tooFar);
+    if (far.length) {
+      console.log(`\nMore than ${places.MAX_MILES} miles from Stoneham (check these before merging):`);
+      for (const e of far) console.log(`  ${e.distanceMi} mi  ${e.title}  [${e.location}]`);
+    }
+  }
+  fs.writeFileSync(file, JSON.stringify(out, null, 2) + "\n");
   return report;
 }
 
@@ -78,7 +94,7 @@ function repoSlug() {
   return m ? m[1] : null;
 }
 
-function openPr(opt, candidates, decisions, today) {
+async function openPr(opt, candidates, decisions, today) {
   git(ROOT, "fetch", REMOTE, opt.base);
   let branch = `events/${today}`;
   for (let n = 2; git(ROOT, "branch", "--list", branch) || git(ROOT, "ls-remote", "--heads", REMOTE, branch); n++) branch = `events/${today}-${n}`;
@@ -87,8 +103,11 @@ function openPr(opt, candidates, decisions, today) {
   let pushed = false;
   try {
     fs.copyFileSync(DECISIONS, path.join(dir, DECISIONS_REL));
-    const report = applyIn(dir, candidates, decisions, today);
-    git(dir, "add", EVENTS_REL, DECISIONS_REL);
+    const placesFile = path.join(ROOT, PLACES_REL);
+    if (fs.existsSync(placesFile)) fs.copyFileSync(placesFile, path.join(dir, PLACES_REL));
+    const report = await applyIn(dir, candidates, decisions, today);
+    if (fs.existsSync(placesFile)) fs.copyFileSync(placesFile, path.join(dir, PLACES_REL)); // with any looked up just now
+    git(dir, "add", EVENTS_REL, DECISIONS_REL, ...(fs.existsSync(placesFile) ? [PLACES_REL] : []));
     if (!git(dir, "status", "--porcelain")) {
       console.log(`No changes to the events on ${opt.base}.`);
       return;
@@ -123,7 +142,7 @@ function openPr(opt, candidates, decisions, today) {
   }
 }
 
-function main() {
+async function main() {
   const opt = args();
   if (!fs.existsSync(CANDIDATES)) {
     console.error("Run npm run events:collect first.");
@@ -139,7 +158,7 @@ function main() {
 
   if (opt.pr) return openPr(opt, candidates, decisions, today);
 
-  const report = applyIn(ROOT, candidates, decisions, today);
+  const report = await applyIn(ROOT, candidates, decisions, today);
   if (!summary(report)) {
     console.log("content/events.json is already up to date.");
     return;
@@ -149,10 +168,8 @@ function main() {
 }
 
 if (require.main === module) {
-  try {
-    main();
-  } catch (e) {
+  main().catch((e) => {
     console.error(e.stderr ? String(e.stderr) : e);
     process.exit(1);
-  }
+  });
 }

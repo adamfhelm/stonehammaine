@@ -27,6 +27,7 @@
 const fs = require("fs");
 const path = require("path");
 const lib = require("./lib");
+const places = require("./places");
 
 const ROOT = path.join(__dirname, "..", "..");
 const SOURCES_FILE = path.join(ROOT, "content", "event-sources.json");
@@ -347,14 +348,17 @@ async function main() {
   }
 
   const single = [...byKey.values()];
-  const events = lib.collapseSeries(single);
+  // Where each event is and how far from Stoneham; ones too far away to be local are set aside.
+  console.log("\nFinding where the events are…");
+  const { kept: events, far } = await places.placeCandidates(lib.collapseSeries(single), { userAgent: USER_AGENT, log: console.log });
   const out = {
     _about: "Written by scripts/events/collect.js. Candidates only: nothing here is on the site. Each needs a person to check it before it is listed.",
     generated: new Date().toISOString(),
     window: { from: today, to: until },
-    counts: { dates: single.length, series: events.filter((e) => e.recurring).length, oneOff: events.filter((e) => !e.recurring).length, new: events.filter((e) => e.status === "new").length, alreadyListed: events.filter((e) => e.status !== "new").length, pastSkipped: past, beyondWindow: later, noticesSkipped: notices },
+    counts: { dates: single.length, series: events.filter((e) => e.recurring).length, oneOff: events.filter((e) => !e.recurring).length, new: events.filter((e) => e.status === "new").length, alreadyListed: events.filter((e) => e.status !== "new").length, pastSkipped: past, beyondWindow: later, noticesSkipped: notices, tooFar: far.length },
     sources: reports.map((r) => ({ id: r.id, name: r.name, url: r.url, found: r.found, methods: [...r.methods], needsReading: r.needsReading, problems: r.problems })),
     events,
+    tooFar: far.map((e) => ({ title: e.title, date: e.date, location: e.location, distanceMi: e.distanceMi, source: e.source && e.source.name })),
   };
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.writeFileSync(OUT_FILE, JSON.stringify(out, null, 2) + "\n");
@@ -362,6 +366,10 @@ async function main() {
   console.log(`\n${single.length} upcoming dates (${today} to ${until}): ${out.counts.series} repeating series and ${out.counts.oneOff} one-off events.`);
   console.log(`${out.counts.new} new, ${out.counts.alreadyListed} already listed.`);
   if (past || later) console.log(`Skipped ${past} past and ${later} beyond the window.`);
+  if (far.length) {
+    console.log(`\nSet aside ${far.length} more than ${places.MAX_MILES} miles from Stoneham (check the source if these look local):`);
+    for (const e of far) console.log(`  ${e.distanceMi} mi  ${e.title}  [${e.location}]`);
+  }
   const fresh = events.filter((x) => x.status === "new");
   console.log("\nOne-off events:");
   for (const e of fresh.filter((x) => !x.recurring)) console.log(`  ${e.date}  ${e.title}  [${e.source.name}]`);

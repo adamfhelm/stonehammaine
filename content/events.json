@@ -8,7 +8,12 @@
     "location": "Community Center",
     "summary": "",
     "category": "community",
-    "description": "Sample event in the past. Past events are hidden automatically and stay here only as an example."
+    "description": "Sample event in the past. Past events are hidden automatically and stay here only as an example.",
+    "coordinates": {
+      "lat": 44.25049,
+      "lng": -70.81251
+    },
+    "distanceMi": 0
   },
   {
     "id": "holiday-bazaar",
@@ -19,7 +24,12 @@
     "location": "Community Center",
     "summary": "",
     "category": "community",
-    "description": "Sample event. Replace with real details: local crafts, baked goods and gifts."
+    "description": "Sample event. Replace with real details: local crafts, baked goods and gifts.",
+    "coordinates": {
+      "lat": 44.25049,
+      "lng": -70.81251
+    },
+    "distanceMi": 0
   },
   {
     "id": "the-nature-of-trees-art-exhibit-at-the-west-paris-library-series",
@@ -46,54 +56,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=9FBRGOzBUC8jiIPcop9KaA2"
-    }
-  },
-  {
-    "id": "capital-roots-produce-drop-off-series",
-    "title": "Capital Roots Produce Drop-Off",
-    "date": "2026-12-23",
-    "endDate": "2027-06-16",
-    "time": "10:30 AM – 11:00 AM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Food & drink"
-    ],
-    "description": "Capital Roots’ Squash Hunger program is a food donation initiative that collects and distributes more than 40 tons of fresh produce to our region’s food pantries and shelters each year. The Waterford Library receives its delivery between 10:30 - 11:00 a.m. each Wednesday morning. Since 2004 Capital Roots has involved thousands of community members in […]",
-    "schedule": "Every Wednesday",
-    "dates": [
-      "2026-12-23",
-      "2027-01-06",
-      "2027-01-13",
-      "2027-01-20",
-      "2027-01-27",
-      "2027-02-03",
-      "2027-02-10",
-      "2027-02-17",
-      "2027-02-24",
-      "2027-03-03",
-      "2027-03-10",
-      "2027-03-17",
-      "2027-03-24",
-      "2027-03-31",
-      "2027-04-07",
-      "2027-04-14",
-      "2027-04-21",
-      "2027-04-28",
-      "2027-05-05",
-      "2027-05-12",
-      "2027-05-19",
-      "2027-05-26",
-      "2027-06-02",
-      "2027-06-09",
-      "2027-06-16"
-    ],
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/capital-roots-produce-drop-off/2026-12-23/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.32499,
+      "lng": -70.57384
+    },
+    "distanceMi": 12.4
   },
   {
     "id": "harvest-gold-gallery-turns-30-2026-12-23",
@@ -113,7 +81,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=Q9MuElXZJA1PMtXonRF%7cPw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.18066,
+      "lng": -70.89213
+    },
+    "distanceMi": 4
   },
   {
     "id": "martha-s-knitting-group-series",
@@ -145,7 +118,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/sjxmc3kpahm95cf-dsda4-dln3r-n7wgr-gcbe4-djy24-eryp5-hzhz6-2l738-yn5am-gbs8l-8wz46-3yyk2-p5gh4-flj77-tapc3-abyrw-67885-rpzpw-r4zcm-m6m57-fksa5-7hjas-s2tap-py6kc-nspbs-j7h6h-c62rg-lfht8-9p748-yr4xg"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "oxford-county-skiing-history-from-jockey-cap-to-jordan-bowl-series",
@@ -174,7 +152,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=W94mYSShycAC_fOhHksitw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40402,
+      "lng": -70.79011
+    },
+    "distanceMi": 7.6
   },
   {
     "id": "story-time-at-the-bethel-library-series",
@@ -224,7 +207,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=TGT1QKA0sAlc75lzDknLGw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40311,
+      "lng": -70.78974
+    },
+    "distanceMi": 7.6
   },
   {
     "id": "trivia-at-modern-barn-series",
@@ -273,7 +261,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=OFoVvpcxtIoi6G3qXbZ5bw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40823,
+      "lng": -70.79008
+    },
+    "distanceMi": 7.9
   },
   {
     "id": "baam-at-the-gem-presents-a-charlie-brown-christmas-with-heat-2026-12-24",
@@ -293,7 +286,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=9Sf%7chWItfZqdmSRx2S88MQ2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.41109,
+      "lng": -70.79226
+    },
+    "distanceMi": 8
   },
   {
     "id": "community-pizza-night-at-loose-boots-series",
@@ -330,7 +328,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=JqizXyzO7GJGYeAcmlSSow2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "harvest-gold-gallery-turns-30-2026-12-24",
@@ -350,7 +353,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=FccLLfdLFGKlyKprissoPQ2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.18066,
+      "lng": -70.89213
+    },
+    "distanceMi": 4
   },
   {
     "id": "karaoke-with-peter-g-at-foggy-goggle-2026-12-24",
@@ -369,7 +377,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=cl8ofyQXEKnSKhvbTcb_Kg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "wagon-rides-by-deepwood-farms-at-bethel-resort-suites-series",
@@ -400,7 +413,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=YNfGKD9UK6IAgE45l%7cdF9g2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.39692,
+      "lng": -70.78894
+    },
+    "distanceMi": 7.2
   },
   {
     "id": "christmas-at-camp-2026-12-25",
@@ -420,7 +438,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=tEyRkdgkY74EHabtEMmaBg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.48769,
+      "lng": -70.78766
+    },
+    "distanceMi": 13.2
   },
   {
     "id": "live-music-at-the-barker-bar-series",
@@ -471,7 +494,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=r17qkCnzLnZ2c9SnSHch_Q2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "music-movement-series",
@@ -519,7 +547,12 @@
     "source": {
       "name": "Norway Memorial Library",
       "url": "https://norwaymemoriallibrary.org/event/music-movement/2026-12-25/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.21223,
+      "lng": -70.53923
+    },
+    "distanceMi": 12.3
   },
   {
     "id": "community-xc-ski-days-at-carter-s-xc-ski-center-2026-12-26",
@@ -538,7 +571,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=7yunqS7c7pjEcl%7cmKtt_rg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.46635,
+      "lng": -70.78619
+    },
+    "distanceMi": 11.8
   },
   {
     "id": "d-no-and-the-full-send-live-at-loose-boots-2026-12-26",
@@ -558,7 +596,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=EyTZJR%7cq%7cOpLaV5fuUELOw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "live-music-at-the-suds-2026-12-26",
@@ -577,7 +620,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=0tsli1AynQRF9ivwH5J%7cjQ2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40934,
+      "lng": -70.78841
+    },
+    "distanceMi": 8
   },
   {
     "id": "supper-club-at-sunday-river-golf-course-series",
@@ -611,7 +659,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=0kQJ1IvjC0dOS0GbvA_yjw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.48894,
+      "lng": -70.88838
+    },
+    "distanceMi": 12.4
   },
   {
     "id": "luke-johanson-live-at-loose-boots-2026-12-27",
@@ -630,7 +683,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=L7uBmCCphMwviEElyEbjPw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "jay-larkin-live-at-loose-boots-2026-12-28",
@@ -649,7 +707,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=Iqk7mCPrinAgEf1YJUGrLQ2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "storytime-series",
@@ -678,7 +741,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/rs5732lx6rdws5g-paajj-ksxww-pn9xx-mdpdj-pxzbk-lzn5t-zfyf8-m7kk4-2dsas-mawkb-h2efy-nprwa-6m2dj-wkjjd-lne3a-kr7zw-8ht2e-jlbkm-7lam9-jk3lg-m2fkw-p3ly5-6b39x-5x7j3"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "eddy-betty-dinner-series",
@@ -704,7 +772,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=s6cQx8c7m7Faa7H3ssO3og2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "group-personal-training-series",
@@ -743,7 +816,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/6n57f2x6ltcdgry-t5nn9-bjk3x-edfx7-7a7x4-h488n-f6ls9-jfzdj-n9s9n-rh27a-8y2k6-wf3rl-me4j4-pshr6-459be-y3a6x-wsbdb-w6bpr-4nr9p-7l6ds-4xlzx-4dejn-swx9k-6zr2l"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "knitting-crochet-circle-at-bethel-library-series",
@@ -792,7 +870,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=tkHB6fnwQDcDC1PKvYOZ0A2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40311,
+      "lng": -70.78974
+    },
+    "distanceMi": 7.6
   },
   {
     "id": "recovery-ripples-meeting-series",
@@ -841,7 +924,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=421O5cQZmDaC0%7cViJtDOlw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.33145,
+      "lng": -70.55574
+    },
+    "distanceMi": 13.4
   },
   {
     "id": "rosie-s-boots-and-beats-line-dance-classes-series",
@@ -892,7 +980,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=Ti8iKFhDFWn2YB_jxbNaiQ2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40594,
+      "lng": -70.79007
+    },
+    "distanceMi": 7.7
   },
   {
     "id": "soccer-clinic-with-coach-joshua-kennison-2026-12-29",
@@ -911,7 +1004,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=cAWfp7dhPb4XeguY9EgrUA2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40594,
+      "lng": -70.79007
+    },
+    "distanceMi": 7.7
   },
   {
     "id": "toybox-tuesday-series",
@@ -959,7 +1057,12 @@
     "source": {
       "name": "Norway Memorial Library",
       "url": "https://norwaymemoriallibrary.org/event/toybox-tuesday/2026-12-29/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.21223,
+      "lng": -70.53923
+    },
+    "distanceMi": 12.3
   },
   {
     "id": "xander-nelson-live-at-loose-boots-2026-12-29",
@@ -978,7 +1081,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=qwdwGCoBCUHy3HMlGoa9uw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "tech-help-series",
@@ -1009,7 +1117,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/4d2y8448lzpf3nn-5az33-7c58m-s29k2-jbkd8-blzag-3k3ac-wbklw-jzjx5-ccs2s-tg7bf-herby-9lft7-6gmzw-cxse9-5h9c2-64spy-t5npc-llb9d"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "toby-mcallister-live-at-loose-boots-2026-12-30",
@@ -1028,7 +1141,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=cLMxOo0L0vEQ8UxkPO0xdQ2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "hoot-night-at-the-suds-series",
@@ -1076,7 +1194,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=fYOa0G9cbWUlBZYNomilBg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40934,
+      "lng": -70.78841
+    },
+    "distanceMi": 8
   },
   {
     "id": "brady-chapman-and-the-soldiers-of-fortune-live-at-club-bethe-2026-12-31",
@@ -1095,7 +1218,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=vL8t5%7cocRjj_sHlTjhppvg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.39692,
+      "lng": -70.78894
+    },
+    "distanceMi": 7.2
   },
   {
     "id": "fireworks-at-sunday-river-series",
@@ -1122,7 +1250,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=nyRaXYpovSmqT6k2EpUCmA2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "new-year-s-eve-at-camp-2026-12-31",
@@ -1142,7 +1275,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=3Vaf7IclYsytC9XjE08hxw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.48769,
+      "lng": -70.78766
+    },
+    "distanceMi": 13.2
   },
   {
     "id": "new-year-s-eve-at-foggy-goggle-2026-12-31",
@@ -1162,26 +1300,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=0%7cpgHIbUGP16vO2_dOOj4Q2"
-    }
-  },
-  {
-    "id": "noon-year-s-eve-2026-12-31",
-    "title": "Noon Year’s Eve!",
-    "date": "2026-12-31",
-    "time": "11:00 AM – 12:00 PM",
-    "location": "",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Family & kids",
-      "Holidays & festivals"
-    ],
-    "description": "Noon Year’s Eve is a fun and festive celebration designed for younger kids to ring in the New Year at a kid-friendly hour! The event features an exciting puppet show, a thrilling balloon drop countdown, and a special toast with sparkling apple juice. It\\'s the perfect way for little ones to enjoy the joy and […]",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/noon-years-eve-2/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "ring-in-the-new-year-with-the-bethel-resort-2026-12-31",
@@ -1202,7 +1326,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=4_dzjCuUcqNb1q%7cr3V6H%7cA2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.39692,
+      "lng": -70.78894
+    },
+    "distanceMi": 7.2
   },
   {
     "id": "skosh-live-at-loose-boots-2026-12-31",
@@ -1221,7 +1350,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=DSqyLDNeH_RQKR74xACCiA2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "carter-s-last-stand-2027-01-01",
@@ -1242,7 +1376,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=cxOG1sX5SGV5J%7cWwytSb1w2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.46635,
+      "lng": -70.78619
+    },
+    "distanceMi": 11.8
   },
   {
     "id": "dapper-gents-duo-2027-01-01",
@@ -1261,7 +1400,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=fdFQX7aZH9yVy7Jo%7cRSmEg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "first-day-hike-2027-01-01",
@@ -1279,7 +1423,12 @@
     "source": {
       "name": "Greater Lovell Land Trust",
       "url": "https://www.gllt.org/calendar-events/2026/12/15"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12703,
+      "lng": -70.89203
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "fun-with-friends-playgroup-series",
@@ -1328,7 +1477,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=qqhss_JcCj5XOPeLe2nLVg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.406,
+      "lng": -70.79263
+    },
+    "distanceMi": 7.7
   },
   {
     "id": "cabin-fever-reliever-at-the-andover-congregational-church-ce-series",
@@ -1359,7 +1513,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=_4B8GnK8oXwlxZzaWYnMAg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.63622,
+      "lng": -70.74988
+    },
+    "distanceMi": 23.6
   },
   {
     "id": "dudley-do-wrong-the-cowboy-killers-live-at-loose-boots-2027-01-02",
@@ -1378,7 +1537,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=i8lume5AavPOUz7PEiJTzQ2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "mixology-at-sliders-series",
@@ -1404,7 +1568,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=j9j3AoA7YXtkeMuMbsL%7c6Q2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.48769,
+      "lng": -70.78766
+    },
+    "distanceMi": 13.2
   },
   {
     "id": "wall-e-presented-by-the-maine-mineral-and-gem-museum-2027-01-02",
@@ -1423,7 +1592,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=9z5pnwhAWiF23GKsm0mtzA2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40765,
+      "lng": -70.78861
+    },
+    "distanceMi": 7.9
   },
   {
     "id": "all-booked-up-short-story-club-2027-01-05",
@@ -1441,63 +1615,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/lxpkgmy6w8ma73x-kthxd-z73cp-s89yf-7j3bs-jj4y8-flmdj-ds7rt-45e56-aszml-4rmp5-76kt8-g625a-xgg7n-2saak"
-    }
-  },
-  {
-    "id": "toddler-takeover-series",
-    "title": "Toddler Takeover!",
-    "date": "2027-01-05",
-    "endDate": "2027-06-01",
-    "time": "10:30 AM – 12:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Family & kids"
-    ],
-    "description": "Bring your little ones to the library for a fun-filled time with a variety of toys and activities! Enjoy a ball pit with tunnels, dress-up clothes, a play kitchen, and more. While all ages are welcome, this event is especially perfect for children 6 and under.",
-    "schedule": "First Tuesday of the month",
-    "dates": [
-      "2027-01-05",
-      "2027-02-02",
-      "2027-03-02",
-      "2027-04-06",
-      "2027-05-04",
-      "2027-06-01"
-    ],
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/toddler-takeover/2027-01-05/"
-    }
-  },
-  {
-    "id": "diamond-dot-art-club-series",
-    "title": "Diamond Dot Art Club",
-    "date": "2027-01-06",
-    "endDate": "2027-06-02",
-    "time": "6:00 PM – 7:30 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Come hang out with fellow crafters for this fun yet mindful art form! Bring your own projects, or choose from a variety of kits we have available. From stickers, to keychains, to full canvases, we will have many options to choose from! Open to teens and adults, beginners welcome! RSVP below or call the library at 518-237-0891.",
-    "schedule": "First Wednesday of the month",
-    "dates": [
-      "2027-01-06",
-      "2027-02-03",
-      "2027-03-03",
-      "2027-04-07",
-      "2027-05-05",
-      "2027-06-02"
-    ],
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/diamond-dot-art-club-7/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "qigong-with-heather-2027-01-06",
@@ -1515,7 +1638,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/2027/1/6/qigong-with-heather"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "slow-stretchy-morning-yoga-series",
@@ -1541,7 +1669,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/2027/1/6/slow-stretchy-morning-yoga"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "book-chat-2027-01-07",
@@ -1559,87 +1692,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/2024/3/7/book-chat-kb765-rrhhz-ewk5x-jm486-2bhbw-cp6bz-5dals-xknzp-fa724-cc56y-ha7tg-gejbg-amtpd-4gmkj-ewxfg-kmne5-k2pbg-ptm8a-dptr3-8bxy4-z2bwk-ma3bb-8d4j9-s4d29-npabz-asw2z"
-    }
-  },
-  {
-    "id": "drop-in-tech-help-series",
-    "title": "Drop-In Tech-Help",
-    "date": "2027-01-07",
-    "endDate": "2027-06-17",
-    "time": "10:00 AM – 11:00 AM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Classes & workshops"
-    ],
-    "description": "Join a staff member for hands-on help with your tech needs! Bring your laptop, phone, or tablet with you and any questions you might have and learn to unlock the full potential of your own devices. Tech-Time is a drop-in event every first and third Thursday from 10-11 am, no registration required. If unsure of whether the library can help with your issue, please call ahead: (518) 237-0891.",
-    "schedule": "Every other Thursday",
-    "dates": [
-      "2027-01-07",
-      "2027-01-21",
-      "2027-02-04",
-      "2027-02-18",
-      "2027-03-04",
-      "2027-03-18",
-      "2027-04-01",
-      "2027-04-15",
-      "2027-05-06",
-      "2027-05-20",
-      "2027-06-03",
-      "2027-06-17"
-    ],
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/drop-in-tech-help-2/2027-01-07/"
-    }
-  },
-  {
-    "id": "fiber-fanatics-meet-up-series",
-    "title": "Fiber Fanatics Meet-Up",
-    "date": "2027-01-07",
-    "endDate": "2027-06-17",
-    "time": "2:00 PM – 4:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Classes & workshops"
-    ],
-    "description": "Join our weekly group at the library where we celebrate all crafty hobbies including knitting, crochet, embroidery, and more! All levels of experience welcome but should know the basics. No registration is required.",
-    "schedule": "Every Thursday",
-    "dates": [
-      "2027-01-07",
-      "2027-01-14",
-      "2027-01-21",
-      "2027-01-28",
-      "2027-02-04",
-      "2027-02-11",
-      "2027-02-18",
-      "2027-02-25",
-      "2027-03-04",
-      "2027-03-11",
-      "2027-03-18",
-      "2027-03-25",
-      "2027-04-01",
-      "2027-04-08",
-      "2027-04-15",
-      "2027-04-22",
-      "2027-04-29",
-      "2027-05-06",
-      "2027-05-13",
-      "2027-05-20",
-      "2027-05-27",
-      "2027-06-03",
-      "2027-06-10",
-      "2027-06-17"
-    ],
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/fiber-fanatics-meet-up-2/2027-01-07/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "mahjong-series",
@@ -1668,25 +1726,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/xfwh8w3cwg3wrgg-76pg7-sfzw3-kf3ew-j4grj-e5g2n-lll39-mhfax-6rgxx-3ejcf-96pcr-5w54d-mczmd-g628g-jprxb-w76rz"
-    }
-  },
-  {
-    "id": "online-author-talk-jeff-kinney-2027-01-07",
-    "title": "Online Author Talk: Jeff Kinney",
-    "date": "2027-01-07",
-    "time": "4:00 PM – 4:30 PM",
-    "location": "NY",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Join us online for a hilarious, action-packed virtual conversation with #1 international bestselling author Jeff Kinney as he introduces the 21st book in his globally beloved series, Diary of a Wimpy Kid: Fight or Flight. Greg Heffley is about to learn that surviving middle school is no easy feat. In Fight or Flight, Greg’s hard-earned expertise on navigating the rough-and-tumble world of middle school is put to the test. When a secret binder filled with Greg’s notes on the school’s biggest bullies falls into the wrong hands, his world quickly begins to unravel. Now it’s a race against time b…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/online-author-talk-jeff-kinney/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "steve-moore-live-at-loose-boots-2027-01-07",
@@ -1705,72 +1750,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=bf4M8IPcsMGi5R2r%7cqOsjw2"
-    }
-  },
-  {
-    "id": "weekly-storytime-series",
-    "title": "Weekly Storytime",
-    "date": "2027-01-08",
-    "endDate": "2027-06-18",
-    "time": "10:30 AM – 11:30 AM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Family & kids"
-    ],
-    "description": "Join us for stories, crafts, and playtime every Friday at 10:30. Best for ages 3-5, but all ages welcome! No registration required.",
-    "schedule": "Every Friday",
-    "dates": [
-      "2027-01-08",
-      "2027-01-15",
-      "2027-01-22",
-      "2027-02-05",
-      "2027-02-12",
-      "2027-02-19",
-      "2027-02-26",
-      "2027-03-05",
-      "2027-03-12",
-      "2027-03-19",
-      "2027-03-26",
-      "2027-04-02",
-      "2027-04-09",
-      "2027-04-16",
-      "2027-04-23",
-      "2027-04-30",
-      "2027-05-07",
-      "2027-05-14",
-      "2027-05-21",
-      "2027-05-28",
-      "2027-06-04",
-      "2027-06-11",
-      "2027-06-18"
-    ],
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/weekly-storytime-2-2-2/2027-01-08/"
-    }
-  },
-  {
-    "id": "reusable-journal-covers-2027-01-09",
-    "title": "Reusable Journal Covers",
-    "date": "2027-01-09",
-    "time": "11:00 AM – 1:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Family & kids",
-      "Outdoors & nature",
-      "Classes & workshops"
-    ],
-    "description": "Join the library for a class where you will learn to sew your very own journal cover using faux leather with a beautiful lace print. Start the new year with a new skill! All materials including journals will be provided. Open to ages 14 and up. Registration is required and opens one month prior to program date. Register below or call 518-237-0891.",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/reusable-journal-covers/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.38256,
+      "lng": -70.71454
+    },
+    "distanceMi": 8.6
   },
   {
     "id": "winter-trail-day",
@@ -1781,7 +1766,12 @@
     "location": "Trailhead parking area",
     "summary": "Guided snowshoe hike",
     "category": "winter",
-    "description": "Sample event. Replace with real details: a guided snowshoe outing for all ability levels."
+    "description": "Sample event. Replace with real details: a guided snowshoe outing for all ability levels.",
+    "coordinates": {
+      "lat": 44.25049,
+      "lng": -70.81251
+    },
+    "distanceMi": 0
   },
   {
     "id": "2027-morning-book-club-series",
@@ -1807,7 +1797,12 @@
     "source": {
       "name": "Norway Memorial Library",
       "url": "https://norwaymemoriallibrary.org/event/morning-book-club-2/2027-01-12/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.21223,
+      "lng": -70.53923
+    },
+    "distanceMi": 12.3
   },
   {
     "id": "dep-training-winter-erosion-and-sediment-control-2027-01-12",
@@ -1825,53 +1820,12 @@
     "source": {
       "name": "Lakes Environmental Association",
       "url": "https://mainelakes.org/event/dep-training-winter-erosion-and-sediment-control/"
-    }
-  },
-  {
-    "id": "library-board-meeting-series",
-    "title": "Library Board Meeting",
-    "date": "2027-01-12",
-    "endDate": "2027-06-08",
-    "time": "6:00 PM – 7:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Town & meetings"
-    ],
-    "description": "The Board of Trustees meets monthly at the library on the 2nd Tuesday of the month beginning at 6pm unless otherwise noted. All meetings are open to the public. Interested parties can view the board meeting agenda and other items to be discussed here. Documents will be uploaded for viewing 24 hours in advance of the Tuesday meeting. A public comment period will be available at the beginning of each meeting.",
-    "schedule": "Second Tuesday of the month",
-    "dates": [
-      "2027-01-12",
-      "2027-02-09",
-      "2027-03-09",
-      "2027-04-13",
-      "2027-05-11",
-      "2027-06-08"
-    ],
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/library-board-meeting/2027-01-12/"
-    }
-  },
-  {
-    "id": "online-author-talk-sean-sherman-2027-01-12",
-    "title": "Online Author Talk: Sean Sherman",
-    "date": "2027-01-12",
-    "time": "2:00 PM – 3:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Join us for an online conversation with acclaimed Oglala Lakota chef Sean Sherman as he talks about Turtle Island: Foods and Traditions of the Indigenous Peoples of North America, a national bestseller named one of the year’s best cookbooks by The New York Times, The Washington Post, Smithsonian Magazine, and Library Journal. Growing up on South Dakota’s Pine Ridge Reservation, Oglala Lakota chef Sean Sherman understood that his people’s food was rich in flavor, heritage, and connection to the land. It was in the midst of a successful restaurant career mainly cooking European cuisines that he…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/online-author-talk-sean-sherman/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.04712,
+      "lng": -70.70767
+    },
+    "distanceMi": 12.2
   },
   {
     "id": "puddle-ducks-series",
@@ -1904,7 +1858,12 @@
     "source": {
       "name": "Greater Lovell Land Trust",
       "url": "https://www.gllt.org/calendar-events/2024/10/8-pjgnj-eyhxf-b4bhh-wdksd-a495t-hty2c-cr2lp-l8klb-934wz-whfa6-h367c-bnd8f-bdc97-xdgtf-3f4wg-p3esc-xbw5y-dtfrg-5ce2b-2y4wd-n5754-wha2m-rlxp6-ndaep-e9wpm-x5bb5-4jdk6-bhlc8"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12703,
+      "lng": -70.89203
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "cabin-fever-fun-2027-01-13",
@@ -1925,7 +1884,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=nfw4KO36u7pUecwgBXAJeA2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.32605,
+      "lng": -70.57278
+    },
+    "distanceMi": 12.5
   },
   {
     "id": "community-writes-series",
@@ -1954,7 +1918,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=seEYF%7cG_a32KZX3Cidc%7cAA2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.32499,
+      "lng": -70.57384
+    },
+    "distanceMi": 12.4
   },
   {
     "id": "hobbs-story-swap-2027-01-13",
@@ -1972,7 +1941,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/dad4fxekp9w62ca-7glps-rd3re-dwzx7-72bpr-jpbw6-xfdnp-aglzz-3ltkd-byzpd"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "learn-something-new-this-year-series",
@@ -1997,7 +1971,12 @@
     "source": {
       "name": "Norway Memorial Library",
       "url": "https://norwaymemoriallibrary.org/event/learn-something-new-this-year/2027-01-13/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.21223,
+      "lng": -70.53923
+    },
+    "distanceMi": 12.3
   },
   {
     "id": "economic-development-and-strategic-planning-committee-meetin-2027-01-14",
@@ -2015,7 +1994,12 @@
     "source": {
       "name": "Town of Fryeburg",
       "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
-    }
+    },
+    "coordinates": {
+      "lat": 44.01949,
+      "lng": -70.96736
+    },
+    "distanceMi": 13.9
   },
   {
     "id": "select-board-meeting-public-hearing-ordinance-for-the-recall-2027-01-14",
@@ -2033,25 +2017,12 @@
     "source": {
       "name": "Town of Fryeburg",
       "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
-    }
-  },
-  {
-    "id": "tea-blending-workshop-2027-01-14",
-    "title": "Tea Blending Workshop",
-    "date": "2027-01-14",
-    "time": "6:30 PM – 7:30 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Classes & workshops"
-    ],
-    "description": "Join us for a tea blending workshop with Short & Stout Tea Company! You’ll learn about different teas, herbs and their flavor profile and then you will get to mix your own tea blend that you can brew and taste during the class. Registration required. Open to teens and adults.",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/tea-blending-workshop/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.01654,
+      "lng": -70.98108
+    },
+    "distanceMi": 14.2
   },
   {
     "id": "winter-potluck-2027-01-14",
@@ -2069,7 +2040,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/2027/1/14/winter-potluck"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "writing-group-series",
@@ -2094,7 +2070,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/tw7lph27wx2alrp-nfy7d-8b32d-845sn-5jrlf-gktgn-e7fzl-sbsef-9l998-y7582-ktkzm-ms7k5-kaz5c-clray-xd9kj-ecjwf-m7tj7-5lfey-parlb-bgf3l-s2yxm"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "homeschool-outing-series",
@@ -2121,43 +2102,12 @@
     "source": {
       "name": "Greater Lovell Land Trust",
       "url": "https://www.gllt.org/calendar-events/2027/1/15"
-    }
-  },
-  {
-    "id": "blood-on-the-clocktower-social-deduction-game-for-adults-2027-01-16",
-    "title": "Blood on the Clocktower (Social Deduction Game for Adults)",
-    "date": "2027-01-16",
-    "time": "2:00 PM – 6:00 PM",
-    "location": "NY",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Community"
-    ],
-    "description": "“Blood on the Clocktower is a game of murder and mystery, lies and logic, deduction and deception for five-to-twenty courageous players and one devious storyteller. A social game played in person, seated in a circle, each player receives either a ‘good’ or ‘evil’ token with their unique character on it. Good players share information to solve the mystery whilst evil players lie about who they are and what they know. The good team wins if they can piece together their knowledge, trust each other, and execute the demon. The evil team wins if the demon can sow distrust, evade detection, and wipe…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/blood-on-the-clocktower-social-deduction-game-for-adults/"
-    }
-  },
-  {
-    "id": "currents-of-knowledge-book-club-2027-01-16",
-    "title": "Currents of Knowledge Book Club",
-    "date": "2027-01-16",
-    "time": "10:30 AM – 11:30 AM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Join us for our nonfiction book club! Meets the third Saturday of the month from 10:30 – 11:30 a.m. Whether you’re a devoted nonfiction reader or simply curious to explore new ideas, you’re warmly invited to join the conversation. No registration is required—just bring your curiosity and a love of learning. With a primary focus on memoirs, science, and nature writing, each selection invites thoughtful discussion and fresh perspectives. From personal journeys and groundbreaking discoveries to explorations of the natural world, the group gathers to learn together and share insights. The club ma…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/currents-of-knowledge-book-club-7/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12703,
+      "lng": -70.89203
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "martin-luther-king-weekend-at-sunday-river-2027-01-16",
@@ -2177,7 +2127,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=jQuxelKBghWVQkgfgTrtOA2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "snow-sculpture-competition-2027-01-16",
@@ -2195,7 +2150,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=YqHl%7c09NdrC1Zo2amNnZZg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.41073,
+      "lng": -70.7923
+    },
+    "distanceMi": 8
   },
   {
     "id": "wooden-ski-day-at-carter-s-xc-ski-center-2027-01-17",
@@ -2215,7 +2175,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=8dwhzWK3VUoxCwc9_fIGIw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.46635,
+      "lng": -70.78619
+    },
+    "distanceMi": 11.8
   },
   {
     "id": "chml-board-meeting-2027-01-19",
@@ -2233,7 +2198,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/4lc8czx3zhj4cgg-7jwlz-ay98d-trlge-z22p9"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "morning-book-club-2027-01-19",
@@ -2251,7 +2221,12 @@
     "source": {
       "name": "Norway Memorial Library",
       "url": "https://norwaymemoriallibrary.org/event/morning-book-club/2027-01-19/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.21223,
+      "lng": -70.53923
+    },
+    "distanceMi": 12.3
   },
   {
     "id": "business-after-hours-tba-2027-01-21",
@@ -2270,7 +2245,12 @@
     "source": {
       "name": "Oxford Hills Chamber of Commerce",
       "url": "https://www.oxfordhillsmaine.com/event-detail?e=XmdsNwI_XHpQhv5YrzQauw2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.21362,
+      "lng": -70.54234
+    },
+    "distanceMi": 12.1
   },
   {
     "id": "edible-birdhouses-2027-01-21",
@@ -2288,7 +2268,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/2026/12/17/edible-birdhouses"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "winter-erosion-and-sediment-control-training-2027-01-21",
@@ -2306,25 +2291,12 @@
     "source": {
       "name": "Lakes Environmental Association",
       "url": "https://mainelakes.org/event/erosion-control-practices/"
-    }
-  },
-  {
-    "id": "a-concert-featuring-duo-envol-an-afternoon-of-music-with-flu-2027-01-22",
-    "title": "A concert featuring Duo Envol: an afternoon of music with flute & cello",
-    "date": "2027-01-22",
-    "time": "2:30 PM – 3:30 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Music & nightlife"
-    ],
-    "description": "Duo Envol (Melanie Chirignan and Laura Melnicoff) will perform a concert for all ages and tell stories about the music to make everyone feel closer to the repertoire which will include works by Coleridge-Taylor Perkinson, Phil Spaeth, Abby Harris, Handel-Halvorsen, and more.",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/a-concert-featuring-duo-envol-an-afternoon-of-music-with-flute-cello/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.04712,
+      "lng": -70.70767
+    },
+    "distanceMi": 12.2
   },
   {
     "id": "coaches-vs-cancer-2027-01-22",
@@ -2343,25 +2315,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=r2D_QpGYG_S4HdSbYrzq3w2"
-    }
-  },
-  {
-    "id": "golden-leaves-book-club-2027-01-25",
-    "title": "Golden Leaves Book Club",
-    "date": "2027-01-25",
-    "time": "6:00 PM – 7:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford, NY, 12188, United States",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Please join us for the Golden Leaves Book Club, run by Shaunty McMillin, owner of Golden Leaf Books here in Waterford. This is a book club focused on fantasy and romantasy reads. Light refreshments will be provided. No registration necessary. Please note that this book club takes place after normal library hours. We will be discussing Tempest by Victoria Aveyard on January 25th from 6-7ish. Limited copies will be available for pickup at the Waterford Public Library. From #1 New York Times bestselling author Victoria Aveyard comes an epic adventure of love and betrayal, amid a brutal war for t…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/golden-leaves-book-club-13/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40594,
+      "lng": -70.79007
+    },
+    "distanceMi": 7.7
   },
   {
     "id": "homeschool-group-series",
@@ -2388,7 +2347,12 @@
     "source": {
       "name": "Charlotte Hobbs Memorial Library",
       "url": "https://www.hobbslibrary.org/programs-1/2025/10/27/homeschool-group-ejyma-cdztw-8lhg8-by6he-b2b4n-jxcd3"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12696,
+      "lng": -70.89166
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "senior-week-at-sunday-river-resort-music-bingo-2027-01-25",
@@ -2409,7 +2373,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=KV6iWdIZ6h6XubfRZyuo1w2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "gould-academy-community-event-virtual-estate-planning-with-j-2027-01-26",
@@ -2428,7 +2397,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=IesSbBt9Ac3TduDWdDwtbg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40594,
+      "lng": -70.79007
+    },
+    "distanceMi": 7.7
   },
   {
     "id": "legion-committee-meeting-2027-01-26",
@@ -2446,7 +2420,12 @@
     "source": {
       "name": "Town of Fryeburg",
       "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
-    }
+    },
+    "coordinates": {
+      "lat": 44.01949,
+      "lng": -70.96736
+    },
+    "distanceMi": 13.9
   },
   {
     "id": "senior-week-at-sunday-river-trivia-2027-01-26",
@@ -2466,33 +2445,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=4FjOukq4NQGicWTjLJHQRg2"
-    }
-  },
-  {
-    "id": "waterford-readers-book-club-series",
-    "title": "Waterford Readers Book Club",
-    "date": "2027-01-26",
-    "endDate": "2027-04-27",
-    "time": "6:00 PM – 7:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Join the library for a monthly book club! We will primarily be reading mysteries and thrillers but other genres may be included from time to time. Our pick for January 26th is Rock Paper Scissors by Alice Feeney. Copies are available at the check-out desk for pickup during the month of January. No registration is required. Please note that this book club takes place after the library is closed. We recommend arriving at least 15 minutes prior to the start of book club if you wish to check out items or peruse our collection. Think you know the person you married? Think again… Things have been w…",
-    "schedule": "Fourth Tuesday of the month",
-    "dates": [
-      "2027-01-26",
-      "2027-02-23",
-      "2027-03-23",
-      "2027-04-27"
-    ],
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/waterford-readers-book-club-23/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "cabin-fever-fun-2027-01-27",
@@ -2513,53 +2471,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=HFspFO2spW5vs7FagwGOwg2"
-    }
-  },
-  {
-    "id": "adult-coloring-evening-series",
-    "title": "Adult Coloring Evening",
-    "date": "2027-01-28",
-    "endDate": "2027-05-27",
-    "time": "6:00 PM – 7:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Music & nightlife",
-      "Family & kids"
-    ],
-    "description": "Color your cares away! Join us for tea/coffee, snacks, relaxing music, and of course, coloring! All materials (coloring pages, pencils, and markers) will be provided. Open to ages 18+. Please note that this program takes place after hours, so regular library services will not be available. Registration preferred but drop-in’s are welcome!",
-    "schedule": "Fourth Thursday of the month",
-    "dates": [
-      "2027-01-28",
-      "2027-02-25",
-      "2027-03-25",
-      "2027-04-22",
-      "2027-05-27"
-    ],
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/adult-coloring-evening-5/"
-    }
-  },
-  {
-    "id": "online-author-talk-drs-dean-and-ayesha-sherzai-2027-01-28",
-    "title": "Online Author Talk: Drs. Dean and Ayesha Sherzai",
-    "date": "2027-01-28",
-    "time": "2:00 PM – 3:00 PM",
-    "location": "",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Join us for a virtual conversation with Drs. Dean and Ayesha Sherzai, the husband-and-wife neurologist team known as “the Brain Docs,” as they discuss A Better Brain with Age: Nine Steps to a Sharper You. The book combines the Sherzais’ research and years of clinical experience to challenge the idea that cognitive decline is inevitable. Dean and Ayesha Sherzai have spent their careers at the cutting edge of brain science, and their findings are clear: cognitive decline, memory loss, Alzheimer’s, and dementia are not inevitable. As we age, the brain becomes more interconnected, more resilient,…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/online-author-talk-drs-dean-and-ayesha-sherzai/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.32605,
+      "lng": -70.57278
+    },
+    "distanceMi": 12.5
   },
   {
     "id": "select-board-meeting-series",
@@ -2587,7 +2504,12 @@
     "source": {
       "name": "Town of Fryeburg",
       "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
-    }
+    },
+    "coordinates": {
+      "lat": 44.01654,
+      "lng": -70.98108
+    },
+    "distanceMi": 14.2
   },
   {
     "id": "senior-week-at-sunday-river-steve-moore-live-2027-01-28",
@@ -2607,43 +2529,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=h2f_p7hst89SNFtJsPRffQ2"
-    }
-  },
-  {
-    "id": "customer-savings-event-with-national-grid-2027-01-30",
-    "title": "Customer Savings Event with National Grid",
-    "date": "2027-01-30",
-    "time": "10:30 AM – 12:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Town & meetings"
-    ],
-    "description": "A National Grid advocate will be on-site to help you explore options and determine your eligibility for assistance including the following: Home Energy Assistance Program (HEAP) Energy Affordability Program (EAP) Payment Plans Budget Plan/Balanced Billing Special Protections No registration is necessary, just drop-in between 10:30 am to 12:00 pm. Bring a current energy bill and any award letters for other assistance you currently receive.",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/customer-savings-event-with-national-grid-5/"
-    }
-  },
-  {
-    "id": "email-basics-class-2027-02-01",
-    "title": "Email Basics Class",
-    "date": "2027-02-01",
-    "time": "10:30 AM – 11:30 AM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Classes & workshops"
-    ],
-    "description": "This beginner-friendly class covers the essentials of sending, receiving, and managing email. You’ll learn how to compose and reply to messages, attach and download files and photos, organize your inbox with folders and labels, and create contact lists so your most-used addresses are always at your fingertips. We’ll also cover tips for spotting spam and phishing emails and keeping your account secure. No experience needed. Computers will be provided for use during the class. Bring any questions and get hands-on practice in a relaxed, supportive setting. Registration is required. If the class…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/email-basics-class/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "jays-crows-and-ravens-the-corvids-of-the-mahoosuc-region-web-2027-02-03",
@@ -2663,63 +2554,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=vk8_9u245KXjW7jdKHmzZw2"
-    }
-  },
-  {
-    "id": "online-author-talk-dr-tara-narula-2027-02-04",
-    "title": "Online Author Talk: Dr. Tara Narula",
-    "date": "2027-02-04",
-    "time": "2:00 PM – 3:00 PM",
-    "location": "",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Join us for a virtual conversation with cardiologist and medical journalist Dr. Tara Narula about her first book, The Healing Power of Resilience: A New Prescription for Health and Well-Being, a science-backed guide on the connection between physical and mental health. Over the course of her career as a cardiologist and ABC News chief medical correspondent, Dr. Tara Narula noticed a critical gap in patient care: while medicine excels at treating the body, it often overlooks the mental and emotional strength needed to heal. Heart disease, the number one cause of death in the United States, is…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/online-author-talk-dr-tara-narula/"
-    }
-  },
-  {
-    "id": "vision-boards-2027-02-04",
-    "title": "Vision Boards",
-    "date": "2027-02-04",
-    "time": "5:00 PM – 6:30 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Family & kids",
-      "Holidays & festivals"
-    ],
-    "description": "Do you have a vision for the new year, or goals you want to visually represent? We’ll be creating traditional vision boards. Come put your goals, dreams, and inspirations for the year ahead into poster form to help motivate you all year. All supplies will be provided—just bring your dreams, ideas, and enthusiasm! Open to ages 14+ and registration is required.",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/vision-boards/"
-    }
-  },
-  {
-    "id": "diy-magnet-frames-2027-02-06",
-    "title": "DIY Magnet Frames",
-    "date": "2027-02-06",
-    "time": "1:00 PM – 3:00 PM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture",
-      "Family & kids"
-    ],
-    "description": "Come make a faux museum frame magnet to start your fridge gallery! The cute little finished frames measure approximately 2×2 inches so please email us (watpubprinting@gmail.com) a photo to resize after you register. Please put magnet or frame as the subject line of the email. Open to ages 18+.",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/diy-magnet-frames/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.42087,
+      "lng": -70.81379
+    },
+    "distanceMi": 8.4
   },
   {
     "id": "field-trip-jays-crows-ravens-the-corvids-of-the-mahoosuc-reg-2027-02-06",
@@ -2738,7 +2578,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=SsKF9JAVE%7clq38I0Gz0VXg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.42087,
+      "lng": -70.81379
+    },
+    "distanceMi": 8.4
   },
   {
     "id": "ice-fishing-derby",
@@ -2749,7 +2594,12 @@
     "location": "Stoneham Lake",
     "summary": "",
     "category": "winter",
-    "description": "Sample event. Replace with real details, location and rules."
+    "description": "Sample event. Replace with real details, location and rules.",
+    "coordinates": {
+      "lat": 44.25049,
+      "lng": -70.81251
+    },
+    "distanceMi": 0
   },
   {
     "id": "winter-festival-concert-2027-02-06",
@@ -2768,7 +2618,12 @@
     "source": {
       "name": "Greater Lovell Land Trust",
       "url": "https://www.gllt.org/calendar-events/2027/2/13"
-    }
+    },
+    "coordinates": {
+      "lat": 44.16014,
+      "lng": -70.71807
+    },
+    "distanceMi": 5.5
   },
   {
     "id": "maine-lakes-winter-carnival-2027-02-13",
@@ -2787,43 +2642,12 @@
     "source": {
       "name": "Maine Lakes Chamber of Commerce",
       "url": "https://mainelakeschamber.org/wintercarnival/"
-    }
-  },
-  {
-    "id": "online-author-talk-dominick-thompson-2027-02-16",
-    "title": "Online Author Talk: Dominick Thompson",
-    "date": "2027-02-16",
-    "time": "2:00 PM – 3:00 PM",
-    "location": "",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Join us for an empowering—and delicious—online conversation with Dominick Thompson about his debut cookbook, Eat What Elephants Eat, packed with recipes that will delight vegans, vegetarians, and omnivores alike. Dominick (Dom) Thompson comes from the West Side of Chicago, where he was lured into the drug trade, as much for comradeship as for power and money. One summer, he agreed to a last hustle. It was a sting, and Dom went to federal prison. It was there in his darkest hour that he had the revelation that brings us Eat What Elephants Eat—to heal his body and soul, he vowed never again to…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/online-author-talk-dominick-thompson/"
-    }
-  },
-  {
-    "id": "currents-of-knowledge-book-club-2027-02-20",
-    "title": "Currents of Knowledge Book Club",
-    "date": "2027-02-20",
-    "time": "10:30 AM – 11:30 AM",
-    "location": "Waterford Public Library, 117 3rd St, Waterford",
-    "summary": "Waterford Library",
-    "category": "community",
-    "town": "Waterford",
-    "interests": [
-      "Arts & culture"
-    ],
-    "description": "Join us for our nonfiction book club! Meets the third Saturday of the month from 10:30 – 11:30 a.m. Whether you’re a devoted nonfiction reader or simply curious to explore new ideas, you’re warmly invited to join the conversation. No registration is required—just bring your curiosity and a love of learning. With a primary focus on memoirs, science, and nature writing, each selection invites thoughtful discussion and fresh perspectives. From personal journeys and groundbreaking discoveries to explorations of the natural world, the group gathers to learn together and share insights. The club ma…",
-    "source": {
-      "name": "Waterford Library",
-      "url": "https://waterfordlibrary.net/event/currents-of-knowledge-book-club-9/"
-    }
+    },
+    "coordinates": {
+      "lat": 44.05646,
+      "lng": -70.71323
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "budget-committee-meeting-series",
@@ -2852,7 +2676,12 @@
     "source": {
       "name": "Town of Fryeburg",
       "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14"
-    }
+    },
+    "coordinates": {
+      "lat": 44.01654,
+      "lng": -70.98108
+    },
+    "distanceMi": 14.2
   },
   {
     "id": "webinar-the-wonderful-world-of-woodpeckers-2027-03-10",
@@ -2872,7 +2701,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=ZM_CC1JR_J8DUcq61dMopA2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.40765,
+      "lng": -70.78861
+    },
+    "distanceMi": 7.9
   },
   {
     "id": "backyard-maple-sugaring-2027-03-13",
@@ -2890,7 +2724,12 @@
     "source": {
       "name": "Greater Lovell Land Trust",
       "url": "https://www.gllt.org/calendar-events/2026/3/14-1-kzxsw"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12703,
+      "lng": -70.89203
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "easter-egg-hunt-at-sunday-river-2027-03-28",
@@ -2911,7 +2750,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=bSUnhuWZ19%7cG12QjpD1jag2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.46696,
+      "lng": -70.84685
+    },
+    "distanceMi": 11.2
   },
   {
     "id": "the-poetry-of-presence-2027-04-03",
@@ -2929,7 +2773,12 @@
     "source": {
       "name": "Greater Lovell Land Trust",
       "url": "https://www.gllt.org/calendar-events/2027/4/10"
-    }
+    },
+    "coordinates": {
+      "lat": 44.12703,
+      "lng": -70.89203
+    },
+    "distanceMi": 6.6
   },
   {
     "id": "pond-a-palooza-at-sunday-river-2027-04-10",
@@ -2949,7 +2798,12 @@
     "source": {
       "name": "Bethel Area Chamber of Commerce",
       "url": "https://www.bethelmaine.com/event-detail?e=TCOMAbh5JfXKi_je4d7XAg2"
-    }
+    },
+    "coordinates": {
+      "lat": 44.47364,
+      "lng": -70.8571
+    },
+    "distanceMi": 11.5
   },
   {
     "id": "spring-trail-cleanup",
@@ -2960,6 +2814,11 @@
     "location": "Town Office",
     "summary": "",
     "category": "community",
-    "description": "Sample event. Replace with real details."
+    "description": "Sample event. Replace with real details.",
+    "coordinates": {
+      "lat": 44.25049,
+      "lng": -70.81251
+    },
+    "distanceMi": 0
   }
 ]

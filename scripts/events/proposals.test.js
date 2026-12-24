@@ -59,3 +59,14 @@ test("collected events go 14 days after they end; hand-written ones never", () =
   assert.equal(events.length, 1);
   assert.equal(mergeIntoEvents(listed, [], {}, "2027-02-04").events.length, 2, "still inside the 14 days");
 });
+
+test("a listing keeps its distance unless review moved it", () => {
+  const c = { id: "x", title: "T", date: "2027-01-01", location: "6 Broad Street, Bethel", town: "Bethel", coordinates: { lat: 44.4, lng: -70.79 }, distanceMi: 8.1 };
+  const kept = toListing(c);
+  assert.strictEqual(kept.distanceMi, 8.1);
+  assert.deepStrictEqual(kept.coordinates, c.coordinates);
+  const moved = toListing(c, { location: "99 Main Street, Bethel" });
+  assert.strictEqual(moved.distanceMi, undefined);
+  assert.strictEqual(moved.coordinates, undefined);
+  assert.strictEqual(toListing(c, { title: "New title" }).distanceMi, 8.1);
+});

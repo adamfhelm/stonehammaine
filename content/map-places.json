@@ -414,38 +414,6 @@
     "website": "https://www.harvestgoldgallery.com"
   },
   {
-    "id": "sample-bazaar",
-    "placeholder": true,
-    "category": "events",
-    "name": "Stoneham Holiday Bazaar",
-    "description": "Sample pin. Local crafts, baked goods and gifts.",
-    "photo": "/images/placeholders/general-store.svg",
-    "photoAlt": "Rustic community building with lit windows",
-    "coordinates": {
-      "lat": 44.268,
-      "lng": -70.852
-    },
-    "href": "/explore/events#holiday-bazaar",
-    "eventId": "holiday-bazaar",
-    "address": "Community Center"
-  },
-  {
-    "id": "sample-trail-day",
-    "placeholder": true,
-    "category": "events",
-    "name": "Winter Trail Day",
-    "description": "Sample pin. A guided snowshoe hike for all ages.",
-    "photo": "/images/placeholders/winter-pines.svg",
-    "photoAlt": "Snow-covered pines below a snowy mountain",
-    "coordinates": {
-      "lat": 44.296,
-      "lng": -70.86
-    },
-    "href": "/explore/events#winter-trail-day",
-    "eventId": "winter-trail-day",
-    "address": "Trailhead parking area"
-  },
-  {
     "id": "in-the-trees",
     "category": "winter",
     "icon": "bed",
@@ -473,5 +441,230 @@
       "lat": 44.25941,
       "lng": -70.84716
     }
+  },
+  {
+    "id": "kezar-river-reserve",
+    "category": "hiking",
+    "name": "Kezar River Reserve",
+    "description": "An easy, family-friendly GLLT reserve in Lovell Village, a quarter mile off Route 5 across from the Wicked Good Store. Three short trails (the longest, Bev's Loop, is 0.6 mile) lead to a bluff above the Kezar River, with a canoe and kayak launch and a nature play space.",
+    "address": "Off Route 5, across from the Wicked Good Store, Lovell, ME",
+    "website": "https://www.gllt.org/kezar-river-reserve",
+    "websiteLabel": "GLLT reserve page and directions",
+    "directionsTo": "Kezar River Reserve, Lovell, ME",
+    "coordinates": {
+      "lat": 44.1336,
+      "lng": -70.8842
+    }
+  },
+  {
+    "id": "sunday-river",
+    "category": "winter",
+    "name": "Sunday River",
+    "description": "One of New England's biggest ski resorts, with eight connected peaks and terrain for every level. About 40 minutes north of Stoneham, in Newry near Bethel.",
+    "address": "15 South Ridge Road, Newry, ME",
+    "website": "https://www.sundayriver.com",
+    "websiteLabel": "sundayriver.com",
+    "coordinates": {
+      "lat": 44.4734,
+      "lng": -70.8569
+    },
+    "photo": "media/pictures/winter/sunday-river-chairlift-640.jpg",
+    "photoAlt": "Riding a Sunday River chairlift over snowy trails, with the valley and mountains beyond under a blue sky",
+    "photos": [
+      {
+        "src": "media/pictures/winter/sunday-river-chairlift-640.jpg",
+        "large": "media/pictures/winter/sunday-river-chairlift-1600.jpg",
+        "alt": "Riding a Sunday River chairlift over snowy trails, with the valley and mountains beyond under a blue sky"
+      },
+      {
+        "src": "media/pictures/winter/sunday-river-selfie-640.jpg",
+        "large": "media/pictures/winter/sunday-river-selfie-1600.jpg",
+        "alt": "A smiling skier in goggles and a helmet at the top of a run at Sunday River, other skiers on the slope behind",
+        "position": "50% 90%"
+      },
+      {
+        "src": "media/pictures/winter/sunday-river-lift-640.jpg",
+        "large": "media/pictures/winter/sunday-river-lift-1600.jpg",
+        "alt": "A red Sunday River chairlift climbing above a groomed trail through bare hardwoods"
+      },
+      {
+        "src": "media/pictures/winter/sunday-river-clouds-640.jpg",
+        "large": "media/pictures/winter/sunday-river-clouds-1600.jpg",
+        "alt": "Looking out from the top of a Sunday River trail over the valley under a long bank of clouds"
+      },
+      {
+        "src": "media/pictures/winter/sunday-river-trails-view-640.jpg",
+        "large": "media/pictures/winter/sunday-river-trails-view-1600.jpg",
+        "alt": "Looking out from high on Sunday River over snowy spruce and ski trails to the mountains around Bethel under a blue sky"
+      },
+      {
+        "src": "media/pictures/winter/sunday-river-valley-run-640.jpg",
+        "large": "media/pictures/winter/sunday-river-valley-run-1600.jpg",
+        "alt": "The top of a groomed Sunday River run dropping toward the base village, with ridges of the Mahoosucs beyond"
+      },
+      {
+        "src": "media/pictures/winter/sunday-river-groomed-run-640.jpg",
+        "large": "media/pictures/winter/sunday-river-groomed-run-1600.jpg",
+        "alt": "Freshly groomed corduroy at the top of a Sunday River trail, with neighboring peaks and their ski trails across the valley"
+      },
+      {
+        "src": "media/pictures/winter/sunday-river-rime-tree-640.jpg",
+        "large": "media/pictures/winter/sunday-river-rime-tree-1600.jpg",
+        "alt": "A wide groomed trail at Sunday River beside spruce trees coated in rime ice"
+      }
+    ],
+    "exploreOnly": true,
+    "icon": "ski"
+  },
+  {
+    "id": "mt-abram",
+    "category": "winter",
+    "name": "Mt. Abram",
+    "description": "A friendly, laid-back mountain five miles from Bethel, with glades and classic New England trails. Open Thursday through Sunday.",
+    "address": "308 Howe Hill Road, Greenwood, ME",
+    "website": "https://www.mtabram.com",
+    "websiteLabel": "mtabram.com",
+    "coordinates": {
+      "lat": 44.3792,
+      "lng": -70.7069
+    },
+    "photo": "media/pictures/winter/mt-abram-glade-640.jpg",
+    "photoAlt": "A skier carving through deep powder between snow-covered trees in a glade at Mt. Abram",
+    "photos": [
+      {
+        "src": "media/pictures/winter/mt-abram-glade-640.jpg",
+        "large": "media/pictures/winter/mt-abram-glade-1600.jpg",
+        "alt": "A skier carving through deep powder between snow-covered trees in a glade at Mt. Abram",
+        "credit": {
+          "author": "Almtk",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Glade_Skiing_at_Mt._Abram.jpg"
+        }
+      }
+    ],
+    "exploreOnly": true,
+    "icon": "ski"
+  },
+  {
+    "id": "pleasant-mountain",
+    "category": "winter",
+    "name": "Pleasant Mountain",
+    "description": "Maine's oldest major ski area, first opened in 1938, rising above Moose Pond. It has night skiing under the lights six nights a week.",
+    "address": "Bridgton, ME",
+    "website": "https://www.pleasantmountain.com",
+    "websiteLabel": "pleasantmountain.com",
+    "coordinates": {
+      "lat": 44.0583,
+      "lng": -70.8153
+    },
+    "photo": "media/pictures/winter/pleasant-mountain-moose-pond-640.jpg",
+    "photoAlt": "Pleasant Mountain's ski trails reflected in still Moose Pond",
+    "photos": [
+      {
+        "src": "media/pictures/winter/pleasant-mountain-moose-pond-640.jpg",
+        "large": "media/pictures/winter/pleasant-mountain-moose-pond-1600.jpg",
+        "alt": "Pleasant Mountain's ski trails reflected in still Moose Pond",
+        "credit": {
+          "author": "Stevage",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Shawnee_Peak_Stevage.jpg"
+        }
+      }
+    ],
+    "exploreOnly": true,
+    "icon": "ski"
+  },
+  {
+    "id": "meadowbrook-winter",
+    "category": "winter",
+    "name": "Meadowbrook",
+    "description": "Boutique lakeside chalet with four seasons of guided recreational opportunity in the beautiful mountains of western Maine. Miles of Nordic skiing, hiking, paddle boarding, and more.",
+    "address": "North end of Keewaydin Lake, Stoneham",
+    "coordinates": {
+      "lat": 44.2709,
+      "lng": -70.8421
+    },
+    "photo": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
+    "photoAlt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows",
+    "photos": [
+      {
+        "name": "cottage-winter-night",
+        "src": "media/pictures/meadowbrook/cottage-winter-night-900.jpg",
+        "large": "media/pictures/meadowbrook/cottage-winter-night-1600.jpg",
+        "alt": "Meadowbrook chalet glowing at night behind snowbanks, with a lit tree on the deck and tall windows"
+      },
+      {
+        "name": "dock-spring-dusk",
+        "src": "media/pictures/meadowbrook/dock-spring-dusk-900.jpg",
+        "large": "media/pictures/meadowbrook/dock-spring-dusk-1600.jpg",
+        "alt": "Meadowbrook's dock reaching into still water at dusk in early spring, the last ice on the lake and wooded hills reflected"
+      },
+      {
+        "name": "dock-float-morning",
+        "src": "media/pictures/meadowbrook/dock-float-morning-900.jpg",
+        "large": "media/pictures/meadowbrook/dock-float-morning-1600.jpg",
+        "alt": "Looking out from the end of the dock on a September morning: a swim float on sparkling blue water, with mist lifting off the wooded hills across Keewaydin Lake"
+      },
+      {
+        "name": "living-room",
+        "src": "media/pictures/meadowbrook/living-room-900.jpg",
+        "large": "media/pictures/meadowbrook/living-room-1600.jpg",
+        "alt": "Wood-paneled living room with a leather sectional, rocking chair and glass doors opening to a snowy deck"
+      },
+      {
+        "name": "fireplace",
+        "src": "media/pictures/meadowbrook/fireplace-900.jpg",
+        "large": "media/pictures/meadowbrook/fireplace-1600.jpg",
+        "alt": "Brick hearth with a fire burning in the wood stove, stacked firewood and a long-haired cat on the rug"
+      },
+      {
+        "name": "bedroom",
+        "src": "media/pictures/meadowbrook/bedroom-900.jpg",
+        "large": "media/pictures/meadowbrook/bedroom-1600.jpg",
+        "alt": "Bedroom with a patterned red and blue bedspread, a window seat alcove and a view into the woods"
+      },
+      {
+        "name": "bedroom-windows",
+        "src": "media/pictures/meadowbrook/bedroom-windows-900.jpg",
+        "large": "media/pictures/meadowbrook/bedroom-windows-1600.jpg",
+        "alt": "Bedroom with pine ceiling, white curtains and windows looking out to green trees"
+      },
+      {
+        "name": "cottage-autumn",
+        "src": "media/pictures/meadowbrook/cottage-autumn-900.jpg",
+        "large": "media/pictures/meadowbrook/cottage-autumn-1600.jpg",
+        "alt": "Meadowbrook chalet in autumn, with a brick chimney, orange door and split firewood in the yard"
+      },
+      {
+        "name": "cross-country-skis",
+        "src": "media/pictures/meadowbrook/cross-country-skis-900.jpg",
+        "large": "media/pictures/meadowbrook/cross-country-skis-1600.jpg",
+        "alt": "Red Nordic skis and poles standing in deep snow among birch trees"
+      },
+      {
+        "name": "ski-trail-mountain",
+        "src": "media/pictures/meadowbrook/ski-trail-mountain-900.jpg",
+        "large": "media/pictures/meadowbrook/ski-trail-mountain-1600.jpg",
+        "alt": "Packed snow trail curving between evergreens toward a rocky mountain"
+      },
+      {
+        "name": "ski-trail-birches",
+        "src": "media/pictures/meadowbrook/ski-trail-birches-900.jpg",
+        "large": "media/pictures/meadowbrook/ski-trail-birches-1600.jpg",
+        "alt": "Snowy trail through birch woods under a deep blue sky"
+      },
+      {
+        "name": "winter-sunset",
+        "src": "media/pictures/meadowbrook/winter-sunset-900.jpg",
+        "large": "media/pictures/meadowbrook/winter-sunset-1600.jpg",
+        "alt": "Pink sunset over snowy mountains and a frozen marsh"
+      }
+    ],
+    "href": "/unwind/lodging/meadowbrook",
+    "exploreOnly": true,
+    "standalone": true,
+    "icon": "bed"
   }
 ]

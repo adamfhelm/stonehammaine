@@ -18,7 +18,8 @@
     "events:read": "node scripts/events/read.js",
     "events:review": "node scripts/events/review.js",
     "events:apply": "node scripts/events/apply.js",
-    "events:test": "node --test scripts/events/lib.test.js scripts/events/read.test.js scripts/events/proposals.test.js"
+    "events:places": "node scripts/events/places.js",
+    "events:test": "node --test scripts/events/lib.test.js scripts/events/read.test.js scripts/events/proposals.test.js scripts/events/places.test.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.25.0",

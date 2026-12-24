@@ -34,6 +34,7 @@ const path = require("path");
 const crypto = require("crypto");
 const cheerio = require("cheerio");
 const lib = require("./lib");
+const places = require("./places");
 const { get, USER_AGENT } = require("./collect");
 
 const ROOT = path.join(__dirname, "..", "..");
@@ -438,7 +439,14 @@ async function main() {
   if (browser) await browser.close();
   if (opt.dryRun) return;
 
-  out.events = lib.collapseSeries(out.events);
+  // Where each event is and how far from Stoneham; ones too far away to be local are set aside.
+  console.log("\nFinding where the events are…");
+  const placed = await places.placeCandidates(lib.collapseSeries(out.events), { userAgent: USER_AGENT, log: console.log });
+  out.events = placed.kept;
+  const farNow = placed.far.map((e) => ({ title: e.title, date: e.date, location: e.location, distanceMi: e.distanceMi, source: e.source && e.source.name }));
+  const farKeys = new Set(farNow.map((f) => `${f.date}|${f.title}`));
+  out.tooFar = [...(out.tooFar || []).filter((f) => !farKeys.has(`${f.date}|${f.title}`)), ...farNow];
+  out.counts.tooFar = out.tooFar.length;
   out.counts.series = out.events.filter((e) => e.recurring).length;
   out.counts.oneOff = out.events.filter((e) => !e.recurring).length;
   out.counts.new = out.events.filter((e) => e.status === "new").length;
@@ -450,6 +458,10 @@ async function main() {
   console.log(`\n${added} new events from reading pages; ${out.counts.new} new in all.`);
   for (const e of out.events.filter((x) => x.status === "new" && x.source.method.startsWith(METHOD))) {
     console.log(`  ${e.date}  ${e.title}  [${e.source.name}]`);
+  }
+  if (farNow.length) {
+    console.log(`\nSet aside ${farNow.length} more than ${places.MAX_MILES} miles from Stoneham:`);
+    for (const f of farNow) console.log(`  ${f.distanceMi} mi  ${f.title}  [${f.location}]`);
   }
   if (dropped.length) {
     console.log(`\nLeft out ${dropped.length}:`);

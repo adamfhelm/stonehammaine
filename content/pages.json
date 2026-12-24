@@ -1,20 +1,20 @@
 {
   "/move": {
-    "focus": { "categories": ["hiking", "lakes", "winter", "events"], "heading": "All places on the map" },
+    "focus": { "categories": ["hiking", "lakes", "winter"], "heading": "All places on the map" },
     "title": "Move Your Body",
     "intro": "Paddle still waters, climb wild ridgelines, and breathe a little deeper in Stoneham.",
     "banner": {
       "title": "Find your natural rhythm.",
       "label": "Move your body",
-      "image": "media/pictures/lakes/keewaydin-kayak-banner-2000.jpg",
+      "image": "media/pictures/lakes/kayak-bow-blue-sky-banner-2000.jpg",
       "srcset": [
-        { "src": "media/pictures/lakes/keewaydin-kayak-banner-1200.jpg", "width": 1200 },
-        { "src": "media/pictures/lakes/keewaydin-kayak-banner-2000.jpg", "width": 2000 },
-        { "src": "media/pictures/lakes/keewaydin-kayak-banner-2800.jpg", "width": 2800 }
+        { "src": "media/pictures/lakes/kayak-bow-blue-sky-banner-1200.jpg", "width": 1200 },
+        { "src": "media/pictures/lakes/kayak-bow-blue-sky-banner-2000.jpg", "width": 2000 },
+        { "src": "media/pictures/lakes/kayak-bow-blue-sky-banner-2800.jpg", "width": 2800 }
       ],
-      "position": "50% 62%",
-      "mobilePosition": "22% 72%",
-      "alt": "The bow of a yellow kayak on glassy Keewaydin Lake, with evening mist along the wooded shore and mountains under heavy clouds"
+      "position": "50% 55%",
+      "mobilePosition": "66% 60%",
+      "alt": "The bow of a yellow kayak on a still, glassy lake under a clear blue sky, with wooded hills and a boathouse reflected in the water"
     },
     "seasons": [
       {
@@ -231,7 +231,7 @@
     "focus": { "categories": ["winter"] },
     "title": "Winter Activities",
     "parent": "/move",
-    "intro": "Snowshoeing and winter hikes, ice fishing, Nordic and alpine skiing, and snowmobiling, plus places to stay warm.",
+    "intro": "Snowshoeing and winter hikes, Nordic and alpine skiing, ice fishing and snowmobiling, plus places to stay warm.",
     "complete": true,
     "hideSamples": true,
     "events": { "categories": ["winter"] },
@@ -271,28 +271,6 @@
             "src": "media/pictures/stories/frozen-marsh-mountains-640.jpg",
             "large": "media/pictures/stories/frozen-marsh-mountains-1600.jpg",
             "alt": "A frozen pond edged with pines and brown marsh grass, mountains beyond"
-          }
-        ]
-      },
-      {
-        "id": "ice-fishing",
-        "title": "Ice fishing",
-        "text": "Once Keewaydin Lake freezes solid, the north end fills with tip-ups, hand augers and long, bright afternoons on the ice. Check ice thickness and conditions before heading out, and bring a Maine fishing license if you are 16 or older.",
-        "photos": [
-          {
-            "src": "media/pictures/stories/keewaydin-ice-fishing-sun-640.jpg",
-            "large": "media/pictures/stories/keewaydin-ice-fishing-sun-1600.jpg",
-            "alt": "Three people ice fishing on frozen Keewaydin Lake under a bright winter sun"
-          },
-          {
-            "src": "media/pictures/stories/keewaydin-ice-fishing-auger-640.jpg",
-            "large": "media/pictures/stories/keewaydin-ice-fishing-auger-1600.jpg",
-            "alt": "Children drilling an ice-fishing hole with a hand auger on the frozen lake"
-          },
-          {
-            "src": "media/pictures/stories/keewaydin-winter-dock-dusk-640.jpg",
-            "large": "media/pictures/stories/keewaydin-winter-dock-dusk-1600.jpg",
-            "alt": "A snowy path to the frozen lake at dusk at Meadowbrook, past a snow-covered picnic table, with kayaks stored by the trees"
           }
         ]
       },
@@ -405,6 +383,28 @@
             "src": "media/pictures/winter/sunday-river-clouds-640.jpg",
             "large": "media/pictures/winter/sunday-river-clouds-1600.jpg",
             "alt": "Looking out from the top of a Sunday River trail over the valley under a long bank of clouds"
+          }
+        ]
+      },
+      {
+        "id": "ice-fishing",
+        "title": "Ice fishing",
+        "text": "Once Keewaydin Lake freezes solid, the north end fills with tip-ups, hand augers and long, bright afternoons on the ice. Check ice thickness and conditions before heading out, and bring a Maine fishing license if you are 16 or older.",
+        "photos": [
+          {
+            "src": "media/pictures/stories/keewaydin-ice-fishing-sun-640.jpg",
+            "large": "media/pictures/stories/keewaydin-ice-fishing-sun-1600.jpg",
+            "alt": "Three people ice fishing on frozen Keewaydin Lake under a bright winter sun"
+          },
+          {
+            "src": "media/pictures/stories/keewaydin-ice-fishing-auger-640.jpg",
+            "large": "media/pictures/stories/keewaydin-ice-fishing-auger-1600.jpg",
+            "alt": "Children drilling an ice-fishing hole with a hand auger on the frozen lake"
+          },
+          {
+            "src": "media/pictures/stories/keewaydin-winter-dock-dusk-640.jpg",
+            "large": "media/pictures/stories/keewaydin-winter-dock-dusk-1600.jpg",
+            "alt": "A snowy path to the frozen lake at dusk at Meadowbrook, past a snow-covered picnic table, with kayaks stored by the trees"
           }
         ]
       },
@@ -549,7 +549,7 @@
       "/explore/shops",
       "/explore/events"
     ],
-    "mapIntro": "Mountains, lakes and quiet back roads at the edge of the White Mountain National Forest. Lovell is 20 minutes south, and Bethel, Fryeburg, Norway and Bridgton are each about 30 minutes away, for easy day trips. Pick a category to see places on the map."
+    "mapIntro": "Scenic back roads wind through and around Stoneham, linking trailheads, local markets and unbridled nature. Bethel, Fryeburg, Norway and Bridgton are each about half an hour away; North Conway, NH is 45 minutes, Portland, ME an hour and a half, and Boston, MA three hours. Choose a category to see what's nearby."
   },
   "/explore/landmarks": {
     "focus": { "categories": ["hiking", "lakes", "scenic"] },

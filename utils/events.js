@@ -46,6 +46,14 @@ export function upcomingEvents(events, { limit, categories, oneOffFirst } = {}) 
   return list;
 }
 
+// How far an event is from Stoneham: the straight line to the town line, worked out by the
+// events collector (scripts/events/places.js). "" when unknown.
+export function distanceText(e) {
+  if (!e || typeof e.distanceMi !== "number") return "";
+  if (e.distanceMi < 0.5) return "In Stoneham";
+  return `${Math.max(1, Math.round(e.distanceMi))} mi from Stoneham`;
+}
+
 // The towns the site covers (within about 30 minutes of Stoneham), and the general
 // interests the events collector tags events with (scripts/events/lib.js keeps the same lists).
 export const AREA_TOWNS = ["Stoneham", "Bethel", "Lovell", "Waterford", "Norway", "Bridgton", "Fryeburg"];

@@ -116,6 +116,9 @@ import { placesFor } from "~/utils/map-places";
 
 const escapeRegExp = (text) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
+// Events are not on the map: they have their own list and calendar.
+const mapCategories = categories.filter((c) => c.id !== "events");
+
 export default {
   name: "ExploreMap",
   components: { SiteIcon, SampleTag, LandmarkMap, MapPlaceCard, TownCard, PhotoViewer },
@@ -126,8 +129,8 @@ export default {
   data() {
     const q = this.$route.query.category;
     return {
-      categories,
-      active: categories.some((c) => c.id === q) ? q : null,
+      categories: mapCategories,
+      active: mapCategories.some((c) => c.id === q) ? q : null,
       selectedId: null,
       announcement: "",
       photo: null,
@@ -164,7 +167,7 @@ export default {
     // A link to /explore?category=... while already on this page (e.g. "Start exploring" in the menu)
     // switches the map to that category.
     "$route.query.category"(id) {
-      if (id && categories.some((c) => c.id === id) && id !== this.active) {
+      if (id && mapCategories.some((c) => c.id === id) && id !== this.active) {
         this.selectedId = null;
         this.active = id;
       }
@@ -422,9 +425,6 @@ export default {
     border-radius: 999px;
     white-space: nowrap;
     scroll-snap-align: start;
-  }
-  .explore-map__stage {
-    position: static;
   }
 }
 </style>

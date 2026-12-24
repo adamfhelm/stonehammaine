@@ -13,7 +13,6 @@
     "label": "Unwind",
     "href": "/unwind",
     "children": [
-      { "label": "Stay & eat", "href": "/unwind" },
       { "label": "Lodging", "href": "/unwind/lodging" },
       { "label": "Dining", "href": "/unwind/dining" }
     ]
