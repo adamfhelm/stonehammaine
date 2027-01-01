@@ -376,19 +376,16 @@
     "website": "https://www.sacorivercanoe.com"
   },
   {
-    "id": "sample-general-store",
-    "placeholder": true,
+    "id": "ajs-everything",
     "category": "shops",
-    "name": "Example General Store",
-    "description": "Sample pin. Groceries, coffee, bait and local goods.",
-    "photo": "/images/placeholders/general-store.svg",
-    "photoAlt": "Rustic general store front",
+    "name": "AJ's Everything",
+    "description": "East Stoneham's general store and bar. Groceries, fishing gear, ice cream, beer and wine, plus drinks and a bite to eat, with live music some nights. Call ahead for hours: (207) 928-2454.",
     "coordinates": {
-      "lat": 44.262,
-      "lng": -70.842
+      "lat": 44.2502,
+      "lng": -70.8112
     },
     "href": "/explore/shops",
-    "address": "1 Example Road, Stoneham, ME 04231"
+    "address": "409 Main St, Stoneham, ME 04231"
   },
   {
     "id": "harvest-gold-gallery",
